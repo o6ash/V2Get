@@ -42,6 +42,22 @@ proxies:
     path: ?28
     headers:
       Host: mitivpn-mitivpn--mitivpn.global.ssl.fastly.net
+- name: V2Get🛰️ 2026-10-22 21:27
+  type: vmess
+  server: 169.197.142.22
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+- name: V2Get🛰️ 2026-11-28 11:38
+  type: ss
+  server: 20.238.51.38
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: i7Tu4lelgmoMDEVd
+  udp: true
 - name: V2Get🛰️ 2026-11-04 17:27
   type: ss
   server: 49.51.39.148
@@ -49,6 +65,20 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: LCvps-199-168-136-193-bak8443
   udp: true
+- name: V2Get🛰️ 2026-11-26 01:32
+  type: vless
+  server: 78.159.240.11
+  port: 445
+  uuid: 37af0181-5598-4aad-a040-d926bcb65757
+  udp: true
+  network: grpc
+  tls: true
+  servername: passport.yandex.ru
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA
+  grpc-opts:
+    grpc-service-name: grpc
 - name: V2Get🛰️ 2026-11-07 18:34
   type: ss
   server: 149.40.57.135
@@ -72,27 +102,6 @@ proxies:
   cipher: auto
   udp: true
   network: tcp
-- name: V2Get🛰️ 2026-11-26 01:32
-  type: vless
-  server: 78.159.240.11
-  port: 445
-  uuid: 37af0181-5598-4aad-a040-d926bcb65757
-  udp: true
-  network: grpc
-  tls: true
-  servername: passport.yandex.ru
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA
-  grpc-opts:
-    grpc-service-name: grpc
-- name: V2Get🛰️ 2026-11-28 11:38
-  type: ss
-  server: 20.238.51.38
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: i7Tu4lelgmoMDEVd
-  udp: true
 - name: V2Get🛰️ 2026-11-07 19:18
   type: ss
   server: 149.40.57.133
@@ -128,13 +137,6 @@ proxies:
   port: 46247
   cipher: chacha20-ietf-poly1305
   password: ZCXHlKlCn_TjRYcS8XHTBzBZIfV0NBf1
-  udp: true
-- name: V2Get🛰️ 2026-10-27 17:14
-  type: ss
-  server: 82.38.31.200
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
 - name: V2Get🛰️ 2026-10-28 21:03
   type: vless
@@ -233,7 +235,7 @@ proxies:
   reality-opts:
     public-key: GEpVmoqOWj_dw7uSlVR58tg_FW4Pr76DCOk0CKxqEV8
     short-id: 37a608aa7d9e5b0a
-- name: 'V2Get🛰️ 2026-10-27 17:14 #2'
+- name: V2Get🛰️ 2026-10-27 17:14
   type: ss
   server: 82.38.31.66
   port: 8080
@@ -3708,17 +3710,17 @@ proxy-groups:
   - DIRECT
   - V2Get🛰️ 2026-11-22 15:48
   - 'V2Get🛰️ 2026-11-22 15:48 #2'
+  - V2Get🛰️ 2026-10-22 21:27
+  - V2Get🛰️ 2026-11-28 11:38
   - V2Get🛰️ 2026-11-04 17:27
+  - V2Get🛰️ 2026-11-26 01:32
   - V2Get🛰️ 2026-11-07 18:34
   - V2Get🛰️ 2026-11-18 17:03
   - V2Get🛰️ 2026-11-25 16:02
-  - V2Get🛰️ 2026-11-26 01:32
-  - V2Get🛰️ 2026-11-28 11:38
   - V2Get🛰️ 2026-11-07 19:18
   - V2Get🛰️ 2026-11-28 19:54
   - V2Get🛰️ 2026-11-28 20:10
   - 'V2Get🛰️ 2026-11-28 19:54 #2'
-  - V2Get🛰️ 2026-10-27 17:14
   - V2Get🛰️ 2026-10-28 21:03
   - V2Get🛰️ 2026-11-28 21:53
   - V2Get🛰️ 2026-11-25 21:48
@@ -3727,7 +3729,7 @@ proxy-groups:
   - V2Get🛰️ 2026-11-28 21:25
   - 'V2Get🛰️ 2026-11-28 21:25 #2'
   - V2Get🛰️ 2026-11-28 21:26
-  - 'V2Get🛰️ 2026-10-27 17:14 #2'
+  - V2Get🛰️ 2026-10-27 17:14
   - V2Get🛰️ 2026-10-28 11:41
   - V2Get🛰️ 2026-10-28 22:48
   - V2Get🛰️ 2026-10-31 12:49
@@ -3974,17 +3976,17 @@ proxy-groups:
   proxies:
   - V2Get🛰️ 2026-11-22 15:48
   - 'V2Get🛰️ 2026-11-22 15:48 #2'
+  - V2Get🛰️ 2026-10-22 21:27
+  - V2Get🛰️ 2026-11-28 11:38
   - V2Get🛰️ 2026-11-04 17:27
+  - V2Get🛰️ 2026-11-26 01:32
   - V2Get🛰️ 2026-11-07 18:34
   - V2Get🛰️ 2026-11-18 17:03
   - V2Get🛰️ 2026-11-25 16:02
-  - V2Get🛰️ 2026-11-26 01:32
-  - V2Get🛰️ 2026-11-28 11:38
   - V2Get🛰️ 2026-11-07 19:18
   - V2Get🛰️ 2026-11-28 19:54
   - V2Get🛰️ 2026-11-28 20:10
   - 'V2Get🛰️ 2026-11-28 19:54 #2'
-  - V2Get🛰️ 2026-10-27 17:14
   - V2Get🛰️ 2026-10-28 21:03
   - V2Get🛰️ 2026-11-28 21:53
   - V2Get🛰️ 2026-11-25 21:48
@@ -3993,7 +3995,7 @@ proxy-groups:
   - V2Get🛰️ 2026-11-28 21:25
   - 'V2Get🛰️ 2026-11-28 21:25 #2'
   - V2Get🛰️ 2026-11-28 21:26
-  - 'V2Get🛰️ 2026-10-27 17:14 #2'
+  - V2Get🛰️ 2026-10-27 17:14
   - V2Get🛰️ 2026-10-28 11:41
   - V2Get🛰️ 2026-10-28 22:48
   - V2Get🛰️ 2026-10-31 12:49
