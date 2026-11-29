@@ -42,6 +42,14 @@ proxies:
     path: ?28
     headers:
       Host: mitivpn-mitivpn--mitivpn.global.ssl.fastly.net
+- name: V2Get🛰️ 2026-11-29 19:55
+  type: vless
+  server: 62.238.77.247
+  port: 4030
+  uuid: 3dfca389-50a8-4e6e-8ef1-84570ca3fb40
+  udp: true
+  network: tcp
+  skip-cert-verify: true
 - name: V2Get🛰️ 2026-10-20 23:12
   type: vless
   server: ov-france1.09vpn.com
@@ -52,17 +60,50 @@ proxies:
   skip-cert-verify: true
   ws-opts:
     path: /vless/
-- name: V2Get🛰️ 2026-10-24 09:00
-  type: vmess
-  server: 2001:bc8:32d7:1a9::2
-  port: 18901
-  uuid: 3a966d20-7b9d-48cc-ba2c-8d38161b6d3a
-  alterId: 0
-  cipher: auto
+- name: V2Get🛰️ 2026-11-28 23:10
+  type: vless
+  server: 196.198.111.173
+  port: 8443
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
   udp: true
-  network: ws
-  ws-opts:
-    path: /github.com/Alvin9999-newpac/fanqiang
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: usr-6b09ce88-api-v3.alcors.net
+  client-fingerprint: firefox
+- name: V2Get🛰️ 2026-11-29 20:26
+  type: vless
+  server: 195.216.168.74
+  port: 8080
+  uuid: 07f2d802-4e2f-41b5-a1ba-03c427ad0af5
+  udp: true
+  network: tcp
+  skip-cert-verify: true
+- name: V2Get🛰️ 2026-11-06 00:32
+  type: vless
+  server: 138.124.86.230
+  port: 48115
+  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
+  udp: true
+  network: grpc
+  tls: true
+  servername: 138-124-86-230.sslip.io
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: 138-124-86-230-sslip-io
+- name: V2Get🛰️ 2026-11-18 12:03
+  type: vless
+  server: 78.17.215.141
+  port: 443
+  uuid: a346c521-7a7f-452b-9356-a4893feb5982
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: de15-r.bankai.party
+  reality-opts:
+    public-key: FWitre1jinQR7qz5HQ0q2Q4Gg9xA9B0SyizCziN7Ch0
+    short-id: 457fab2ac885dbe0
 - name: V2Get🛰️ 2026-11-04 14:45
   type: vmess
   server: 188.114.96.1
@@ -79,43 +120,15 @@ proxies:
     path: /truth
     headers:
       Host: www.windowsmsidownloads.com
-- name: V2Get🛰️ 2026-11-06 00:32
+- name: V2Get🛰️ 2026-11-20 12:49
   type: vless
-  server: 138.124.86.230
-  port: 48115
-  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
-  udp: true
-  network: grpc
-  tls: true
-  servername: 138-124-86-230.sslip.io
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: 138-124-86-230-sslip-io
-- name: V2Get🛰️ 2026-11-16 21:19
-  type: vless
-  server: 153.52.85.198
+  server: kuruish.org
   port: 443
-  uuid: 26843758-24de-4f76-b5d0-624038e353c4
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
   udp: true
   network: tcp
   tls: true
-  servername: 15d7fft.nl11.h1clayd.click
-  reality-opts:
-    public-key: xv6OUZcyzEHXFMTfumuJH-1Rd4NQ0cdmWikek4mm0m4
-    short-id: c71118d9399fb8c2
-- name: V2Get🛰️ 2026-11-18 12:03
-  type: vless
-  server: 78.17.215.141
-  port: 443
-  uuid: a346c521-7a7f-452b-9356-a4893feb5982
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: de15-r.bankai.party
-  reality-opts:
-    public-key: FWitre1jinQR7qz5HQ0q2Q4Gg9xA9B0SyizCziN7Ch0
-    short-id: 457fab2ac885dbe0
+  servername: kuruish.org
 - name: V2Get🛰️ 2026-11-26 19:03
   type: vless
   server: leviko-de9982.shopingggg.ir
@@ -142,42 +155,29 @@ proxies:
   reality-opts:
     public-key: FWitre1jinQR7qz5HQ0q2Q4Gg9xA9B0SyizCziN7Ch0
     short-id: 457fab2ac885dbe0
-- name: V2Get🛰️ 2026-11-28 23:10
+- name: V2Get🛰️ 2026-11-16 21:19
   type: vless
-  server: 196.198.111.173
-  port: 8443
-  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: usr-6b09ce88-api-v3.alcors.net
-  client-fingerprint: firefox
-- name: V2Get🛰️ 2026-11-29 19:55
-  type: vless
-  server: 62.238.77.247
-  port: 4030
-  uuid: 3dfca389-50a8-4e6e-8ef1-84570ca3fb40
-  udp: true
-  network: tcp
-  skip-cert-verify: true
-- name: V2Get🛰️ 2026-11-29 20:26
-  type: vless
-  server: 195.216.168.74
-  port: 8080
-  uuid: 07f2d802-4e2f-41b5-a1ba-03c427ad0af5
-  udp: true
-  network: tcp
-  skip-cert-verify: true
-- name: V2Get🛰️ 2026-11-20 12:49
-  type: vless
-  server: kuruish.org
+  server: 153.52.85.198
   port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  uuid: 26843758-24de-4f76-b5d0-624038e353c4
   udp: true
   network: tcp
   tls: true
-  servername: kuruish.org
+  servername: 15d7fft.nl11.h1clayd.click
+  reality-opts:
+    public-key: xv6OUZcyzEHXFMTfumuJH-1Rd4NQ0cdmWikek4mm0m4
+    short-id: c71118d9399fb8c2
+- name: V2Get🛰️ 2026-10-24 09:00
+  type: vmess
+  server: 2001:bc8:32d7:1a9::2
+  port: 18901
+  uuid: 3a966d20-7b9d-48cc-ba2c-8d38161b6d3a
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /github.com/Alvin9999-newpac/fanqiang
 - name: V2Get🛰️ 2026-11-20 10:19
   type: vless
   server: news.zoom.us
@@ -3513,18 +3513,18 @@ proxy-groups:
   - DIRECT
   - V2Get🛰️ 2026-11-22 15:48
   - 'V2Get🛰️ 2026-11-22 15:48 #2'
+  - V2Get🛰️ 2026-11-29 19:55
   - V2Get🛰️ 2026-10-20 23:12
-  - V2Get🛰️ 2026-10-24 09:00
-  - V2Get🛰️ 2026-11-04 14:45
+  - V2Get🛰️ 2026-11-28 23:10
+  - V2Get🛰️ 2026-11-29 20:26
   - V2Get🛰️ 2026-11-06 00:32
-  - V2Get🛰️ 2026-11-16 21:19
   - V2Get🛰️ 2026-11-18 12:03
+  - V2Get🛰️ 2026-11-04 14:45
+  - V2Get🛰️ 2026-11-20 12:49
   - V2Get🛰️ 2026-11-26 19:03
   - V2Get🛰️ 2026-11-26 19:04
-  - V2Get🛰️ 2026-11-28 23:10
-  - V2Get🛰️ 2026-11-29 19:55
-  - V2Get🛰️ 2026-11-29 20:26
-  - V2Get🛰️ 2026-11-20 12:49
+  - V2Get🛰️ 2026-11-16 21:19
+  - V2Get🛰️ 2026-10-24 09:00
   - V2Get🛰️ 2026-11-20 10:19
   - V2Get🛰️ 2026-11-21 08:42
   - V2Get🛰️ 2026-11-24 02:01
@@ -3753,18 +3753,18 @@ proxy-groups:
   proxies:
   - V2Get🛰️ 2026-11-22 15:48
   - 'V2Get🛰️ 2026-11-22 15:48 #2'
+  - V2Get🛰️ 2026-11-29 19:55
   - V2Get🛰️ 2026-10-20 23:12
-  - V2Get🛰️ 2026-10-24 09:00
-  - V2Get🛰️ 2026-11-04 14:45
+  - V2Get🛰️ 2026-11-28 23:10
+  - V2Get🛰️ 2026-11-29 20:26
   - V2Get🛰️ 2026-11-06 00:32
-  - V2Get🛰️ 2026-11-16 21:19
   - V2Get🛰️ 2026-11-18 12:03
+  - V2Get🛰️ 2026-11-04 14:45
+  - V2Get🛰️ 2026-11-20 12:49
   - V2Get🛰️ 2026-11-26 19:03
   - V2Get🛰️ 2026-11-26 19:04
-  - V2Get🛰️ 2026-11-28 23:10
-  - V2Get🛰️ 2026-11-29 19:55
-  - V2Get🛰️ 2026-11-29 20:26
-  - V2Get🛰️ 2026-11-20 12:49
+  - V2Get🛰️ 2026-11-16 21:19
+  - V2Get🛰️ 2026-10-24 09:00
   - V2Get🛰️ 2026-11-20 10:19
   - V2Get🛰️ 2026-11-21 08:42
   - V2Get🛰️ 2026-11-24 02:01
