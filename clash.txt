@@ -149,34 +149,88 @@ proxies:
     path: ?28
     headers:
       Host: mitivpn-mitivpn--mitivpn.global.ssl.fastly.net
-- name: V2Get🛰️ 2026-10-22 21:29
-  type: ss
-  server: 173.244.56.9
+- name: V2Get🛰️ 2026-10-18 22:59
+  type: trojan
+  server: 199.232.78.160
   port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
+  password: mitivpn
   udp: true
-- name: 'V2Get🛰️ 2026-10-22 21:29 #2'
-  type: ss
-  server: 37.19.198.236
+  sni: global.fastly.com
+  alpn:
+  - http/1.1
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /720f09dba195249b423f771661162528/workers/services/view/mitivpn/production/settings
+    headers:
+      Host: mitivpn-dd.global.ssl.fastly.net
+- name: V2Get🛰️ 2026-11-17 15:03
+  type: trojan
+  server: 167.82.64.7
   port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
+  password: mitivpn
   udp: true
-- name: 'V2Get🛰️ 2026-10-22 21:29 #3'
-  type: ss
-  server: 37.19.198.160
+  sni: steamstatic.com
+  alpn:
+  - http/1.1
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN?26#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+    headers:
+      Host: mitivpn.talk
+- name: V2Get🛰️ 2026-11-25 20:04
+  type: vless
+  server: hw7.jirjirakirani.com
+  port: 993
+  uuid: 52406fc7-b008-4985-8de1-4bc43b2b873a
+  udp: true
+  network: ws
+  tls: true
+  servername: hw7.jirjirakirani.com.
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /
+- name: V2Get🛰️ 2026-12-01 01:48
+  type: vmess
+  server: 170.239.86.176
+  port: 40708
+  uuid: 53005ac8-eed1-4e32-8183-7152e099877a
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /arki?ed=2048
+- name: V2Get🛰️ 2026-11-30 20:16
+  type: vless
+  server: 193.41.86.1
   port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
+  uuid: a184841a-15ac-49c1-a8b2-43a3867cd202
   udp: true
-- name: V2Get🛰️ 2026-10-27 17:14
-  type: ss
-  server: 82.38.31.66
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
+  network: grpc
+  tls: true
+  servername: 193.41.86.1
+  client-fingerprint: edge
+  alpn:
+  - http/1.1
+  grpc-opts:
+    grpc-service-name: ''
+- name: V2Get🛰️ 2026-11-30 20:32
+  type: vless
+  server: nl.alpheratzz.org
+  port: 8443
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
   udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: api-v1-6b09ce88.vmagnum.win
+  client-fingerprint: firefox
+  alpn:
+  - h2
 - name: V2Get🛰️ 2026-11-13 22:18
   type: ss
   server: 141.98.101.178
@@ -198,13 +252,6 @@ proxies:
   reality-opts:
     public-key: FdZlh9FC4ay9OGnKG6K_iNqhz1I3tWDfNZhxrDYuQl8
     short-id: 7da3ba09a037e956
-- name: V2Get🛰️ 2026-11-07 19:18
-  type: ss
-  server: 149.40.57.133
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: V2Get🛰️ 2026-11-07 22:08
   type: ss
   server: 79.127.184.104
@@ -288,20 +335,6 @@ proxies:
   reality-opts:
     public-key: fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI
     short-id: 3cbc3d737fb9c4af
-- name: V2Get🛰️ 2026-11-25 20:04
-  type: vless
-  server: hw7.jirjirakirani.com
-  port: 993
-  uuid: 52406fc7-b008-4985-8de1-4bc43b2b873a
-  udp: true
-  network: ws
-  tls: true
-  servername: hw7.jirjirakirani.com.
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
-  ws-opts:
-    path: /
 - name: V2Get🛰️ 2026-11-26 21:17
   type: vless
   server: 78.159.246.83
@@ -418,21 +451,7 @@ proxies:
   client-fingerprint: edge
   alpn:
   - h2
-- name: V2Get🛰️ 2026-11-30 20:16
-  type: vless
-  server: 193.41.86.1
-  port: 443
-  uuid: a184841a-15ac-49c1-a8b2-43a3867cd202
-  udp: true
-  network: grpc
-  tls: true
-  servername: 193.41.86.1
-  client-fingerprint: edge
-  alpn:
-  - http/1.1
-  grpc-opts:
-    grpc-service-name: ''
-- name: V2Get🛰️ 2026-11-30 20:32
+- name: 'V2Get🛰️ 2026-11-30 20:32 #2'
   type: vless
   server: 196.240.125.13
   port: 8443
@@ -443,19 +462,6 @@ proxies:
   tls: true
   servername: api-v1-6b09ce88.vmagnum.win
   client-fingerprint: firefox
-- name: 'V2Get🛰️ 2026-11-30 20:32 #2'
-  type: vless
-  server: nl.alpheratzz.org
-  port: 8443
-  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: api-v1-6b09ce88.vmagnum.win
-  client-fingerprint: firefox
-  alpn:
-  - h2
 - name: V2Get🛰️ 2026-12-01 01:55
   type: vless
   server: 196.198.111.189
@@ -909,17 +915,6 @@ proxies:
   cipher: 2022-blake3-aes-256-gcm
   password: bxT/Ep9yGAuxzL3/E8J8iM+poJ02g618I0nef8TbMjI=:eIVbxnNerPW2hTw24XikoGUlVFaFj0XYLAWaBnThcgI=
   udp: true
-- name: V2Get🛰️ 2026-12-01 01:48
-  type: vmess
-  server: 170.239.86.176
-  port: 40708
-  uuid: 53005ac8-eed1-4e32-8183-7152e099877a
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /arki?ed=2048
 - name: V2Get🛰️ 2026-12-01 00:23
   type: vless
   server: 66.81.247.149
@@ -1161,6 +1156,40 @@ proxies:
   client-fingerprint: edge
   grpc-opts:
     grpc-service-name: v3-bebepf-globalinetforallalwaysandneverbanyoubelieveme-com
+- name: 'V2Get🛰️ 2026-11-30 23:38 #2'
+  type: vless
+  server: 45.86.158.162
+  port: 443
+  uuid: c10f1664-7c10-4da9-b4bd-93709829fc52
+  udp: true
+  network: tcp
+  tls: true
+  servername: b005aet.us13.h1clayd.click
+  reality-opts:
+    public-key: pwJIjeAFZfGbwK8y0swcB3i9Zr8q01Rkx_6kX_-YLQU
+    short-id: b362b8261b8be88f
+- name: 'V2Get🛰️ 2026-11-30 23:38 #3'
+  type: vless
+  server: opdhly.salamatradio.net
+  port: 443
+  uuid: bd9cd55f-b908-4474-ac00-9d6e96c14393
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: addons.mozilla.org
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 7-zzxpMNgtLd8Q1pO2nNlncfEi3SZssv5Co1geCu_x0
+    short-id: b9efe110be803f58
+- name: 'V2Get🛰️ 2026-11-30 23:38 #4'
+  type: vless
+  server: 15.188.137.70
+  port: 22224
+  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
+  udp: true
+  network: tcp
+  skip-cert-verify: true
 - name: V2Get🔓 2026-11-30 10:31 (F&F 1)
   type: vless
   server: 104.19.13.194
@@ -2281,166 +2310,166 @@ proxies:
     path: /57252d2116d6439f
     headers:
       Host: h3.1free.us.ci
-- name: V2Get🔓 2026-11-27 18:34 (F&F 1)
+- name: V2Get🔓 2026-11-28 12:40 (F&F 1)
   type: vless
   server: 104.19.13.194
   port: 443
-  uuid: 53580685-9d8b-42ca-9b84-c93765d9b952
+  uuid: b919e303-fc61-490b-932e-0db7ced5f4d4
   udp: true
   network: ws
   tls: true
-  servername: institutes-creativity-cards-affairs.trycloudflare.com
+  servername: argo-n507-p20000.carolyn123.com
   client-fingerprint: unsafe
   alpn:
   - http/1.1
   ws-opts:
-    path: /vl-53580685
+    path: /ws
     headers:
-      Host: institutes-creativity-cards-affairs.trycloudflare.com
-- name: V2Get🔓 2026-11-27 18:34 (F&F 2)
+      Host: argo-n507-p20000.carolyn123.com
+- name: V2Get🔓 2026-11-28 12:40 (F&F 2)
   type: vless
   server: 104.17.102.202
   port: 443
-  uuid: 53580685-9d8b-42ca-9b84-c93765d9b952
+  uuid: b919e303-fc61-490b-932e-0db7ced5f4d4
   udp: true
   network: ws
   tls: true
-  servername: institutes-creativity-cards-affairs.trycloudflare.com
+  servername: argo-n507-p20000.carolyn123.com
   client-fingerprint: unsafe
   alpn:
   - http/1.1
   ws-opts:
-    path: /vl-53580685
+    path: /ws
     headers:
-      Host: institutes-creativity-cards-affairs.trycloudflare.com
-- name: V2Get🔓 2026-11-27 18:34 (F&F 3)
+      Host: argo-n507-p20000.carolyn123.com
+- name: V2Get🔓 2026-11-28 12:40 (F&F 3)
   type: vless
   server: 104.17.33.174
   port: 443
-  uuid: 53580685-9d8b-42ca-9b84-c93765d9b952
+  uuid: b919e303-fc61-490b-932e-0db7ced5f4d4
   udp: true
   network: ws
   tls: true
-  servername: institutes-creativity-cards-affairs.trycloudflare.com
+  servername: argo-n507-p20000.carolyn123.com
   client-fingerprint: unsafe
   alpn:
   - http/1.1
   ws-opts:
-    path: /vl-53580685
+    path: /ws
     headers:
-      Host: institutes-creativity-cards-affairs.trycloudflare.com
-- name: V2Get🔓 2026-11-27 18:34 (F&F 4)
+      Host: argo-n507-p20000.carolyn123.com
+- name: V2Get🔓 2026-11-28 12:40 (F&F 4)
   type: vless
   server: 104.19.0.111
   port: 443
-  uuid: 53580685-9d8b-42ca-9b84-c93765d9b952
+  uuid: b919e303-fc61-490b-932e-0db7ced5f4d4
   udp: true
   network: ws
   tls: true
-  servername: institutes-creativity-cards-affairs.trycloudflare.com
+  servername: argo-n507-p20000.carolyn123.com
   client-fingerprint: unsafe
   alpn:
   - http/1.1
   ws-opts:
-    path: /vl-53580685
+    path: /ws
     headers:
-      Host: institutes-creativity-cards-affairs.trycloudflare.com
-- name: V2Get🔓 2026-11-27 18:34 (F&F 5)
+      Host: argo-n507-p20000.carolyn123.com
+- name: V2Get🔓 2026-11-28 12:40 (F&F 5)
   type: vless
   server: 104.19.95.104
   port: 443
-  uuid: 53580685-9d8b-42ca-9b84-c93765d9b952
+  uuid: b919e303-fc61-490b-932e-0db7ced5f4d4
   udp: true
   network: ws
   tls: true
-  servername: institutes-creativity-cards-affairs.trycloudflare.com
+  servername: argo-n507-p20000.carolyn123.com
   client-fingerprint: unsafe
   alpn:
   - http/1.1
   ws-opts:
-    path: /vl-53580685
+    path: /ws
     headers:
-      Host: institutes-creativity-cards-affairs.trycloudflare.com
-- name: V2Get🔓 2026-11-27 18:34 (F&F 6)
+      Host: argo-n507-p20000.carolyn123.com
+- name: V2Get🔓 2026-11-28 12:40 (F&F 6)
   type: vless
   server: 198.41.208.177
   port: 443
-  uuid: 53580685-9d8b-42ca-9b84-c93765d9b952
+  uuid: b919e303-fc61-490b-932e-0db7ced5f4d4
   udp: true
   network: ws
   tls: true
-  servername: institutes-creativity-cards-affairs.trycloudflare.com
+  servername: argo-n507-p20000.carolyn123.com
   client-fingerprint: unsafe
   alpn:
   - http/1.1
   ws-opts:
-    path: /vl-53580685
+    path: /ws
     headers:
-      Host: institutes-creativity-cards-affairs.trycloudflare.com
-- name: V2Get🔓 2026-11-27 18:34 (F&F 7)
+      Host: argo-n507-p20000.carolyn123.com
+- name: V2Get🔓 2026-11-28 12:40 (F&F 7)
   type: vless
   server: 172.67.152.132
   port: 443
-  uuid: 53580685-9d8b-42ca-9b84-c93765d9b952
+  uuid: b919e303-fc61-490b-932e-0db7ced5f4d4
   udp: true
   network: ws
   tls: true
-  servername: institutes-creativity-cards-affairs.trycloudflare.com
+  servername: argo-n507-p20000.carolyn123.com
   client-fingerprint: unsafe
   alpn:
   - http/1.1
   ws-opts:
-    path: /vl-53580685
+    path: /ws
     headers:
-      Host: institutes-creativity-cards-affairs.trycloudflare.com
-- name: V2Get🔓 2026-11-27 18:34 (F&F 8)
+      Host: argo-n507-p20000.carolyn123.com
+- name: V2Get🔓 2026-11-28 12:40 (F&F 8)
   type: vless
   server: 172.67.153.61
   port: 443
-  uuid: 53580685-9d8b-42ca-9b84-c93765d9b952
+  uuid: b919e303-fc61-490b-932e-0db7ced5f4d4
   udp: true
   network: ws
   tls: true
-  servername: institutes-creativity-cards-affairs.trycloudflare.com
+  servername: argo-n507-p20000.carolyn123.com
   client-fingerprint: unsafe
   alpn:
   - http/1.1
   ws-opts:
-    path: /vl-53580685
+    path: /ws
     headers:
-      Host: institutes-creativity-cards-affairs.trycloudflare.com
-- name: V2Get🔓 2026-11-27 18:34 (F&F 9)
+      Host: argo-n507-p20000.carolyn123.com
+- name: V2Get🔓 2026-11-28 12:40 (F&F 9)
   type: vless
   server: 198.41.208.70
   port: 443
-  uuid: 53580685-9d8b-42ca-9b84-c93765d9b952
+  uuid: b919e303-fc61-490b-932e-0db7ced5f4d4
   udp: true
   network: ws
   tls: true
-  servername: institutes-creativity-cards-affairs.trycloudflare.com
+  servername: argo-n507-p20000.carolyn123.com
   client-fingerprint: unsafe
   alpn:
   - http/1.1
   ws-opts:
-    path: /vl-53580685
+    path: /ws
     headers:
-      Host: institutes-creativity-cards-affairs.trycloudflare.com
-- name: V2Get🔓 2026-11-27 18:34 (F&F 10)
+      Host: argo-n507-p20000.carolyn123.com
+- name: V2Get🔓 2026-11-28 12:40 (F&F 10)
   type: vless
   server: 172.67.153.81
   port: 443
-  uuid: 53580685-9d8b-42ca-9b84-c93765d9b952
+  uuid: b919e303-fc61-490b-932e-0db7ced5f4d4
   udp: true
   network: ws
   tls: true
-  servername: institutes-creativity-cards-affairs.trycloudflare.com
+  servername: argo-n507-p20000.carolyn123.com
   client-fingerprint: unsafe
   alpn:
   - http/1.1
   ws-opts:
-    path: /vl-53580685
+    path: /ws
     headers:
-      Host: institutes-creativity-cards-affairs.trycloudflare.com
+      Host: argo-n507-p20000.carolyn123.com
 - name: V2Get🔓 2026-11-27 10:03 (F&F 1)
   type: vless
   server: 104.19.13.194
@@ -2618,13 +2647,14 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-01 00:55 #9'
   - V2Get🛰️ 2026-11-22 15:48
   - 'V2Get🛰️ 2026-11-22 15:48 #2'
-  - V2Get🛰️ 2026-10-22 21:29
-  - 'V2Get🛰️ 2026-10-22 21:29 #2'
-  - 'V2Get🛰️ 2026-10-22 21:29 #3'
-  - V2Get🛰️ 2026-10-27 17:14
+  - V2Get🛰️ 2026-10-18 22:59
+  - V2Get🛰️ 2026-11-17 15:03
+  - V2Get🛰️ 2026-11-25 20:04
+  - V2Get🛰️ 2026-12-01 01:48
+  - V2Get🛰️ 2026-11-30 20:16
+  - V2Get🛰️ 2026-11-30 20:32
   - V2Get🛰️ 2026-11-13 22:18
   - V2Get🛰️ 2026-11-28 23:39
-  - V2Get🛰️ 2026-11-07 19:18
   - V2Get🛰️ 2026-11-07 22:08
   - V2Get🛰️ 2026-11-16 21:19
   - V2Get🛰️ 2026-11-19 10:03
@@ -2633,7 +2663,6 @@ proxy-groups:
   - V2Get🛰️ 2026-11-22 12:58
   - V2Get🛰️ 2026-11-24 09:14
   - V2Get🛰️ 2026-11-24 21:29
-  - V2Get🛰️ 2026-11-25 20:04
   - V2Get🛰️ 2026-11-26 21:17
   - V2Get🛰️ 2026-11-28 11:09
   - V2Get🛰️ 2026-11-28 14:25
@@ -2643,8 +2672,6 @@ proxy-groups:
   - V2Get🛰️ 2026-11-30 12:46
   - V2Get🛰️ 2026-11-30 17:16
   - V2Get🛰️ 2026-11-30 18:43
-  - V2Get🛰️ 2026-11-30 20:16
-  - V2Get🛰️ 2026-11-30 20:32
   - 'V2Get🛰️ 2026-11-30 20:32 #2'
   - V2Get🛰️ 2026-12-01 01:55
   - 'V2Get🛰️ 2026-12-01 01:55 #2'
@@ -2684,7 +2711,6 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-01 01:47 #4'
   - 'V2Get🛰️ 2026-12-01 01:47 #5'
   - V2Get🛰️ 2026-12-01 01:49
-  - V2Get🛰️ 2026-12-01 01:48
   - V2Get🛰️ 2026-12-01 00:23
   - 'V2Get🛰️ 2026-12-01 01:07 #2'
   - V2Get🛰️ 2026-12-01 00:37
@@ -2707,6 +2733,9 @@ proxy-groups:
   - 'V2Get🛰️ 2026-11-30 23:29 #5'
   - V2Get🛰️ 2026-11-30 23:37
   - V2Get🛰️ 2026-11-30 23:38
+  - 'V2Get🛰️ 2026-11-30 23:38 #2'
+  - 'V2Get🛰️ 2026-11-30 23:38 #3'
+  - 'V2Get🛰️ 2026-11-30 23:38 #4'
   - V2Get🔓 2026-11-30 10:31 (F&F 1)
   - V2Get🔓 2026-11-30 10:31 (F&F 2)
   - V2Get🔓 2026-11-30 10:31 (F&F 3)
@@ -2777,16 +2806,16 @@ proxy-groups:
   - V2Get🔓 2026-11-29 08:39 (F&F 8)
   - V2Get🔓 2026-11-29 08:39 (F&F 9)
   - V2Get🔓 2026-11-29 08:39 (F&F 10)
-  - V2Get🔓 2026-11-27 18:34 (F&F 1)
-  - V2Get🔓 2026-11-27 18:34 (F&F 2)
-  - V2Get🔓 2026-11-27 18:34 (F&F 3)
-  - V2Get🔓 2026-11-27 18:34 (F&F 4)
-  - V2Get🔓 2026-11-27 18:34 (F&F 5)
-  - V2Get🔓 2026-11-27 18:34 (F&F 6)
-  - V2Get🔓 2026-11-27 18:34 (F&F 7)
-  - V2Get🔓 2026-11-27 18:34 (F&F 8)
-  - V2Get🔓 2026-11-27 18:34 (F&F 9)
-  - V2Get🔓 2026-11-27 18:34 (F&F 10)
+  - V2Get🔓 2026-11-28 12:40 (F&F 1)
+  - V2Get🔓 2026-11-28 12:40 (F&F 2)
+  - V2Get🔓 2026-11-28 12:40 (F&F 3)
+  - V2Get🔓 2026-11-28 12:40 (F&F 4)
+  - V2Get🔓 2026-11-28 12:40 (F&F 5)
+  - V2Get🔓 2026-11-28 12:40 (F&F 6)
+  - V2Get🔓 2026-11-28 12:40 (F&F 7)
+  - V2Get🔓 2026-11-28 12:40 (F&F 8)
+  - V2Get🔓 2026-11-28 12:40 (F&F 9)
+  - V2Get🔓 2026-11-28 12:40 (F&F 10)
   - V2Get🔓 2026-11-27 10:03 (F&F 1)
   - V2Get🔓 2026-11-27 10:03 (F&F 2)
   - V2Get🔓 2026-11-27 10:03 (F&F 3)
@@ -2814,13 +2843,14 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-01 00:55 #9'
   - V2Get🛰️ 2026-11-22 15:48
   - 'V2Get🛰️ 2026-11-22 15:48 #2'
-  - V2Get🛰️ 2026-10-22 21:29
-  - 'V2Get🛰️ 2026-10-22 21:29 #2'
-  - 'V2Get🛰️ 2026-10-22 21:29 #3'
-  - V2Get🛰️ 2026-10-27 17:14
+  - V2Get🛰️ 2026-10-18 22:59
+  - V2Get🛰️ 2026-11-17 15:03
+  - V2Get🛰️ 2026-11-25 20:04
+  - V2Get🛰️ 2026-12-01 01:48
+  - V2Get🛰️ 2026-11-30 20:16
+  - V2Get🛰️ 2026-11-30 20:32
   - V2Get🛰️ 2026-11-13 22:18
   - V2Get🛰️ 2026-11-28 23:39
-  - V2Get🛰️ 2026-11-07 19:18
   - V2Get🛰️ 2026-11-07 22:08
   - V2Get🛰️ 2026-11-16 21:19
   - V2Get🛰️ 2026-11-19 10:03
@@ -2829,7 +2859,6 @@ proxy-groups:
   - V2Get🛰️ 2026-11-22 12:58
   - V2Get🛰️ 2026-11-24 09:14
   - V2Get🛰️ 2026-11-24 21:29
-  - V2Get🛰️ 2026-11-25 20:04
   - V2Get🛰️ 2026-11-26 21:17
   - V2Get🛰️ 2026-11-28 11:09
   - V2Get🛰️ 2026-11-28 14:25
@@ -2839,8 +2868,6 @@ proxy-groups:
   - V2Get🛰️ 2026-11-30 12:46
   - V2Get🛰️ 2026-11-30 17:16
   - V2Get🛰️ 2026-11-30 18:43
-  - V2Get🛰️ 2026-11-30 20:16
-  - V2Get🛰️ 2026-11-30 20:32
   - 'V2Get🛰️ 2026-11-30 20:32 #2'
   - V2Get🛰️ 2026-12-01 01:55
   - 'V2Get🛰️ 2026-12-01 01:55 #2'
@@ -2880,7 +2907,6 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-01 01:47 #4'
   - 'V2Get🛰️ 2026-12-01 01:47 #5'
   - V2Get🛰️ 2026-12-01 01:49
-  - V2Get🛰️ 2026-12-01 01:48
   - V2Get🛰️ 2026-12-01 00:23
   - 'V2Get🛰️ 2026-12-01 01:07 #2'
   - V2Get🛰️ 2026-12-01 00:37
@@ -2903,6 +2929,9 @@ proxy-groups:
   - 'V2Get🛰️ 2026-11-30 23:29 #5'
   - V2Get🛰️ 2026-11-30 23:37
   - V2Get🛰️ 2026-11-30 23:38
+  - 'V2Get🛰️ 2026-11-30 23:38 #2'
+  - 'V2Get🛰️ 2026-11-30 23:38 #3'
+  - 'V2Get🛰️ 2026-11-30 23:38 #4'
   - V2Get🔓 2026-11-30 10:31 (F&F 1)
   - V2Get🔓 2026-11-30 10:31 (F&F 2)
   - V2Get🔓 2026-11-30 10:31 (F&F 3)
@@ -2973,16 +3002,16 @@ proxy-groups:
   - V2Get🔓 2026-11-29 08:39 (F&F 8)
   - V2Get🔓 2026-11-29 08:39 (F&F 9)
   - V2Get🔓 2026-11-29 08:39 (F&F 10)
-  - V2Get🔓 2026-11-27 18:34 (F&F 1)
-  - V2Get🔓 2026-11-27 18:34 (F&F 2)
-  - V2Get🔓 2026-11-27 18:34 (F&F 3)
-  - V2Get🔓 2026-11-27 18:34 (F&F 4)
-  - V2Get🔓 2026-11-27 18:34 (F&F 5)
-  - V2Get🔓 2026-11-27 18:34 (F&F 6)
-  - V2Get🔓 2026-11-27 18:34 (F&F 7)
-  - V2Get🔓 2026-11-27 18:34 (F&F 8)
-  - V2Get🔓 2026-11-27 18:34 (F&F 9)
-  - V2Get🔓 2026-11-27 18:34 (F&F 10)
+  - V2Get🔓 2026-11-28 12:40 (F&F 1)
+  - V2Get🔓 2026-11-28 12:40 (F&F 2)
+  - V2Get🔓 2026-11-28 12:40 (F&F 3)
+  - V2Get🔓 2026-11-28 12:40 (F&F 4)
+  - V2Get🔓 2026-11-28 12:40 (F&F 5)
+  - V2Get🔓 2026-11-28 12:40 (F&F 6)
+  - V2Get🔓 2026-11-28 12:40 (F&F 7)
+  - V2Get🔓 2026-11-28 12:40 (F&F 8)
+  - V2Get🔓 2026-11-28 12:40 (F&F 9)
+  - V2Get🔓 2026-11-28 12:40 (F&F 10)
   - V2Get🔓 2026-11-27 10:03 (F&F 1)
   - V2Get🔓 2026-11-27 10:03 (F&F 2)
   - V2Get🔓 2026-11-27 10:03 (F&F 3)
