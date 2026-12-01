@@ -149,6 +149,38 @@ proxies:
     path: ?28
     headers:
       Host: mitivpn-mitivpn--mitivpn.global.ssl.fastly.net
+- name: V2Get🛰️ 2026-11-30 20:17
+  type: vless
+  server: 196.240.125.14
+  port: 8443
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: api-v1-6b09ce88.vmagnum.win
+  client-fingerprint: firefox
+- name: V2Get🛰️ 2026-12-01 09:56
+  type: ss
+  server: 3.8.136.31
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+  udp: true
+- name: V2Get🛰️ 2026-11-25 20:04
+  type: vless
+  server: hw7.jirjirakirani.com
+  port: 993
+  uuid: 52406fc7-b008-4985-8de1-4bc43b2b873a
+  udp: true
+  network: ws
+  tls: true
+  servername: hw7.jirjirakirani.com.
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /
 - name: V2Get🛰️ 2026-10-22 21:27
   type: vmess
   server: 67.220.85.46
@@ -165,20 +197,6 @@ proxies:
   cipher: aes-128-gcm
   password: shadowsocks
   udp: true
-- name: V2Get🛰️ 2026-11-25 20:04
-  type: vless
-  server: hw7.jirjirakirani.com
-  port: 993
-  uuid: 52406fc7-b008-4985-8de1-4bc43b2b873a
-  udp: true
-  network: ws
-  tls: true
-  servername: hw7.jirjirakirani.com.
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
-  ws-opts:
-    path: /
 - name: V2Get🛰️ 2026-11-28 08:34
   type: ss
   server: 8.211.56.24
@@ -224,13 +242,6 @@ proxies:
   - http/1.1
   grpc-opts:
     grpc-service-name: ''
-- name: V2Get🛰️ 2026-12-01 09:56
-  type: ss
-  server: 3.8.136.31
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-  udp: true
 - name: 'V2Get🛰️ 2026-12-01 09:56 #2'
   type: vless
   server: 185.145.245.110
@@ -363,17 +374,6 @@ proxies:
   reality-opts:
     public-key: zIHFpNtKYjBFcy87epOyQ29Fj_oHSTUMNDKU48mch00
     short-id: a1bb1245
-- name: V2Get🛰️ 2026-11-30 20:17
-  type: vless
-  server: 196.240.125.14
-  port: 8443
-  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: api-v1-6b09ce88.vmagnum.win
-  client-fingerprint: firefox
 - name: V2Get🛰️ 2026-12-01 01:38
   type: hysteria2
   server: 128.140.7.223
@@ -3659,14 +3659,15 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-01 00:55 #9'
   - V2Get🛰️ 2026-11-22 15:48
   - 'V2Get🛰️ 2026-11-22 15:48 #2'
+  - V2Get🛰️ 2026-11-30 20:17
+  - V2Get🛰️ 2026-12-01 09:56
+  - V2Get🛰️ 2026-11-25 20:04
   - V2Get🛰️ 2026-10-22 21:27
   - V2Get🛰️ 2026-11-13 22:18
-  - V2Get🛰️ 2026-11-25 20:04
   - V2Get🛰️ 2026-11-28 08:34
   - V2Get🛰️ 2026-11-30 11:01
   - V2Get🛰️ 2026-12-01 01:48
   - V2Get🛰️ 2026-11-30 20:16
-  - V2Get🛰️ 2026-12-01 09:56
   - 'V2Get🛰️ 2026-12-01 09:56 #2'
   - V2Get🛰️ 2026-10-27 17:13
   - V2Get🛰️ 2026-10-27 17:14
@@ -3678,7 +3679,6 @@ proxy-groups:
   - V2Get🛰️ 2026-11-29 18:56
   - V2Get🛰️ 2026-11-30 17:16
   - V2Get🛰️ 2026-11-30 19:44
-  - V2Get🛰️ 2026-11-30 20:17
   - V2Get🛰️ 2026-12-01 01:38
   - V2Get🛰️ 2026-12-01 10:09
   - 'V2Get🛰️ 2026-12-01 10:09 #2'
@@ -3925,14 +3925,15 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-01 00:55 #9'
   - V2Get🛰️ 2026-11-22 15:48
   - 'V2Get🛰️ 2026-11-22 15:48 #2'
+  - V2Get🛰️ 2026-11-30 20:17
+  - V2Get🛰️ 2026-12-01 09:56
+  - V2Get🛰️ 2026-11-25 20:04
   - V2Get🛰️ 2026-10-22 21:27
   - V2Get🛰️ 2026-11-13 22:18
-  - V2Get🛰️ 2026-11-25 20:04
   - V2Get🛰️ 2026-11-28 08:34
   - V2Get🛰️ 2026-11-30 11:01
   - V2Get🛰️ 2026-12-01 01:48
   - V2Get🛰️ 2026-11-30 20:16
-  - V2Get🛰️ 2026-12-01 09:56
   - 'V2Get🛰️ 2026-12-01 09:56 #2'
   - V2Get🛰️ 2026-10-27 17:13
   - V2Get🛰️ 2026-10-27 17:14
@@ -3944,7 +3945,6 @@ proxy-groups:
   - V2Get🛰️ 2026-11-29 18:56
   - V2Get🛰️ 2026-11-30 17:16
   - V2Get🛰️ 2026-11-30 19:44
-  - V2Get🛰️ 2026-11-30 20:17
   - V2Get🛰️ 2026-12-01 01:38
   - V2Get🛰️ 2026-12-01 10:09
   - 'V2Get🛰️ 2026-12-01 10:09 #2'
