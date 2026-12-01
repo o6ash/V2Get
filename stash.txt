@@ -135,15 +135,30 @@ proxies:
     path: ?28
     headers:
       Host: mitivpn-mitivpn--mitivpn.global.ssl.fastly.net
-- name: V2Get🛰️ 2026-10-22 21:27
-  type: vmess
-  server: 67.220.85.46
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
+- name: V2Get🛰️ 2026-11-25 20:04
+  type: vless
+  server: hw7.jirjirakirani.com
+  port: 993
+  uuid: 52406fc7-b008-4985-8de1-4bc43b2b873a
+  udp: true
+  network: ws
+  tls: true
+  servername: hw7.jirjirakirani.com.
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /
+- name: V2Get🛰️ 2026-12-01 14:57
+  type: vless
+  server: 216.106.187.170
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
   udp: true
   network: tcp
+  tls: true
+  servername: kuruish.org
+  client-fingerprint: chrome
 - name: V2Get🛰️ 2026-11-30 23:17
   type: vless
   server: 104.24.92.11
@@ -832,14 +847,6 @@ proxies:
   - http/1.1
   ws-opts:
     path: /spws
-- name: 'V2Get🛰️ 2026-12-01 13:09 #3'
-  type: vless
-  server: sevira.helpower.ir
-  port: 31204
-  uuid: c9502a43-d870-459d-aea3-3f245f06157f
-  udp: true
-  network: tcp
-  skip-cert-verify: true
 - name: V2Get🔓 2026-12-01 14:53 (F&F 1)
   type: vless
   server: 104.19.13.194
@@ -3415,7 +3422,8 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-01 00:55 #7'
   - V2Get🛰️ 2026-11-22 15:48
   - 'V2Get🛰️ 2026-11-22 15:48 #2'
-  - V2Get🛰️ 2026-10-22 21:27
+  - V2Get🛰️ 2026-11-25 20:04
+  - V2Get🛰️ 2026-12-01 14:57
   - V2Get🛰️ 2026-11-30 23:17
   - V2Get🛰️ 2026-12-01 14:56
   - V2Get🛰️ 2026-10-27 17:38
@@ -3471,7 +3479,6 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-01 13:08 #3'
   - V2Get🛰️ 2026-12-01 13:09
   - 'V2Get🛰️ 2026-12-01 13:09 #2'
-  - 'V2Get🛰️ 2026-12-01 13:09 #3'
   - V2Get🔓 2026-12-01 14:53 (F&F 1)
   - V2Get🔓 2026-12-01 14:53 (F&F 2)
   - V2Get🔓 2026-12-01 14:53 (F&F 3)
@@ -3647,7 +3654,8 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-01 00:55 #7'
   - V2Get🛰️ 2026-11-22 15:48
   - 'V2Get🛰️ 2026-11-22 15:48 #2'
-  - V2Get🛰️ 2026-10-22 21:27
+  - V2Get🛰️ 2026-11-25 20:04
+  - V2Get🛰️ 2026-12-01 14:57
   - V2Get🛰️ 2026-11-30 23:17
   - V2Get🛰️ 2026-12-01 14:56
   - V2Get🛰️ 2026-10-27 17:38
@@ -3703,7 +3711,6 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-01 13:08 #3'
   - V2Get🛰️ 2026-12-01 13:09
   - 'V2Get🛰️ 2026-12-01 13:09 #2'
-  - 'V2Get🛰️ 2026-12-01 13:09 #3'
   - V2Get🔓 2026-12-01 14:53 (F&F 1)
   - V2Get🔓 2026-12-01 14:53 (F&F 2)
   - V2Get🔓 2026-12-01 14:53 (F&F 3)
