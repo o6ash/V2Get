@@ -119,6 +119,27 @@ proxies:
     path: /
     headers:
       Host: blog----mitivpn.global.ssl.fastly.net
+- name: V2Get🛰️ 2026-12-02 16:15
+  type: vless
+  server: 149.88.106.72
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: V2Get🛰️ 2026-11-13 22:18
+  type: ss
+  server: 141.98.101.178
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
 - name: V2Get🛰️ 2026-10-20 23:12
   type: vmess
   server: 67.220.95.3
@@ -265,13 +286,6 @@ proxies:
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: V2Get🛰️ 2026-11-13 22:18
-  type: ss
-  server: 141.98.101.178
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
   udp: true
 - name: V2Get🛰️ 2026-11-14 02:48
   type: ss
@@ -601,20 +615,6 @@ proxies:
   tls: true
   servername: api-v1-6b0eb825.vmagnum.win
   client-fingerprint: firefox
-- name: V2Get🛰️ 2026-12-02 16:15
-  type: vless
-  server: 149.88.106.72
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
 - name: 'V2Get🛰️ 2026-12-02 16:15 #2'
   type: ss
   server: trtn.fusetea.ir
@@ -2236,6 +2236,8 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-01 00:55 #7'
   - 'V2Get🛰️ 2026-12-01 00:55 #8'
   - 'V2Get🛰️ 2026-12-01 00:55 #9'
+  - V2Get🛰️ 2026-12-02 16:15
+  - V2Get🛰️ 2026-11-13 22:18
   - V2Get🛰️ 2026-10-20 23:12
   - V2Get🛰️ 2026-10-22 21:27
   - V2Get🛰️ 2026-10-25 19:10
@@ -2252,7 +2254,6 @@ proxy-groups:
   - V2Get🛰️ 2026-11-07 19:19
   - V2Get🛰️ 2026-11-12 11:34
   - V2Get🛰️ 2026-11-13 16:04
-  - V2Get🛰️ 2026-11-13 22:18
   - V2Get🛰️ 2026-11-14 02:48
   - V2Get🛰️ 2026-11-16 11:04
   - V2Get🛰️ 2026-11-17 20:48
@@ -2281,7 +2282,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-01 20:10
   - V2Get🛰️ 2026-12-02 13:44
   - V2Get🛰️ 2026-12-02 13:45
-  - V2Get🛰️ 2026-12-02 16:15
   - 'V2Get🛰️ 2026-12-02 16:15 #2'
   - V2Get🛰️ 2026-12-02 19:00
   - 'V2Get🛰️ 2026-12-02 19:00 #2'
@@ -2411,6 +2411,8 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-01 00:55 #7'
   - 'V2Get🛰️ 2026-12-01 00:55 #8'
   - 'V2Get🛰️ 2026-12-01 00:55 #9'
+  - V2Get🛰️ 2026-12-02 16:15
+  - V2Get🛰️ 2026-11-13 22:18
   - V2Get🛰️ 2026-10-20 23:12
   - V2Get🛰️ 2026-10-22 21:27
   - V2Get🛰️ 2026-10-25 19:10
@@ -2427,7 +2429,6 @@ proxy-groups:
   - V2Get🛰️ 2026-11-07 19:19
   - V2Get🛰️ 2026-11-12 11:34
   - V2Get🛰️ 2026-11-13 16:04
-  - V2Get🛰️ 2026-11-13 22:18
   - V2Get🛰️ 2026-11-14 02:48
   - V2Get🛰️ 2026-11-16 11:04
   - V2Get🛰️ 2026-11-17 20:48
@@ -2456,7 +2457,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-01 20:10
   - V2Get🛰️ 2026-12-02 13:44
   - V2Get🛰️ 2026-12-02 13:45
-  - V2Get🛰️ 2026-12-02 16:15
   - 'V2Get🛰️ 2026-12-02 16:15 #2'
   - V2Get🛰️ 2026-12-02 19:00
   - 'V2Get🛰️ 2026-12-02 19:00 #2'
