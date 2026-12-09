@@ -392,6 +392,53 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: xMrq6WUbqFW0cYpxrX4vSXHSmV6PurRV
   udp: true
+- name: V2Get🛰️ 2026-11-13 22:18
+  type: ss
+  server: 141.98.101.178
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- name: V2Get🛰️ 2026-12-09 08:55
+  type: vless
+  server: res.plumstatic.com
+  port: 443
+  uuid: 397ed0a1-5afd-472b-b3d8-3112146bceef
+  udp: true
+  network: ws
+  tls: true
+  servername: res.plumstatic.com
+  client-fingerprint: chrome
+  ws-opts:
+    path: /ws
+- name: V2Get🛰️ 2026-12-08 03:01
+  type: vless
+  server: 4263735de24626gem.garluma.ir
+  port: 3393
+  uuid: 845f5627-0cbb-4bd1-b1ce-f50836a18ee9
+  udp: true
+  network: tcp
+  tls: true
+  servername: www.hetzner.com
+  client-fingerprint: chrome
+  alpn:
+  - h2
+  reality-opts:
+    public-key: UOa0v_JpSPRPMO6ABMM7tIir-GclotOVfnbI2WqJGVE
+    short-id: 9791feaccc1ca4d8
+- name: V2Get🛰️ 2026-12-08 21:01
+  type: vless
+  server: demsnp.welnax.ir
+  port: 2087
+  uuid: cf333cda-0935-5b11-3b59-2617f7f59afd
+  udp: true
+  network: xhttp
+  tls: true
+  servername: demsnp.welnax.ir
+  client-fingerprint: chrome
+  alpn:
+  - h2
+  - http/1.1
 - name: V2Get🛰️ 2026-12-09 23:04
   type: ss
   server: 3.70.177.91
@@ -440,42 +487,6 @@ proxies:
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-  udp: true
-- name: V2Get🛰️ 2026-11-20 12:35
-  type: ss
-  server: 47.254.128.109
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: V2Get🛰️ 2026-11-21 12:26
-  type: trojan
-  server: 188.114.97.0
-  port: 443
-  password: e7TTceggMwUMg+aFN:F4
-  udp: true
-  sni: Apkd964o1oghltGhhT0L0oF.PAGEs.DeV
-  alpn:
-  - http/1.1
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /tr/K6yFgCX8e93ySqOO4K?ed=2560
-    headers:
-      Host: apkd964o1oghltghht0l0of.pages.dev
-- name: V2Get🛰️ 2026-11-22 00:26
-  type: ss
-  server: 51.38.127.93
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: 2bys77ppnat6w2yg
-  udp: true
-- name: V2Get🛰️ 2026-11-23 15:13
-  type: ss
-  server: 57.129.138.142
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: 3trhawxytex6gj93
   udp: true
 - name: V2Get🛰️ 2026-11-23 15:28
   type: vless
@@ -713,21 +724,6 @@ proxies:
   reality-opts:
     public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
     short-id: 1c3e8241a8743df9
-- name: V2Get🛰️ 2026-12-08 03:01
-  type: vless
-  server: 4263735de24626gem.garluma.ir
-  port: 3393
-  uuid: 845f5627-0cbb-4bd1-b1ce-f50836a18ee9
-  udp: true
-  network: tcp
-  tls: true
-  servername: www.hetzner.com
-  client-fingerprint: chrome
-  alpn:
-  - h2
-  reality-opts:
-    public-key: UOa0v_JpSPRPMO6ABMM7tIir-GclotOVfnbI2WqJGVE
-    short-id: 9791feaccc1ca4d8
 - name: V2Get🛰️ 2026-12-08 18:45
   type: vless
   server: upload.plumstatic.com
@@ -761,19 +757,6 @@ proxies:
   tls: true
   servername: 6b128932-v4.cervantes.org.uk
   client-fingerprint: edge
-- name: V2Get🛰️ 2026-12-08 21:01
-  type: vless
-  server: demsnp.welnax.ir
-  port: 2087
-  uuid: cf333cda-0935-5b11-3b59-2617f7f59afd
-  udp: true
-  network: xhttp
-  tls: true
-  servername: demsnp.welnax.ir
-  client-fingerprint: chrome
-  alpn:
-  - h2
-  - http/1.1
 - name: V2Get🛰️ 2026-12-09 00:31
   type: ss
   server: leviko-it0888.shopingggg.ir
@@ -862,18 +845,6 @@ proxies:
   reality-opts:
     public-key: ev-NKBEGGWsoiRwEuzzU-3SV5XsFyjSyDTi4F601MH0
     short-id: 29455a3a790acbd0
-- name: V2Get🛰️ 2026-12-09 08:55
-  type: vless
-  server: res.plumstatic.com
-  port: 443
-  uuid: 397ed0a1-5afd-472b-b3d8-3112146bceef
-  udp: true
-  network: ws
-  tls: true
-  servername: res.plumstatic.com
-  client-fingerprint: chrome
-  ws-opts:
-    path: /ws
 - name: V2Get🛰️ 2026-12-09 09:52
   type: vless
   server: 168.119.97.118
@@ -1126,166 +1097,184 @@ proxies:
   reality-opts:
     public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
     short-id: 123abcdf
+- name: 'V2Get🛰️ 2026-12-09 22:39 #3'
+  type: vless
+  server: 132.243.242.40
+  port: 9543
+  uuid: 54b7761a-113d-4f4c-8552-95cf3e314f15
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: storage.yandexcloud.net
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
+    short-id: 123abcdf
+- name: V2Get🛰️ 2026-12-09 22:45
+  type: vless
+  server: 2a03:90c0:162:1::455
+  port: 443
+  uuid: 0fa6ded3-4ca7-4649-924e-7b296590c221
+  udp: true
+  network: xhttp
+  tls: true
+  servername: lockheart.info
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+- name: 'V2Get🛰️ 2026-12-09 22:45 #2'
+  type: vless
+  server: 2a03:90c0:162:1::455
+  port: 443
+  uuid: da54aa49-8cc6-4d96-9e27-96353b62c31e
+  udp: true
+  network: xhttp
+  tls: true
+  servername: blog.worldoftanks.eu
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
 - name: V2Get🔓 2026-12-09 21:58 (F&F 1)
   type: vless
   server: 104.19.13.194
   port: 443
-  uuid: FCEAD694-2E27-4EEB-8836-9D4ACF3E028B
+  uuid: 326145ce-3a76-410d-9c40-6b1e0efcc3e8
   udp: true
   network: ws
   tls: true
-  servername: ws.liuzedong.ltd
+  servername: kfz.enzonic.dev
   client-fingerprint: unsafe
   alpn:
   - http/1.1
   ws-opts:
-    path: /ws?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-    headers:
-      Host: ws.liuzedong.ltd
+    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
 - name: V2Get🔓 2026-12-09 21:58 (F&F 2)
   type: vless
   server: 104.17.102.202
   port: 443
-  uuid: FCEAD694-2E27-4EEB-8836-9D4ACF3E028B
+  uuid: 326145ce-3a76-410d-9c40-6b1e0efcc3e8
   udp: true
   network: ws
   tls: true
-  servername: ws.liuzedong.ltd
+  servername: kfz.enzonic.dev
   client-fingerprint: unsafe
   alpn:
   - http/1.1
   ws-opts:
-    path: /ws?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-    headers:
-      Host: ws.liuzedong.ltd
+    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
 - name: V2Get🔓 2026-12-09 21:58 (F&F 3)
   type: vless
   server: 104.17.33.174
   port: 443
-  uuid: FCEAD694-2E27-4EEB-8836-9D4ACF3E028B
+  uuid: 326145ce-3a76-410d-9c40-6b1e0efcc3e8
   udp: true
   network: ws
   tls: true
-  servername: ws.liuzedong.ltd
+  servername: kfz.enzonic.dev
   client-fingerprint: unsafe
   alpn:
   - http/1.1
   ws-opts:
-    path: /ws?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-    headers:
-      Host: ws.liuzedong.ltd
+    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
 - name: V2Get🔓 2026-12-09 21:58 (F&F 4)
   type: vless
   server: 104.19.0.111
   port: 443
-  uuid: FCEAD694-2E27-4EEB-8836-9D4ACF3E028B
+  uuid: 326145ce-3a76-410d-9c40-6b1e0efcc3e8
   udp: true
   network: ws
   tls: true
-  servername: ws.liuzedong.ltd
+  servername: kfz.enzonic.dev
   client-fingerprint: unsafe
   alpn:
   - http/1.1
   ws-opts:
-    path: /ws?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-    headers:
-      Host: ws.liuzedong.ltd
+    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
 - name: V2Get🔓 2026-12-09 21:58 (F&F 5)
   type: vless
   server: 104.19.95.104
   port: 443
-  uuid: FCEAD694-2E27-4EEB-8836-9D4ACF3E028B
+  uuid: 326145ce-3a76-410d-9c40-6b1e0efcc3e8
   udp: true
   network: ws
   tls: true
-  servername: ws.liuzedong.ltd
+  servername: kfz.enzonic.dev
   client-fingerprint: unsafe
   alpn:
   - http/1.1
   ws-opts:
-    path: /ws?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-    headers:
-      Host: ws.liuzedong.ltd
+    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
 - name: V2Get🔓 2026-12-09 21:58 (F&F 6)
   type: vless
   server: 198.41.208.177
   port: 443
-  uuid: FCEAD694-2E27-4EEB-8836-9D4ACF3E028B
+  uuid: 326145ce-3a76-410d-9c40-6b1e0efcc3e8
   udp: true
   network: ws
   tls: true
-  servername: ws.liuzedong.ltd
+  servername: kfz.enzonic.dev
   client-fingerprint: unsafe
   alpn:
   - http/1.1
   ws-opts:
-    path: /ws?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-    headers:
-      Host: ws.liuzedong.ltd
+    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
 - name: V2Get🔓 2026-12-09 21:58 (F&F 7)
   type: vless
   server: 172.67.152.132
   port: 443
-  uuid: FCEAD694-2E27-4EEB-8836-9D4ACF3E028B
+  uuid: 326145ce-3a76-410d-9c40-6b1e0efcc3e8
   udp: true
   network: ws
   tls: true
-  servername: ws.liuzedong.ltd
+  servername: kfz.enzonic.dev
   client-fingerprint: unsafe
   alpn:
   - http/1.1
   ws-opts:
-    path: /ws?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-    headers:
-      Host: ws.liuzedong.ltd
+    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
 - name: V2Get🔓 2026-12-09 21:58 (F&F 8)
   type: vless
   server: 172.67.153.61
   port: 443
-  uuid: FCEAD694-2E27-4EEB-8836-9D4ACF3E028B
+  uuid: 326145ce-3a76-410d-9c40-6b1e0efcc3e8
   udp: true
   network: ws
   tls: true
-  servername: ws.liuzedong.ltd
+  servername: kfz.enzonic.dev
   client-fingerprint: unsafe
   alpn:
   - http/1.1
   ws-opts:
-    path: /ws?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-    headers:
-      Host: ws.liuzedong.ltd
+    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
 - name: V2Get🔓 2026-12-09 21:58 (F&F 9)
   type: vless
   server: 198.41.208.70
   port: 443
-  uuid: FCEAD694-2E27-4EEB-8836-9D4ACF3E028B
+  uuid: 326145ce-3a76-410d-9c40-6b1e0efcc3e8
   udp: true
   network: ws
   tls: true
-  servername: ws.liuzedong.ltd
+  servername: kfz.enzonic.dev
   client-fingerprint: unsafe
   alpn:
   - http/1.1
   ws-opts:
-    path: /ws?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-    headers:
-      Host: ws.liuzedong.ltd
+    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
 - name: V2Get🔓 2026-12-09 21:58 (F&F 10)
   type: vless
   server: 172.67.153.81
   port: 443
-  uuid: FCEAD694-2E27-4EEB-8836-9D4ACF3E028B
+  uuid: 326145ce-3a76-410d-9c40-6b1e0efcc3e8
   udp: true
   network: ws
   tls: true
-  servername: ws.liuzedong.ltd
+  servername: kfz.enzonic.dev
   client-fingerprint: unsafe
   alpn:
   - http/1.1
   ws-opts:
-    path: /ws?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-    headers:
-      Host: ws.liuzedong.ltd
+    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
 - name: V2Get🔓 2026-12-09 16:38 (F&F 1)
   type: vless
   server: 104.19.13.194
@@ -3362,6 +3351,10 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-09 22:03 #28'
   - 'V2Get🛰️ 2026-12-09 22:03 #29'
   - 'V2Get🛰️ 2026-12-09 22:03 #30'
+  - V2Get🛰️ 2026-11-13 22:18
+  - V2Get🛰️ 2026-12-09 08:55
+  - V2Get🛰️ 2026-12-08 03:01
+  - V2Get🛰️ 2026-12-08 21:01
   - V2Get🛰️ 2026-12-09 23:04
   - V2Get🛰️ 2026-12-10 00:03
   - 'V2Get🛰️ 2026-12-10 00:03 #2'
@@ -3369,10 +3362,6 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-10 00:03 #4'
   - 'V2Get🛰️ 2026-12-10 00:03 #5'
   - 'V2Get🛰️ 2026-12-10 00:03 #6'
-  - V2Get🛰️ 2026-11-20 12:35
-  - V2Get🛰️ 2026-11-21 12:26
-  - V2Get🛰️ 2026-11-22 00:26
-  - V2Get🛰️ 2026-11-23 15:13
   - V2Get🛰️ 2026-11-23 15:28
   - V2Get🛰️ 2026-11-26 14:17
   - V2Get🛰️ 2026-11-27 05:02
@@ -3397,11 +3386,9 @@ proxy-groups:
   - V2Get🛰️ 2026-12-05 14:43
   - V2Get🛰️ 2026-12-08 02:58
   - V2Get🛰️ 2026-12-08 02:59
-  - V2Get🛰️ 2026-12-08 03:01
   - V2Get🛰️ 2026-12-08 18:45
   - V2Get🛰️ 2026-12-08 18:59
   - 'V2Get🛰️ 2026-12-08 18:59 #2'
-  - V2Get🛰️ 2026-12-08 21:01
   - V2Get🛰️ 2026-12-09 00:31
   - V2Get🛰️ 2026-12-09 00:52
   - 'V2Get🛰️ 2026-12-09 00:52 #2'
@@ -3409,7 +3396,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-09 02:07
   - V2Get🛰️ 2026-12-09 08:37
   - V2Get🛰️ 2026-12-09 08:38
-  - V2Get🛰️ 2026-12-09 08:55
   - V2Get🛰️ 2026-12-09 09:52
   - V2Get🛰️ 2026-12-09 10:08
   - V2Get🛰️ 2026-12-09 13:08
@@ -3431,6 +3417,9 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-09 22:38 #2'
   - V2Get🛰️ 2026-12-09 22:39
   - 'V2Get🛰️ 2026-12-09 22:39 #2'
+  - 'V2Get🛰️ 2026-12-09 22:39 #3'
+  - V2Get🛰️ 2026-12-09 22:45
+  - 'V2Get🛰️ 2026-12-09 22:45 #2'
   - V2Get🔓 2026-12-09 21:58 (F&F 1)
   - V2Get🔓 2026-12-09 21:58 (F&F 2)
   - V2Get🔓 2026-12-09 21:58 (F&F 3)
@@ -3617,6 +3606,10 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-09 22:03 #28'
   - 'V2Get🛰️ 2026-12-09 22:03 #29'
   - 'V2Get🛰️ 2026-12-09 22:03 #30'
+  - V2Get🛰️ 2026-11-13 22:18
+  - V2Get🛰️ 2026-12-09 08:55
+  - V2Get🛰️ 2026-12-08 03:01
+  - V2Get🛰️ 2026-12-08 21:01
   - V2Get🛰️ 2026-12-09 23:04
   - V2Get🛰️ 2026-12-10 00:03
   - 'V2Get🛰️ 2026-12-10 00:03 #2'
@@ -3624,10 +3617,6 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-10 00:03 #4'
   - 'V2Get🛰️ 2026-12-10 00:03 #5'
   - 'V2Get🛰️ 2026-12-10 00:03 #6'
-  - V2Get🛰️ 2026-11-20 12:35
-  - V2Get🛰️ 2026-11-21 12:26
-  - V2Get🛰️ 2026-11-22 00:26
-  - V2Get🛰️ 2026-11-23 15:13
   - V2Get🛰️ 2026-11-23 15:28
   - V2Get🛰️ 2026-11-26 14:17
   - V2Get🛰️ 2026-11-27 05:02
@@ -3652,11 +3641,9 @@ proxy-groups:
   - V2Get🛰️ 2026-12-05 14:43
   - V2Get🛰️ 2026-12-08 02:58
   - V2Get🛰️ 2026-12-08 02:59
-  - V2Get🛰️ 2026-12-08 03:01
   - V2Get🛰️ 2026-12-08 18:45
   - V2Get🛰️ 2026-12-08 18:59
   - 'V2Get🛰️ 2026-12-08 18:59 #2'
-  - V2Get🛰️ 2026-12-08 21:01
   - V2Get🛰️ 2026-12-09 00:31
   - V2Get🛰️ 2026-12-09 00:52
   - 'V2Get🛰️ 2026-12-09 00:52 #2'
@@ -3664,7 +3651,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-09 02:07
   - V2Get🛰️ 2026-12-09 08:37
   - V2Get🛰️ 2026-12-09 08:38
-  - V2Get🛰️ 2026-12-09 08:55
   - V2Get🛰️ 2026-12-09 09:52
   - V2Get🛰️ 2026-12-09 10:08
   - V2Get🛰️ 2026-12-09 13:08
@@ -3686,6 +3672,9 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-09 22:38 #2'
   - V2Get🛰️ 2026-12-09 22:39
   - 'V2Get🛰️ 2026-12-09 22:39 #2'
+  - 'V2Get🛰️ 2026-12-09 22:39 #3'
+  - V2Get🛰️ 2026-12-09 22:45
+  - 'V2Get🛰️ 2026-12-09 22:45 #2'
   - V2Get🔓 2026-12-09 21:58 (F&F 1)
   - V2Get🔓 2026-12-09 21:58 (F&F 2)
   - V2Get🔓 2026-12-09 21:58 (F&F 3)
