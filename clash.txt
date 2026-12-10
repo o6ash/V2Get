@@ -392,6 +392,36 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: xMrq6WUbqFW0cYpxrX4vSXHSmV6PurRV
   udp: true
+- name: V2Get🛰️ 2026-12-09 19:08
+  type: vless
+  server: 194.238.79.149
+  port: 443
+  uuid: bb48557d-6406-4b2a-b371-86876221eee6
+  udp: true
+  network: tcp
+  skip-cert-verify: true
+- name: V2Get🛰️ 2026-12-09 08:55
+  type: vless
+  server: res.plumstatic.com
+  port: 443
+  uuid: 397ed0a1-5afd-472b-b3d8-3112146bceef
+  udp: true
+  network: ws
+  tls: true
+  servername: res.plumstatic.com
+  client-fingerprint: chrome
+  ws-opts:
+    path: /ws
+- name: V2Get🛰️ 2026-12-01 16:09
+  type: vless
+  server: 216.106.187.170
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  udp: true
+  network: tcp
+  tls: true
+  servername: kuruish.org
+  client-fingerprint: chrome
 - name: V2Get🛰️ 2026-12-09 14:22
   type: vless
   server: 48.102.143.105
@@ -475,13 +505,6 @@ proxies:
   reality-opts:
     public-key: qTqup8CcM30uUD6WZItyftJnC_BF7R8HGGTjlWRXHSo
     short-id: 54e6b22bb76580ce
-- name: V2Get🛰️ 2026-11-07 19:19
-  type: ss
-  server: 198.244.201.129
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: V2Get🛰️ 2026-11-07 22:08
   type: ss
   server: 79.127.184.104
@@ -597,16 +620,6 @@ proxies:
   client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: ''
-- name: V2Get🛰️ 2026-12-01 16:09
-  type: vless
-  server: 216.106.187.170
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  udp: true
-  network: tcp
-  tls: true
-  servername: kuruish.org
-  client-fingerprint: chrome
 - name: V2Get🛰️ 2026-12-02 01:53
   type: ss
   server: 79.127.184.75
@@ -746,18 +759,6 @@ proxies:
   reality-opts:
     public-key: 33hVTwP-1rQYG0F92oXJ-o1zPo4Cc8n2Uml_i9tv6XM
     short-id: 8101b9ba16eb77c7
-- name: V2Get🛰️ 2026-12-09 08:55
-  type: vless
-  server: res.plumstatic.com
-  port: 443
-  uuid: 397ed0a1-5afd-472b-b3d8-3112146bceef
-  udp: true
-  network: ws
-  tls: true
-  servername: res.plumstatic.com
-  client-fingerprint: chrome
-  ws-opts:
-    path: /ws
 - name: V2Get🛰️ 2026-12-10 14:38
   type: vless
   server: 195.216.168.74
@@ -3410,13 +3411,15 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-09 22:03 #28'
   - 'V2Get🛰️ 2026-12-09 22:03 #29'
   - 'V2Get🛰️ 2026-12-09 22:03 #30'
+  - V2Get🛰️ 2026-12-09 19:08
+  - V2Get🛰️ 2026-12-09 08:55
+  - V2Get🛰️ 2026-12-01 16:09
   - V2Get🛰️ 2026-12-09 14:22
   - V2Get🛰️ 2026-12-09 14:53
   - V2Get🛰️ 2026-12-09 19:53
   - V2Get🛰️ 2026-12-09 23:06
   - V2Get🛰️ 2026-12-10 05:04
   - V2Get🛰️ 2026-12-09 21:00
-  - V2Get🛰️ 2026-11-07 19:19
   - V2Get🛰️ 2026-11-07 22:08
   - V2Get🛰️ 2026-11-07 22:36
   - V2Get🛰️ 2026-11-12 11:03
@@ -3429,7 +3432,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-01 01:53
   - 'V2Get🛰️ 2026-12-01 01:53 #2'
   - V2Get🛰️ 2026-12-01 12:24
-  - V2Get🛰️ 2026-12-01 16:09
   - V2Get🛰️ 2026-12-02 01:53
   - V2Get🛰️ 2026-12-02 15:44
   - V2Get🛰️ 2026-12-03 19:30
@@ -3443,7 +3445,6 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-09 14:22 #2'
   - 'V2Get🛰️ 2026-12-10 14:05 #2'
   - 'V2Get🛰️ 2026-12-10 14:05 #3'
-  - V2Get🛰️ 2026-12-09 08:55
   - V2Get🛰️ 2026-12-10 14:38
   - V2Get🛰️ 2026-12-10 15:07
   - V2Get🛰️ 2026-12-10 10:54
@@ -3666,13 +3667,15 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-09 22:03 #28'
   - 'V2Get🛰️ 2026-12-09 22:03 #29'
   - 'V2Get🛰️ 2026-12-09 22:03 #30'
+  - V2Get🛰️ 2026-12-09 19:08
+  - V2Get🛰️ 2026-12-09 08:55
+  - V2Get🛰️ 2026-12-01 16:09
   - V2Get🛰️ 2026-12-09 14:22
   - V2Get🛰️ 2026-12-09 14:53
   - V2Get🛰️ 2026-12-09 19:53
   - V2Get🛰️ 2026-12-09 23:06
   - V2Get🛰️ 2026-12-10 05:04
   - V2Get🛰️ 2026-12-09 21:00
-  - V2Get🛰️ 2026-11-07 19:19
   - V2Get🛰️ 2026-11-07 22:08
   - V2Get🛰️ 2026-11-07 22:36
   - V2Get🛰️ 2026-11-12 11:03
@@ -3685,7 +3688,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-01 01:53
   - 'V2Get🛰️ 2026-12-01 01:53 #2'
   - V2Get🛰️ 2026-12-01 12:24
-  - V2Get🛰️ 2026-12-01 16:09
   - V2Get🛰️ 2026-12-02 01:53
   - V2Get🛰️ 2026-12-02 15:44
   - V2Get🛰️ 2026-12-03 19:30
@@ -3699,7 +3701,6 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-09 14:22 #2'
   - 'V2Get🛰️ 2026-12-10 14:05 #2'
   - 'V2Get🛰️ 2026-12-10 14:05 #3'
-  - V2Get🛰️ 2026-12-09 08:55
   - V2Get🛰️ 2026-12-10 14:38
   - V2Get🛰️ 2026-12-10 15:07
   - V2Get🛰️ 2026-12-10 10:54
