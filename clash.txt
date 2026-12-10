@@ -392,88 +392,123 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: xMrq6WUbqFW0cYpxrX4vSXHSmV6PurRV
   udp: true
-- name: V2Get🛰️ 2026-10-20 14:02
-  type: ss
-  server: 202.50.253.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 'V2Get🛰️ 2026-10-20 14:02 #2'
-  type: ss
-  server: 202.50.253.99
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: V2Get🛰️ 2026-10-20 23:12
+- name: V2Get🛰️ 2026-10-23 09:00
   type: vmess
-  server: 67.220.95.3
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  server: 57.129.132.223
+  port: 80
+  uuid: a25cbf11-2908-4a1b-a3a8-9a571777dca3
   alterId: 0
   cipher: auto
   udp: true
-  network: tcp
-- name: V2Get🛰️ 2026-10-21 19:43
-  type: ss
-  server: 82.38.31.181
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: V2Get🛰️ 2026-10-21 23:59
-  type: ss
-  server: 202.50.253.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 'V2Get🛰️ 2026-10-21 23:59 #2'
-  type: ss
-  server: 185.176.204.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 'V2Get🛰️ 2026-10-21 23:59 #3'
-  type: ss
-  server: 82.38.31.62
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-- name: V2Get🛰️ 2026-10-22 21:27
-  type: vmess
-  server: 67.220.85.46
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: tcp
-- name: 'V2Get🛰️ 2026-10-22 21:27 #2'
-  type: ss
-  server: 82.38.31.184
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: V2Get🛰️ 2026-10-22 21:28
-  type: trojan
-  server: 47.250.84.25
+  network: ws
+  ws-opts:
+    path: /vmess/
+    headers:
+      Host: google.com
+- name: V2Get🛰️ 2026-10-25 19:53
+  type: vless
+  server: 161.97.160.224
   port: 443
-  password: 5931134d1cde66bf83a54acdfebe7ab2
+  uuid: b81b4d1b-7f20-48f1-82dc-d24bef898cab
   udp: true
-  sni: moltbot.doctoroyy.net
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: passport.yandex.ru
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0
+    short-id: e6
+- name: V2Get🛰️ 2026-10-27 12:39
+  type: vmess
+  server: www.gptcloudai.com
+  port: 443
+  uuid: e70a5b70-f63c-4450-af8b-94990cdf80c0
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  tls: true
+  servername: www.gptcloudai.com
   skip-cert-verify: true
-- name: V2Get🛰️ 2026-10-25 16:08
+  ws-opts:
+    path: /truth
+    headers:
+      Host: www.gptcloudai.com
+- name: V2Get🛰️ 2026-11-13 22:18
   type: ss
-  server: 82.38.31.156
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
+  server: 141.98.101.178
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
   udp: true
+- name: V2Get🛰️ 2026-12-01 16:09
+  type: vless
+  server: 216.106.187.170
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  udp: true
+  network: tcp
+  tls: true
+  servername: kuruish.org
+  client-fingerprint: chrome
+- name: V2Get🛰️ 2026-12-09 08:55
+  type: vless
+  server: res.plumstatic.com
+  port: 443
+  uuid: 397ed0a1-5afd-472b-b3d8-3112146bceef
+  udp: true
+  network: ws
+  tls: true
+  servername: res.plumstatic.com
+  client-fingerprint: chrome
+  ws-opts:
+    path: /ws
+- name: V2Get🛰️ 2026-12-09 13:08
+  type: vless
+  server: london1.herfeishoo20.com
+  port: 443
+  uuid: 05c1e0ae-20b2-497e-b3fb-4ec61d80c005
+  udp: true
+  network: ws
+  skip-cert-verify: true
+  ws-opts:
+    path: /
+    headers:
+      Host: varzesh3.com
+- name: 'V2Get🛰️ 2026-12-09 22:03 #31'
+  type: vmess
+  server: 45.131.4.255
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  tls: true
+  servername: v2ray1.dozapp.xyz
+  skip-cert-verify: true
+  ws-opts:
+    path: /lMnsZUN4/?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+- name: V2Get🛰️ 2026-12-10 04:07
+  type: trojan
+  server: ipfast.kingmna.com
+  port: 443
+  password: b4TkTkxFpVHgQa6QCfAkAg
+  udp: true
+  sni: cdn.akamai.steamstatic.com
+  skip-cert-verify: true
+- name: V2Get🛰️ 2026-12-08 18:45
+  type: vless
+  server: upload.plumstatic.com
+  port: 443
+  uuid: 397ed0a1-5afd-472b-b3d8-3112146bceef
+  udp: true
+  network: ws
+  tls: true
+  servername: upload.plumstatic.com
+  ws-opts:
+    path: /ws
 - name: V2Get🛰️ 2026-10-25 18:09
   type: ss
   server: 82.38.31.202
@@ -850,17 +885,6 @@ proxies:
     path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
     headers:
       Host: site.check-looks.space
-- name: V2Get🛰️ 2026-12-08 18:45
-  type: vless
-  server: upload.plumstatic.com
-  port: 443
-  uuid: 397ed0a1-5afd-472b-b3d8-3112146bceef
-  udp: true
-  network: ws
-  tls: true
-  servername: upload.plumstatic.com
-  ws-opts:
-    path: /ws
 - name: V2Get🛰️ 2026-12-09 00:52
   type: vless
   server: 179.253.160.59
@@ -1086,166 +1110,26 @@ proxies:
   client-fingerprint: chrome
   reality-opts:
     public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
-- name: V2Get🔓 2026-12-10 10:55 (F&F 1)
+- name: V2Get🛰️ 2026-12-10 10:10
   type: vless
-  server: 104.19.13.194
-  port: 443
-  uuid: 62282cac-e061-44e2-b071-3dddd96cb977
+  server: 16.61.75.36
+  port: 22222
+  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
+  udp: true
+  network: tcp
+  skip-cert-verify: true
+- name: V2Get🛰️ 2026-12-10 10:52
+  type: vless
+  server: game.celvixo.ir
+  port: 2087
+  uuid: 38483e94-d82a-4993-f93e-9b152e4dc285
   udp: true
   network: ws
-  tls: true
-  servername: zardaloo.soblink.workers.dev
-  client-fingerprint: unsafe
-  alpn:
-  - http/1.1
+  skip-cert-verify: true
   ws-opts:
-    path: /stream/DEVCOP/3dddd96cb977/loc-0?ed=2048
+    path: /
     headers:
-      Host: zardaloo.soblink.workers.dev
-- name: V2Get🔓 2026-12-10 10:55 (F&F 2)
-  type: vless
-  server: 104.17.102.202
-  port: 443
-  uuid: 62282cac-e061-44e2-b071-3dddd96cb977
-  udp: true
-  network: ws
-  tls: true
-  servername: zardaloo.soblink.workers.dev
-  client-fingerprint: unsafe
-  alpn:
-  - http/1.1
-  ws-opts:
-    path: /stream/DEVCOP/3dddd96cb977/loc-0?ed=2048
-    headers:
-      Host: zardaloo.soblink.workers.dev
-- name: V2Get🔓 2026-12-10 10:55 (F&F 3)
-  type: vless
-  server: 104.17.33.174
-  port: 443
-  uuid: 62282cac-e061-44e2-b071-3dddd96cb977
-  udp: true
-  network: ws
-  tls: true
-  servername: zardaloo.soblink.workers.dev
-  client-fingerprint: unsafe
-  alpn:
-  - http/1.1
-  ws-opts:
-    path: /stream/DEVCOP/3dddd96cb977/loc-0?ed=2048
-    headers:
-      Host: zardaloo.soblink.workers.dev
-- name: V2Get🔓 2026-12-10 10:55 (F&F 4)
-  type: vless
-  server: 104.19.0.111
-  port: 443
-  uuid: 62282cac-e061-44e2-b071-3dddd96cb977
-  udp: true
-  network: ws
-  tls: true
-  servername: zardaloo.soblink.workers.dev
-  client-fingerprint: unsafe
-  alpn:
-  - http/1.1
-  ws-opts:
-    path: /stream/DEVCOP/3dddd96cb977/loc-0?ed=2048
-    headers:
-      Host: zardaloo.soblink.workers.dev
-- name: V2Get🔓 2026-12-10 10:55 (F&F 5)
-  type: vless
-  server: 104.19.95.104
-  port: 443
-  uuid: 62282cac-e061-44e2-b071-3dddd96cb977
-  udp: true
-  network: ws
-  tls: true
-  servername: zardaloo.soblink.workers.dev
-  client-fingerprint: unsafe
-  alpn:
-  - http/1.1
-  ws-opts:
-    path: /stream/DEVCOP/3dddd96cb977/loc-0?ed=2048
-    headers:
-      Host: zardaloo.soblink.workers.dev
-- name: V2Get🔓 2026-12-10 10:55 (F&F 6)
-  type: vless
-  server: 198.41.208.177
-  port: 443
-  uuid: 62282cac-e061-44e2-b071-3dddd96cb977
-  udp: true
-  network: ws
-  tls: true
-  servername: zardaloo.soblink.workers.dev
-  client-fingerprint: unsafe
-  alpn:
-  - http/1.1
-  ws-opts:
-    path: /stream/DEVCOP/3dddd96cb977/loc-0?ed=2048
-    headers:
-      Host: zardaloo.soblink.workers.dev
-- name: V2Get🔓 2026-12-10 10:55 (F&F 7)
-  type: vless
-  server: 172.67.152.132
-  port: 443
-  uuid: 62282cac-e061-44e2-b071-3dddd96cb977
-  udp: true
-  network: ws
-  tls: true
-  servername: zardaloo.soblink.workers.dev
-  client-fingerprint: unsafe
-  alpn:
-  - http/1.1
-  ws-opts:
-    path: /stream/DEVCOP/3dddd96cb977/loc-0?ed=2048
-    headers:
-      Host: zardaloo.soblink.workers.dev
-- name: V2Get🔓 2026-12-10 10:55 (F&F 8)
-  type: vless
-  server: 172.67.153.61
-  port: 443
-  uuid: 62282cac-e061-44e2-b071-3dddd96cb977
-  udp: true
-  network: ws
-  tls: true
-  servername: zardaloo.soblink.workers.dev
-  client-fingerprint: unsafe
-  alpn:
-  - http/1.1
-  ws-opts:
-    path: /stream/DEVCOP/3dddd96cb977/loc-0?ed=2048
-    headers:
-      Host: zardaloo.soblink.workers.dev
-- name: V2Get🔓 2026-12-10 10:55 (F&F 9)
-  type: vless
-  server: 198.41.208.70
-  port: 443
-  uuid: 62282cac-e061-44e2-b071-3dddd96cb977
-  udp: true
-  network: ws
-  tls: true
-  servername: zardaloo.soblink.workers.dev
-  client-fingerprint: unsafe
-  alpn:
-  - http/1.1
-  ws-opts:
-    path: /stream/DEVCOP/3dddd96cb977/loc-0?ed=2048
-    headers:
-      Host: zardaloo.soblink.workers.dev
-- name: V2Get🔓 2026-12-10 10:55 (F&F 10)
-  type: vless
-  server: 172.67.153.81
-  port: 443
-  uuid: 62282cac-e061-44e2-b071-3dddd96cb977
-  udp: true
-  network: ws
-  tls: true
-  servername: zardaloo.soblink.workers.dev
-  client-fingerprint: unsafe
-  alpn:
-  - http/1.1
-  ws-opts:
-    path: /stream/DEVCOP/3dddd96cb977/loc-0?ed=2048
-    headers:
-      Host: zardaloo.soblink.workers.dev
+      Host: cp.xelzano.ir
 - name: V2Get🔓 2026-12-09 21:58 (F&F 1)
   type: vless
   server: 104.19.13.194
@@ -3406,6 +3290,166 @@ proxies:
     path: /ws
     headers:
       Host: cdn.plumstatic.com
+- name: V2Get🔓 2026-12-05 00:22 (F&F 1)
+  type: vless
+  server: 104.19.13.194
+  port: 443
+  uuid: 50414e45-4c5f-5a45-5553-4085b1497889
+  udp: true
+  network: ws
+  tls: true
+  servername: iazsk8evuu4s.asznjze3uzas.workers.dev
+  client-fingerprint: unsafe
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /stream/PANEL_ZEUS/4085b1497889
+    headers:
+      Host: iazsk8evuu4s.asznjze3uzas.workers.dev
+- name: V2Get🔓 2026-12-05 00:22 (F&F 2)
+  type: vless
+  server: 104.17.102.202
+  port: 443
+  uuid: 50414e45-4c5f-5a45-5553-4085b1497889
+  udp: true
+  network: ws
+  tls: true
+  servername: iazsk8evuu4s.asznjze3uzas.workers.dev
+  client-fingerprint: unsafe
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /stream/PANEL_ZEUS/4085b1497889
+    headers:
+      Host: iazsk8evuu4s.asznjze3uzas.workers.dev
+- name: V2Get🔓 2026-12-05 00:22 (F&F 3)
+  type: vless
+  server: 104.17.33.174
+  port: 443
+  uuid: 50414e45-4c5f-5a45-5553-4085b1497889
+  udp: true
+  network: ws
+  tls: true
+  servername: iazsk8evuu4s.asznjze3uzas.workers.dev
+  client-fingerprint: unsafe
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /stream/PANEL_ZEUS/4085b1497889
+    headers:
+      Host: iazsk8evuu4s.asznjze3uzas.workers.dev
+- name: V2Get🔓 2026-12-05 00:22 (F&F 4)
+  type: vless
+  server: 104.19.0.111
+  port: 443
+  uuid: 50414e45-4c5f-5a45-5553-4085b1497889
+  udp: true
+  network: ws
+  tls: true
+  servername: iazsk8evuu4s.asznjze3uzas.workers.dev
+  client-fingerprint: unsafe
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /stream/PANEL_ZEUS/4085b1497889
+    headers:
+      Host: iazsk8evuu4s.asznjze3uzas.workers.dev
+- name: V2Get🔓 2026-12-05 00:22 (F&F 5)
+  type: vless
+  server: 104.19.95.104
+  port: 443
+  uuid: 50414e45-4c5f-5a45-5553-4085b1497889
+  udp: true
+  network: ws
+  tls: true
+  servername: iazsk8evuu4s.asznjze3uzas.workers.dev
+  client-fingerprint: unsafe
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /stream/PANEL_ZEUS/4085b1497889
+    headers:
+      Host: iazsk8evuu4s.asznjze3uzas.workers.dev
+- name: V2Get🔓 2026-12-05 00:22 (F&F 6)
+  type: vless
+  server: 198.41.208.177
+  port: 443
+  uuid: 50414e45-4c5f-5a45-5553-4085b1497889
+  udp: true
+  network: ws
+  tls: true
+  servername: iazsk8evuu4s.asznjze3uzas.workers.dev
+  client-fingerprint: unsafe
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /stream/PANEL_ZEUS/4085b1497889
+    headers:
+      Host: iazsk8evuu4s.asznjze3uzas.workers.dev
+- name: V2Get🔓 2026-12-05 00:22 (F&F 7)
+  type: vless
+  server: 172.67.152.132
+  port: 443
+  uuid: 50414e45-4c5f-5a45-5553-4085b1497889
+  udp: true
+  network: ws
+  tls: true
+  servername: iazsk8evuu4s.asznjze3uzas.workers.dev
+  client-fingerprint: unsafe
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /stream/PANEL_ZEUS/4085b1497889
+    headers:
+      Host: iazsk8evuu4s.asznjze3uzas.workers.dev
+- name: V2Get🔓 2026-12-05 00:22 (F&F 8)
+  type: vless
+  server: 172.67.153.61
+  port: 443
+  uuid: 50414e45-4c5f-5a45-5553-4085b1497889
+  udp: true
+  network: ws
+  tls: true
+  servername: iazsk8evuu4s.asznjze3uzas.workers.dev
+  client-fingerprint: unsafe
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /stream/PANEL_ZEUS/4085b1497889
+    headers:
+      Host: iazsk8evuu4s.asznjze3uzas.workers.dev
+- name: V2Get🔓 2026-12-05 00:22 (F&F 9)
+  type: vless
+  server: 198.41.208.70
+  port: 443
+  uuid: 50414e45-4c5f-5a45-5553-4085b1497889
+  udp: true
+  network: ws
+  tls: true
+  servername: iazsk8evuu4s.asznjze3uzas.workers.dev
+  client-fingerprint: unsafe
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /stream/PANEL_ZEUS/4085b1497889
+    headers:
+      Host: iazsk8evuu4s.asznjze3uzas.workers.dev
+- name: V2Get🔓 2026-12-05 00:22 (F&F 10)
+  type: vless
+  server: 172.67.153.81
+  port: 443
+  uuid: 50414e45-4c5f-5a45-5553-4085b1497889
+  udp: true
+  network: ws
+  tls: true
+  servername: iazsk8evuu4s.asznjze3uzas.workers.dev
+  client-fingerprint: unsafe
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /stream/PANEL_ZEUS/4085b1497889
+    headers:
+      Host: iazsk8evuu4s.asznjze3uzas.workers.dev
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -3442,17 +3486,16 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-09 22:03 #28'
   - 'V2Get🛰️ 2026-12-09 22:03 #29'
   - 'V2Get🛰️ 2026-12-09 22:03 #30'
-  - V2Get🛰️ 2026-10-20 14:02
-  - 'V2Get🛰️ 2026-10-20 14:02 #2'
-  - V2Get🛰️ 2026-10-20 23:12
-  - V2Get🛰️ 2026-10-21 19:43
-  - V2Get🛰️ 2026-10-21 23:59
-  - 'V2Get🛰️ 2026-10-21 23:59 #2'
-  - 'V2Get🛰️ 2026-10-21 23:59 #3'
-  - V2Get🛰️ 2026-10-22 21:27
-  - 'V2Get🛰️ 2026-10-22 21:27 #2'
-  - V2Get🛰️ 2026-10-22 21:28
-  - V2Get🛰️ 2026-10-25 16:08
+  - V2Get🛰️ 2026-10-23 09:00
+  - V2Get🛰️ 2026-10-25 19:53
+  - V2Get🛰️ 2026-10-27 12:39
+  - V2Get🛰️ 2026-11-13 22:18
+  - V2Get🛰️ 2026-12-01 16:09
+  - V2Get🛰️ 2026-12-09 08:55
+  - V2Get🛰️ 2026-12-09 13:08
+  - 'V2Get🛰️ 2026-12-09 22:03 #31'
+  - V2Get🛰️ 2026-12-10 04:07
+  - V2Get🛰️ 2026-12-08 18:45
   - V2Get🛰️ 2026-10-25 18:09
   - V2Get🛰️ 2026-10-26 00:39
   - 'V2Get🛰️ 2026-10-26 00:39 #2'
@@ -3494,7 +3537,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-07 13:00
   - V2Get🛰️ 2026-12-08 02:57
   - V2Get🛰️ 2026-12-08 15:00
-  - V2Get🛰️ 2026-12-08 18:45
   - V2Get🛰️ 2026-12-09 00:52
   - V2Get🛰️ 2026-12-09 12:52
   - V2Get🛰️ 2026-12-09 14:07
@@ -3512,16 +3554,8 @@ proxy-groups:
   - V2Get🛰️ 2026-12-10 01:08
   - V2Get🛰️ 2026-12-10 01:23
   - V2Get🛰️ 2026-12-10 01:30
-  - V2Get🔓 2026-12-10 10:55 (F&F 1)
-  - V2Get🔓 2026-12-10 10:55 (F&F 2)
-  - V2Get🔓 2026-12-10 10:55 (F&F 3)
-  - V2Get🔓 2026-12-10 10:55 (F&F 4)
-  - V2Get🔓 2026-12-10 10:55 (F&F 5)
-  - V2Get🔓 2026-12-10 10:55 (F&F 6)
-  - V2Get🔓 2026-12-10 10:55 (F&F 7)
-  - V2Get🔓 2026-12-10 10:55 (F&F 8)
-  - V2Get🔓 2026-12-10 10:55 (F&F 9)
-  - V2Get🔓 2026-12-10 10:55 (F&F 10)
+  - V2Get🛰️ 2026-12-10 10:10
+  - V2Get🛰️ 2026-12-10 10:52
   - V2Get🔓 2026-12-09 21:58 (F&F 1)
   - V2Get🔓 2026-12-09 21:58 (F&F 2)
   - V2Get🔓 2026-12-09 21:58 (F&F 3)
@@ -3672,6 +3706,16 @@ proxy-groups:
   - V2Get🔓 2026-12-05 20:30 (F&F 8)
   - V2Get🔓 2026-12-05 20:30 (F&F 9)
   - V2Get🔓 2026-12-05 20:30 (F&F 10)
+  - V2Get🔓 2026-12-05 00:22 (F&F 1)
+  - V2Get🔓 2026-12-05 00:22 (F&F 2)
+  - V2Get🔓 2026-12-05 00:22 (F&F 3)
+  - V2Get🔓 2026-12-05 00:22 (F&F 4)
+  - V2Get🔓 2026-12-05 00:22 (F&F 5)
+  - V2Get🔓 2026-12-05 00:22 (F&F 6)
+  - V2Get🔓 2026-12-05 00:22 (F&F 7)
+  - V2Get🔓 2026-12-05 00:22 (F&F 8)
+  - V2Get🔓 2026-12-05 00:22 (F&F 9)
+  - V2Get🔓 2026-12-05 00:22 (F&F 10)
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -3708,17 +3752,16 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-09 22:03 #28'
   - 'V2Get🛰️ 2026-12-09 22:03 #29'
   - 'V2Get🛰️ 2026-12-09 22:03 #30'
-  - V2Get🛰️ 2026-10-20 14:02
-  - 'V2Get🛰️ 2026-10-20 14:02 #2'
-  - V2Get🛰️ 2026-10-20 23:12
-  - V2Get🛰️ 2026-10-21 19:43
-  - V2Get🛰️ 2026-10-21 23:59
-  - 'V2Get🛰️ 2026-10-21 23:59 #2'
-  - 'V2Get🛰️ 2026-10-21 23:59 #3'
-  - V2Get🛰️ 2026-10-22 21:27
-  - 'V2Get🛰️ 2026-10-22 21:27 #2'
-  - V2Get🛰️ 2026-10-22 21:28
-  - V2Get🛰️ 2026-10-25 16:08
+  - V2Get🛰️ 2026-10-23 09:00
+  - V2Get🛰️ 2026-10-25 19:53
+  - V2Get🛰️ 2026-10-27 12:39
+  - V2Get🛰️ 2026-11-13 22:18
+  - V2Get🛰️ 2026-12-01 16:09
+  - V2Get🛰️ 2026-12-09 08:55
+  - V2Get🛰️ 2026-12-09 13:08
+  - 'V2Get🛰️ 2026-12-09 22:03 #31'
+  - V2Get🛰️ 2026-12-10 04:07
+  - V2Get🛰️ 2026-12-08 18:45
   - V2Get🛰️ 2026-10-25 18:09
   - V2Get🛰️ 2026-10-26 00:39
   - 'V2Get🛰️ 2026-10-26 00:39 #2'
@@ -3760,7 +3803,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-07 13:00
   - V2Get🛰️ 2026-12-08 02:57
   - V2Get🛰️ 2026-12-08 15:00
-  - V2Get🛰️ 2026-12-08 18:45
   - V2Get🛰️ 2026-12-09 00:52
   - V2Get🛰️ 2026-12-09 12:52
   - V2Get🛰️ 2026-12-09 14:07
@@ -3778,16 +3820,8 @@ proxy-groups:
   - V2Get🛰️ 2026-12-10 01:08
   - V2Get🛰️ 2026-12-10 01:23
   - V2Get🛰️ 2026-12-10 01:30
-  - V2Get🔓 2026-12-10 10:55 (F&F 1)
-  - V2Get🔓 2026-12-10 10:55 (F&F 2)
-  - V2Get🔓 2026-12-10 10:55 (F&F 3)
-  - V2Get🔓 2026-12-10 10:55 (F&F 4)
-  - V2Get🔓 2026-12-10 10:55 (F&F 5)
-  - V2Get🔓 2026-12-10 10:55 (F&F 6)
-  - V2Get🔓 2026-12-10 10:55 (F&F 7)
-  - V2Get🔓 2026-12-10 10:55 (F&F 8)
-  - V2Get🔓 2026-12-10 10:55 (F&F 9)
-  - V2Get🔓 2026-12-10 10:55 (F&F 10)
+  - V2Get🛰️ 2026-12-10 10:10
+  - V2Get🛰️ 2026-12-10 10:52
   - V2Get🔓 2026-12-09 21:58 (F&F 1)
   - V2Get🔓 2026-12-09 21:58 (F&F 2)
   - V2Get🔓 2026-12-09 21:58 (F&F 3)
@@ -3938,6 +3972,16 @@ proxy-groups:
   - V2Get🔓 2026-12-05 20:30 (F&F 8)
   - V2Get🔓 2026-12-05 20:30 (F&F 9)
   - V2Get🔓 2026-12-05 20:30 (F&F 10)
+  - V2Get🔓 2026-12-05 00:22 (F&F 1)
+  - V2Get🔓 2026-12-05 00:22 (F&F 2)
+  - V2Get🔓 2026-12-05 00:22 (F&F 3)
+  - V2Get🔓 2026-12-05 00:22 (F&F 4)
+  - V2Get🔓 2026-12-05 00:22 (F&F 5)
+  - V2Get🔓 2026-12-05 00:22 (F&F 6)
+  - V2Get🔓 2026-12-05 00:22 (F&F 7)
+  - V2Get🔓 2026-12-05 00:22 (F&F 8)
+  - V2Get🔓 2026-12-05 00:22 (F&F 9)
+  - V2Get🔓 2026-12-05 00:22 (F&F 10)
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
