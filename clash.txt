@@ -392,19 +392,37 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: xMrq6WUbqFW0cYpxrX4vSXHSmV6PurRV
   udp: true
-- name: V2Get🛰️ 2026-11-25 13:04
+- name: V2Get🛰️ 2026-10-26 00:39
+  type: ss
+  server: 82.38.31.165
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+- name: V2Get🛰️ 2026-12-11 12:54
+  type: trojan
+  server: 90.98.22.223
+  port: 443
+  password: PZ21Lf0lOv43ISp3wWtpOg
+  udp: true
+  sni: office.net
+  skip-cert-verify: true
+- name: V2Get🛰️ 2026-12-11 15:08
   type: vless
-  server: 191.217.215.228
-  port: 2096
-  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
+  server: 18.173.205.64
+  port: 443
+  uuid: c3a8fe3a-5203-44dd-b301-28815e71dcf6
   udp: true
   network: ws
   tls: true
-  servername: st3b6e5.rumedia-cdn.com
+  servername: d1cgxixqa73wm2.cloudfront.net
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
   ws-opts:
-    path: /cdn/v3/live
+    path: /
     headers:
-      Host: st3b6e5.rumedia-cdn.com
+      Host: d1cgxixqa73wm2.cloudfront.net
 - name: V2Get🛰️ 2026-12-02 02:23
   type: vless
   server: 153.56.229.45
@@ -552,22 +570,6 @@ proxies:
   tls: true
   servername: office.net
   client-fingerprint: chrome
-- name: V2Get🛰️ 2026-12-11 15:08
-  type: vless
-  server: 18.173.205.64
-  port: 443
-  uuid: c3a8fe3a-5203-44dd-b301-28815e71dcf6
-  udp: true
-  network: ws
-  tls: true
-  servername: d1cgxixqa73wm2.cloudfront.net
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
-  ws-opts:
-    path: /
-    headers:
-      Host: d1cgxixqa73wm2.cloudfront.net
 - name: V2Get🛰️ 2026-12-11 17:05
   type: vless
   server: 90.98.22.233
@@ -600,13 +602,6 @@ proxies:
   client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: ''
-- name: V2Get🛰️ 2026-12-01 01:53
-  type: ss
-  server: 136.176.66.193
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: SWBJ2eOCrLJkAAA
-  udp: true
 - name: V2Get🛰️ 2026-12-02 01:53
   type: ss
   server: 79.127.184.75
@@ -2515,7 +2510,9 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-09 22:03 #28'
   - 'V2Get🛰️ 2026-12-09 22:03 #29'
   - 'V2Get🛰️ 2026-12-09 22:03 #30'
-  - V2Get🛰️ 2026-11-25 13:04
+  - V2Get🛰️ 2026-10-26 00:39
+  - V2Get🛰️ 2026-12-11 12:54
+  - V2Get🛰️ 2026-12-11 15:08
   - V2Get🛰️ 2026-12-02 02:23
   - V2Get🛰️ 2026-12-08 18:45
   - V2Get🛰️ 2026-12-08 18:58
@@ -2529,11 +2526,9 @@ proxy-groups:
   - V2Get🛰️ 2026-12-10 12:12
   - V2Get🛰️ 2026-12-10 23:24
   - V2Get🛰️ 2026-12-11 15:06
-  - V2Get🛰️ 2026-12-11 15:08
   - V2Get🛰️ 2026-12-11 17:05
   - 'V2Get🛰️ 2026-12-11 17:05 #2'
   - V2Get🛰️ 2026-12-03 19:30
-  - V2Get🛰️ 2026-12-01 01:53
   - V2Get🛰️ 2026-12-02 01:53
   - V2Get🛰️ 2026-12-09 19:00
   - V2Get🛰️ 2026-12-10 05:07
@@ -2711,7 +2706,9 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-09 22:03 #28'
   - 'V2Get🛰️ 2026-12-09 22:03 #29'
   - 'V2Get🛰️ 2026-12-09 22:03 #30'
-  - V2Get🛰️ 2026-11-25 13:04
+  - V2Get🛰️ 2026-10-26 00:39
+  - V2Get🛰️ 2026-12-11 12:54
+  - V2Get🛰️ 2026-12-11 15:08
   - V2Get🛰️ 2026-12-02 02:23
   - V2Get🛰️ 2026-12-08 18:45
   - V2Get🛰️ 2026-12-08 18:58
@@ -2725,11 +2722,9 @@ proxy-groups:
   - V2Get🛰️ 2026-12-10 12:12
   - V2Get🛰️ 2026-12-10 23:24
   - V2Get🛰️ 2026-12-11 15:06
-  - V2Get🛰️ 2026-12-11 15:08
   - V2Get🛰️ 2026-12-11 17:05
   - 'V2Get🛰️ 2026-12-11 17:05 #2'
   - V2Get🛰️ 2026-12-03 19:30
-  - V2Get🛰️ 2026-12-01 01:53
   - V2Get🛰️ 2026-12-02 01:53
   - V2Get🛰️ 2026-12-09 19:00
   - V2Get🛰️ 2026-12-10 05:07
