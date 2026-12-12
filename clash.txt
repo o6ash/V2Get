@@ -392,13 +392,24 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: xMrq6WUbqFW0cYpxrX4vSXHSmV6PurRV
   udp: true
-- name: V2Get🛰️ 2026-10-26 18:53
-  type: ss
-  server: 193.29.139.147
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: V2Get🛰️ 2026-10-20 23:12
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
   udp: true
+  network: tcp
+- name: 'V2Get🛰️ 2026-10-20 23:12 #2'
+  type: vmess
+  server: 38.110.1.246
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
 - name: V2Get🛰️ 2026-12-10 01:08
   type: ss
   server: 34.241.13.130
@@ -598,20 +609,6 @@ proxies:
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-- name: V2Get🛰️ 2026-11-13 01:03
-  type: vless
-  server: 45.86.61.133
-  port: 443
-  uuid: e2f3ddd0-10f1-421f-b684-4c943986da65
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: deepl.com
-  client-fingerprint: qq
-  reality-opts:
-    public-key: GwjzHvbNB5Wn6Jj7E3WSc5pc32bjeJCvv9yf0ibDnRs
-    short-id: 15affa0af66dfc79
 - name: V2Get🛰️ 2026-11-13 22:18
   type: ss
   server: 141.98.101.178
@@ -2456,7 +2453,8 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-09 22:03 #28'
   - 'V2Get🛰️ 2026-12-09 22:03 #29'
   - 'V2Get🛰️ 2026-12-09 22:03 #30'
-  - V2Get🛰️ 2026-10-26 18:53
+  - V2Get🛰️ 2026-10-20 23:12
+  - 'V2Get🛰️ 2026-10-20 23:12 #2'
   - V2Get🛰️ 2026-12-10 01:08
   - V2Get🛰️ 2026-12-11 12:53
   - V2Get🛰️ 2026-12-11 13:23
@@ -2484,7 +2482,6 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-12 18:06 #9'
   - V2Get🛰️ 2026-12-11 02:53
   - V2Get🛰️ 2026-12-11 17:55
-  - V2Get🛰️ 2026-11-13 01:03
   - V2Get🛰️ 2026-11-13 22:18
   - V2Get🛰️ 2026-11-21 02:33
   - V2Get🛰️ 2026-11-21 04:03
@@ -2651,7 +2648,8 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-09 22:03 #28'
   - 'V2Get🛰️ 2026-12-09 22:03 #29'
   - 'V2Get🛰️ 2026-12-09 22:03 #30'
-  - V2Get🛰️ 2026-10-26 18:53
+  - V2Get🛰️ 2026-10-20 23:12
+  - 'V2Get🛰️ 2026-10-20 23:12 #2'
   - V2Get🛰️ 2026-12-10 01:08
   - V2Get🛰️ 2026-12-11 12:53
   - V2Get🛰️ 2026-12-11 13:23
@@ -2679,7 +2677,6 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-12 18:06 #9'
   - V2Get🛰️ 2026-12-11 02:53
   - V2Get🛰️ 2026-12-11 17:55
-  - V2Get🛰️ 2026-11-13 01:03
   - V2Get🛰️ 2026-11-13 22:18
   - V2Get🛰️ 2026-11-21 02:33
   - V2Get🛰️ 2026-11-21 04:03
