@@ -392,6 +392,70 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: xMrq6WUbqFW0cYpxrX4vSXHSmV6PurRV
   udp: true
+- name: V2Get🛰️ 2026-12-11 16:24
+  type: vless
+  server: 18.66.102.2
+  port: 443
+  uuid: c3a8fe3a-5203-44dd-b301-28815e71dcf6
+  udp: true
+  network: ws
+  tls: true
+  servername: d1e9fnf0ed132r.cloudfront.net
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /
+    headers:
+      Host: d1e9fnf0ed132r.cloudfront.net
+- name: V2Get🛰️ 2026-12-13 01:23
+  type: vless
+  server: 52.84.222.33
+  port: 443
+  uuid: c3a8fe3a-5203-44dd-b301-28815e71dcf6
+  udp: true
+  network: ws
+  tls: true
+  servername: d2cm0e01u53o0i.cloudfront.net
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /
+    headers:
+      Host: d2cm0e01u53o0i.cloudfront.net
+- name: 'V2Get🛰️ 2026-12-13 01:23 #2'
+  type: vless
+  server: 18.66.102.79
+  port: 443
+  uuid: c3a8fe3a-5203-44dd-b301-28815e71dcf6
+  udp: true
+  network: ws
+  tls: true
+  servername: d1y5cwafaum5pz.cloudfront.net
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /
+    headers:
+      Host: d1y5cwafaum5pz.cloudfront.net
+- name: 'V2Get🛰️ 2026-12-13 01:23 #3'
+  type: vless
+  server: 18.66.102.11
+  port: 443
+  uuid: c3a8fe3a-5203-44dd-b301-28815e71dcf6
+  udp: true
+  network: ws
+  tls: true
+  servername: d21u9742rrz9nv.cloudfront.net
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /
+    headers:
+      Host: d21u9742rrz9nv.cloudfront.net
 - name: V2Get🛰️ 2026-12-11 21:37
   type: vless
   server: hozix.ge.takrah.xyz
@@ -400,22 +464,6 @@ proxies:
   udp: true
   network: tcp
   skip-cert-verify: true
-- name: V2Get🛰️ 2026-11-01 01:29
-  type: vmess
-  server: 104.21.15.251
-  port: 443
-  uuid: ba1116e2-8c2f-4e3d-8e50-c954360cf970
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  tls: true
-  servername: www.windowssearchtools.com
-  skip-cert-verify: true
-  ws-opts:
-    path: /truth
-    headers:
-      Host: www.windowssearchtools.com
 - name: V2Get🛰️ 2026-11-13 22:18
   type: ss
   server: 141.98.101.178
@@ -1011,34 +1059,6 @@ proxies:
   cipher: 2022-blake3-chacha20-poly1305
   password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
   udp: true
-- name: 'V2Get🛰️ 2026-12-13 03:07 #3'
-  type: ss
-  server: 18.153.97.18
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: V2Get🛰️ 2026-12-13 03:06
-  type: vless
-  server: 195.216.168.74
-  port: 8080
-  uuid: 469303d6-915f-4b20-b34f-bc7ba05574fe
-  udp: true
-  network: tcp
-  skip-cert-verify: true
-- name: 'V2Get🛰️ 2026-12-13 02:00 #2'
-  type: vless
-  server: 45.95.96.149
-  port: 443
-  uuid: f6028ad8-72f3-475e-b779-eefc29d67e57
-  udp: true
-  network: xhttp
-  tls: true
-  servername: cdn-de14.sherlok.bar
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: v2qmORojebzs_Mg2T_9W7akldmEOgJHuvwDE03hNkXc
-    short-id: 7ba297
 - name: V2Get🔓 2026-12-12 21:38 (F&F 1)
   type: vless
   server: 104.19.13.194
@@ -3595,8 +3615,11 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-09 22:03 #28'
   - 'V2Get🛰️ 2026-12-09 22:03 #29'
   - 'V2Get🛰️ 2026-12-09 22:03 #30'
+  - V2Get🛰️ 2026-12-11 16:24
+  - V2Get🛰️ 2026-12-13 01:23
+  - 'V2Get🛰️ 2026-12-13 01:23 #2'
+  - 'V2Get🛰️ 2026-12-13 01:23 #3'
   - V2Get🛰️ 2026-12-11 21:37
-  - V2Get🛰️ 2026-11-01 01:29
   - V2Get🛰️ 2026-11-13 22:18
   - V2Get🛰️ 2026-11-24 09:14
   - V2Get🛰️ 2026-12-01 01:53
@@ -3661,9 +3684,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-13 02:53
   - V2Get🛰️ 2026-12-13 03:07
   - 'V2Get🛰️ 2026-12-13 03:07 #2'
-  - 'V2Get🛰️ 2026-12-13 03:07 #3'
-  - V2Get🛰️ 2026-12-13 03:06
-  - 'V2Get🛰️ 2026-12-13 02:00 #2'
   - V2Get🔓 2026-12-12 21:38 (F&F 1)
   - V2Get🔓 2026-12-12 21:38 (F&F 2)
   - V2Get🔓 2026-12-12 21:38 (F&F 3)
@@ -3860,8 +3880,11 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-09 22:03 #28'
   - 'V2Get🛰️ 2026-12-09 22:03 #29'
   - 'V2Get🛰️ 2026-12-09 22:03 #30'
+  - V2Get🛰️ 2026-12-11 16:24
+  - V2Get🛰️ 2026-12-13 01:23
+  - 'V2Get🛰️ 2026-12-13 01:23 #2'
+  - 'V2Get🛰️ 2026-12-13 01:23 #3'
   - V2Get🛰️ 2026-12-11 21:37
-  - V2Get🛰️ 2026-11-01 01:29
   - V2Get🛰️ 2026-11-13 22:18
   - V2Get🛰️ 2026-11-24 09:14
   - V2Get🛰️ 2026-12-01 01:53
@@ -3926,9 +3949,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-13 02:53
   - V2Get🛰️ 2026-12-13 03:07
   - 'V2Get🛰️ 2026-12-13 03:07 #2'
-  - 'V2Get🛰️ 2026-12-13 03:07 #3'
-  - V2Get🛰️ 2026-12-13 03:06
-  - 'V2Get🛰️ 2026-12-13 02:00 #2'
   - V2Get🔓 2026-12-12 21:38 (F&F 1)
   - V2Get🔓 2026-12-12 21:38 (F&F 2)
   - V2Get🔓 2026-12-12 21:38 (F&F 3)
