@@ -392,35 +392,59 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: xMrq6WUbqFW0cYpxrX4vSXHSmV6PurRV
   udp: true
+- name: V2Get🛰️ 2026-12-19 00:14
+  type: vless
+  server: jinx-production-b60a840e.up.railway.app
+  port: 443
+  uuid: f073fcf9-23cd-4ec5-b8b1-cec32d98d452
+  udp: true
+  network: ws
+  tls: true
+  servername: jinx-production-b60a840e.up.railway.app
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /ws/09e8a3fc-f067-480f-bc37-94c5f68ae9ed?ed=2560
+    headers:
+      Host: jinx-production-b60a840e.up.railway.app
+- name: 'V2Get🛰️ 2026-12-19 00:14 #2'
+  type: vmess
+  server: jinx-production-b60a840e.up.railway.app
+  port: 443
+  uuid: fa21d98c-968e-43ed-b2c9-2ad14c4aa7f7
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  tls: true
+  servername: jinx-production-b60a840e.up.railway.app
+  skip-cert-verify: true
+  ws-opts:
+    path: /gw/34ad2fc4-9898-434a-be1a-b25871f4fa4f?ed=2560
+    headers:
+      Host: jinx-production-b60a840e.up.railway.app
+- name: 'V2Get🛰️ 2026-12-19 00:14 #3'
+  type: trojan
+  server: jinx-production-b60a840e.up.railway.app
+  port: 443
+  password: MQjamHoyMzUaQgRseEyzQ2YsHm4Jtinu
+  udp: true
+  sni: jinx-production-b60a840e.up.railway.app
+  alpn:
+  - http/1.1
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /live/5fcc7dd8-9aac-4f52-b22e-a4aa0cab4a97?ed=2560
+    headers:
+      Host: jinx-production-b60a840e.up.railway.app
 - name: V2Get🛰️ 2026-10-27 07:09
   type: ss
   server: 82.38.31.157
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-- name: V2Get🛰️ 2026-10-20 23:12
-  type: vmess
-  server: 67.220.95.3
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: tcp
-- name: V2Get🛰️ 2026-10-21 23:59
-  type: ss
-  server: 82.38.31.62
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-- name: V2Get🛰️ 2026-10-27 07:08
-  type: ss
-  server: 82.38.31.183
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
 - name: V2Get🛰️ 2026-10-27 10:54
   type: vless
@@ -2878,10 +2902,10 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-09 22:03 #28'
   - 'V2Get🛰️ 2026-12-09 22:03 #29'
   - 'V2Get🛰️ 2026-12-09 22:03 #30'
+  - V2Get🛰️ 2026-12-19 00:14
+  - 'V2Get🛰️ 2026-12-19 00:14 #2'
+  - 'V2Get🛰️ 2026-12-19 00:14 #3'
   - V2Get🛰️ 2026-10-27 07:09
-  - V2Get🛰️ 2026-10-20 23:12
-  - V2Get🛰️ 2026-10-21 23:59
-  - V2Get🛰️ 2026-10-27 07:08
   - V2Get🛰️ 2026-10-27 10:54
   - V2Get🛰️ 2026-10-27 17:12
   - V2Get🛰️ 2026-10-27 17:39
@@ -3094,10 +3118,10 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-09 22:03 #28'
   - 'V2Get🛰️ 2026-12-09 22:03 #29'
   - 'V2Get🛰️ 2026-12-09 22:03 #30'
+  - V2Get🛰️ 2026-12-19 00:14
+  - 'V2Get🛰️ 2026-12-19 00:14 #2'
+  - 'V2Get🛰️ 2026-12-19 00:14 #3'
   - V2Get🛰️ 2026-10-27 07:09
-  - V2Get🛰️ 2026-10-20 23:12
-  - V2Get🛰️ 2026-10-21 23:59
-  - V2Get🛰️ 2026-10-27 07:08
   - V2Get🛰️ 2026-10-27 10:54
   - V2Get🛰️ 2026-10-27 17:12
   - V2Get🛰️ 2026-10-27 17:39
