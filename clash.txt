@@ -392,72 +392,40 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: xMrq6WUbqFW0cYpxrX4vSXHSmV6PurRV
   udp: true
-- name: V2Get🛰️ 2026-11-23 15:28
-  type: vless
-  server: sos.zompen.ir
-  port: 2087
-  uuid: 3c100886-f0c3-49da-9b0d-626201511d35
-  udp: true
-  network: xhttp
-  tls: true
-  servername: sos.zompen.ir
-  client-fingerprint: chrome
-  alpn:
-  - h2
-  - http/1.1
-  - h3
-- name: V2Get🛰️ 2026-11-24 21:29
-  type: vless
-  server: 92.118.206.218
-  port: 8443
-  uuid: c53ea5e9-ed8b-4990-805d-7f1d6451426c
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: dur.sky-vault.top
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI
-    short-id: 3cbc3d737fb9c4af
-- name: V2Get🛰️ 2026-11-27 15:05
-  type: vless
-  server: 83.243.86.189
-  port: 443
-  uuid: cd78f948-69a7-43e6-b1b3-fa09eba50d5d
-  udp: true
-  network: tcp
-  tls: true
-  servername: www.tradingview.com
-  reality-opts:
-    public-key: jfPQXsfvAIZNCDFvW_W3n3Akt6HJv1GD6XaWSApmPGk
-    short-id: 3d6eb45b18abfd6a
-- name: V2Get🛰️ 2026-12-17 15:00
-  type: vless
-  server: 217.217.212.43
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: V2Get🛰️ 2026-12-17 23:09
+- name: V2Get🛰️ 2026-10-20 23:12
   type: vmess
-  server: 147.90.31.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  server: 38.110.1.246
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
   cipher: auto
   udp: true
   network: tcp
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
+- name: V2Get🛰️ 2026-10-22 21:27
+  type: vmess
+  server: 38.91.107.49
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+- name: 'V2Get🛰️ 2026-10-22 21:27 #2'
+  type: vmess
+  server: 169.197.142.22
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+- name: V2Get🛰️ 2026-11-13 22:18
+  type: ss
+  server: 141.98.101.178
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
 - name: V2Get🛰️ 2026-12-18 15:00
   type: vless
   server: 94.141.162.76
@@ -1150,6 +1118,14 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: V2Get🛰️ 2026-12-19 17:59
+  type: trojan
+  server: tyy129.magiclampcloud.com
+  port: 59443
+  password: 367473e73056a0192925e43298b88201
+  udp: true
+  sni: tyy129.magiclampcloud.com
+  skip-cert-verify: true
 - name: V2Get🔓 2026-12-19 16:58 (F&F 1)
   type: vless
   server: 104.19.13.194
@@ -2406,11 +2382,10 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-09 22:03 #28'
   - 'V2Get🛰️ 2026-12-09 22:03 #29'
   - 'V2Get🛰️ 2026-12-09 22:03 #30'
-  - V2Get🛰️ 2026-11-23 15:28
-  - V2Get🛰️ 2026-11-24 21:29
-  - V2Get🛰️ 2026-11-27 15:05
-  - V2Get🛰️ 2026-12-17 15:00
-  - V2Get🛰️ 2026-12-17 23:09
+  - V2Get🛰️ 2026-10-20 23:12
+  - V2Get🛰️ 2026-10-22 21:27
+  - 'V2Get🛰️ 2026-10-22 21:27 #2'
+  - V2Get🛰️ 2026-11-13 22:18
   - V2Get🛰️ 2026-12-18 15:00
   - V2Get🛰️ 2026-12-19 15:14
   - V2Get🛰️ 2026-12-19 13:01
@@ -2476,6 +2451,7 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-19 17:58 #4'
   - 'V2Get🛰️ 2026-12-19 17:58 #5'
   - 'V2Get🛰️ 2026-12-19 17:58 #6'
+  - V2Get🛰️ 2026-12-19 17:59
   - V2Get🔓 2026-12-19 16:58 (F&F 1)
   - V2Get🔓 2026-12-19 16:58 (F&F 2)
   - V2Get🔓 2026-12-19 16:58 (F&F 3)
@@ -2592,11 +2568,10 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-09 22:03 #28'
   - 'V2Get🛰️ 2026-12-09 22:03 #29'
   - 'V2Get🛰️ 2026-12-09 22:03 #30'
-  - V2Get🛰️ 2026-11-23 15:28
-  - V2Get🛰️ 2026-11-24 21:29
-  - V2Get🛰️ 2026-11-27 15:05
-  - V2Get🛰️ 2026-12-17 15:00
-  - V2Get🛰️ 2026-12-17 23:09
+  - V2Get🛰️ 2026-10-20 23:12
+  - V2Get🛰️ 2026-10-22 21:27
+  - 'V2Get🛰️ 2026-10-22 21:27 #2'
+  - V2Get🛰️ 2026-11-13 22:18
   - V2Get🛰️ 2026-12-18 15:00
   - V2Get🛰️ 2026-12-19 15:14
   - V2Get🛰️ 2026-12-19 13:01
@@ -2662,6 +2637,7 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-19 17:58 #4'
   - 'V2Get🛰️ 2026-12-19 17:58 #5'
   - 'V2Get🛰️ 2026-12-19 17:58 #6'
+  - V2Get🛰️ 2026-12-19 17:59
   - V2Get🔓 2026-12-19 16:58 (F&F 1)
   - V2Get🔓 2026-12-19 16:58 (F&F 2)
   - V2Get🔓 2026-12-19 16:58 (F&F 3)
