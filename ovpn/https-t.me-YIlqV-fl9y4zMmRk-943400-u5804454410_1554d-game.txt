@@ -1,0 +1,75 @@
+# OVPN_FRIENDLY_PROFILE_NAME=V2Get🔒 2026-12-03 14:28
+# Türkiye 1 (فقط بازی)
+client
+dev tun
+nobind
+remote opentrk1.asan-ps.ir 8361 udp
+remote opentrk1.asan-ps.ir 9371 tcp
+remote opentrk2.asan-ps.ir 5263 udp
+remote opentrk2.asan-ps.ir 1362 tcp
+remote opentrk3.asan-ps.ir 8993 udp
+remote opentrk3.asan-ps.ir 6323 tcp
+remote openarman1.asan-ps.ir 7646 udp
+remote openarman1.asan-ps.ir 6541 tcp
+remote openarman2.asan-ps.ir 52314 udp
+remote openarman2.asan-ps.ir 51349 tcp
+server-poll-timeout 5
+connect-retry 2 10
+resolv-retry infinite
+persist-key
+persist-tun
+remote-cert-tls server
+tls-version-min 1.2
+data-ciphers AES-256-GCM:AES-128-GCM:CHACHA20-POLY1305
+cipher AES-256-GCM
+setenv opt block-outside-dns
+verb 3
+explicit-exit-notify 1
+<ca>
+-----BEGIN CERTIFICATE-----
+MIIBfDCCASGgAwIBAgIUe3CPeQuuOqzNPj0I7pl0ejvUFycwCgYIKoZIzj0EAwIw
+GjEYMBYGA1UEAwwPQXphZCBPcGVuVlBOIENBMB4XDTI2MDkzMDA5MjgwN1oXDTQ2
+MDkyNTA5MzMwN1owGjEYMBYGA1UEAwwPQXphZCBPcGVuVlBOIENBMFkwEwYHKoZI
+zj0CAQYIKoZIzj0DAQcDQgAEaaG/w/n2sYGE5X3XUff8SYO6kE5IWgbtVJQyE4Gs
+b9pcJW4b+GuLVkvg/tA2dN68QXVXgCQZ0hEn4Q7nFD3irKNFMEMwEgYDVR0TAQH/
+BAgwBgEB/wIBADAOBgNVHQ8BAf8EBAMCAQYwHQYDVR0OBBYEFMH2JOY1QSZ1Ry/s
+14i3lVDMPS90MAoGCCqGSM49BAMCA0kAMEYCIQCc4lpq0WKkLUUYJT4TW2ZYxjzu
+jODgRRDzFby3efCcsAIhAO2AsV9xJ/OqkcO1FNGGNUSoaq9/6ui55a46DNsyrnlT
+-----END CERTIFICATE-----
+</ca>
+<cert>
+-----BEGIN CERTIFICATE-----
+MIIBhTCCASqgAwIBAgIUO+HKxQCBbS9SSC/hiRueEnQEEfIwCgYIKoZIzj0EAwIw
+GjEYMBYGA1UEAwwPQXphZCBPcGVuVlBOIENBMB4XDTI2MTIwMzEwMjYxM1oXDTM2
+MTEzMDEwMzExM1owEjEQMA4GA1UEAwwHdTI4MzA2MTBZMBMGByqGSM49AgEGCCqG
+SM49AwEHA0IABC0EmUQO+F9CiDrBCUmK9se2a36xZrknVCRDA7dxFMgstsp8I+Ce
+vuW1dy0bB5TEvzM2Ove/pKJXu5uZ8FYpu2qjVjBUMAwGA1UdEwEB/wQCMAAwDgYD
+VR0PAQH/BAQDAgeAMBMGA1UdJQQMMAoGCCsGAQUFBwMCMB8GA1UdIwQYMBaAFMH2
+JOY1QSZ1Ry/s14i3lVDMPS90MAoGCCqGSM49BAMCA0kAMEYCIQCVy/PEgMqQteyv
+k3hp3hN4gN2YB7Ok7ME6vtwowSf9LQIhALAlX92JGpGeb/GXBiNlO/CYsWxY9KQz
+PWEZBqCaRkmV
+-----END CERTIFICATE-----
+</cert>
+<key>
+-----BEGIN PRIVATE KEY-----
+MIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgxnj7tuFOulufKWcH
+jyMJo4pacJinWmH01c8kMK3IZlShRANCAAQtBJlEDvhfQog6wQlJivbHtmt+sWa5
+J1QkQwO3cRTILLbKfCPgnr7ltXctGweUxL8zNjr3v6SiV7ubmfBWKbtq
+-----END PRIVATE KEY-----
+</key>
+<tls-crypt-v2>
+-----BEGIN OpenVPN tls-crypt-v2 client key-----
+HpHvHOPPeyXGlYCJ22kx456e+z07N/W0zlcxorYnUkb/gVGEZ/m3JG9AFnwXZPg9
+x93nh1kj5oVg1ys3WOQbCkXlYaGnNW5aEye6B9FMhq8ccDqAhVFkwH02QHmbBgD5
+m3pRxYJvlV3uq0zDOEkxDO6z9/WUqKr/g5b8RNd658S7KccIILF3rTuf+U6AeW5h
+POhXKki//7ncYh8RlYorb8fPdMUt8IiNAkQByX7c9wq1HrLRUL4nBzlEKS+gdvdN
+YHxlAf8pcc/2vKz79244EtpYXaCcVGcFZ2Iw7nSF3v5gR4RVoLoPV64j5CVZ/unm
+/TTcHOge94XtDwaSMVgPcEOMy2VQDmHuvgPPjWFvEmS1GdHQCPGtwubINjS2pR9D
+6dHcdRxXbvnKcT6EqzDVCS81mSbT/xX6ys9WVEJmUkVqrWO2rl8e14cgonT8Oqgd
+K/HDqqxegxnMueDBZabxJU/RPizmZFG/bArfhSc9OEhZN5hZy066Vy/Ck7ulTT0F
+imadupUDoWCvpnR4ZayikrjypSDq2/MyAE7RXDEOrVSF6woKYaP+HIGexkriBP/6
+ZFqtQQh4SMyCc3GKdRVZKdZxZu2SSLHw6A9YMPV9lCeLny0ui9aq65cC1VhUVsF5
+DOm5B40X0xIUor8QOh1X3v8vjZMem89xnWYM4urIPsO/ZePoL5B9xyHNFJ0IKFRW
+x6bJA/g0CEcAlajryGWVFpDMEuTXjUpfXtK0Ya5K4Iob0qutlZ2TswE6
+-----END OpenVPN tls-crypt-v2 client key-----
+</tls-crypt-v2>
