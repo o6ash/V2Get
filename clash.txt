@@ -392,6 +392,36 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: xMrq6WUbqFW0cYpxrX4vSXHSmV6PurRV
   udp: true
+- name: V2Get🛰️ 2026-12-20 23:29
+  type: ss
+  server: 34.247.67.35
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 6YSUXkR17cOCbPeVMrgK6Pe6dC47fMdnRUyqhg4V5FM=
+  udp: true
+- name: V2Get🛰️ 2026-12-21 18:35
+  type: vless
+  server: 5.222.74.145
+  port: 44477
+  uuid: 24f194d5-8c36-41c3-80f6-de2e3d9bdb11
+  udp: true
+  network: ws
+  skip-cert-verify: true
+  ws-opts:
+    path: /
+- name: V2Get🛰️ 2026-12-21 17:00
+  type: vless
+  server: 91.99.152.252
+  port: 2026
+  uuid: f03c0be3-d1f4-431d-997a-bdc51589d19c
+  udp: true
+  network: tcp
+  tls: true
+  servername: aws.amazon.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: HVcRTDnDGAU4SnwdJYPzWQ5vYwrH791ElRwzuMBAA1w
+    short-id: 37b3a6a41e1822
 - name: V2Get🛰️ 2026-12-20 10:29
   type: vless
   server: 155.254.35.151
@@ -663,29 +693,6 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: true
-- name: V2Get🛰️ 2026-12-21 17:00
-  type: vless
-  server: 91.99.152.252
-  port: 2026
-  uuid: f03c0be3-d1f4-431d-997a-bdc51589d19c
-  udp: true
-  network: tcp
-  tls: true
-  servername: aws.amazon.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: HVcRTDnDGAU4SnwdJYPzWQ5vYwrH791ElRwzuMBAA1w
-    short-id: 37b3a6a41e1822
-- name: V2Get🛰️ 2026-12-21 18:35
-  type: vless
-  server: 5.222.74.145
-  port: 44477
-  uuid: 24f194d5-8c36-41c3-80f6-de2e3d9bdb11
-  udp: true
-  network: ws
-  skip-cert-verify: true
-  ws-opts:
-    path: /
 - name: 'V2Get🛰️ 2026-12-21 17:00 #2'
   type: vless
   server: 31.77.251.38
@@ -808,19 +815,12 @@ proxies:
   cipher: 2022-blake3-chacha20-poly1305
   password: i7/u16yN+pketXIC8pnutCkMp7KT/ZNhXv3njQUu9xM=
   udp: true
-- name: V2Get🛰️ 2026-12-20 23:29
+- name: 'V2Get🛰️ 2026-12-20 23:29 #2'
   type: ss
   server: 3.75.85.169
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 'V2Get🛰️ 2026-12-20 23:29 #2'
-  type: ss
-  server: 34.247.67.35
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 6YSUXkR17cOCbPeVMrgK6Pe6dC47fMdnRUyqhg4V5FM=
   udp: true
 - name: 'V2Get🛰️ 2026-12-20 23:29 #3'
   type: ss
@@ -2127,6 +2127,9 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-09 22:03 #28'
   - 'V2Get🛰️ 2026-12-09 22:03 #29'
   - 'V2Get🛰️ 2026-12-09 22:03 #30'
+  - V2Get🛰️ 2026-12-20 23:29
+  - V2Get🛰️ 2026-12-21 18:35
+  - V2Get🛰️ 2026-12-21 17:00
   - V2Get🛰️ 2026-12-20 10:29
   - V2Get🛰️ 2026-12-21 13:01
   - V2Get🛰️ 2026-10-21 23:59
@@ -2149,8 +2152,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-16 09:30
   - V2Get🛰️ 2026-12-16 10:26
   - V2Get🛰️ 2026-12-18 12:29
-  - V2Get🛰️ 2026-12-21 17:00
-  - V2Get🛰️ 2026-12-21 18:35
   - 'V2Get🛰️ 2026-12-21 17:00 #2'
   - 'V2Get🛰️ 2026-12-21 18:35 #2'
   - V2Get🛰️ 2026-12-20 14:45
@@ -2163,7 +2164,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-01 16:09
   - V2Get🛰️ 2026-12-20 13:30
   - V2Get🛰️ 2026-12-20 21:02
-  - V2Get🛰️ 2026-12-20 23:29
   - 'V2Get🛰️ 2026-12-20 23:29 #2'
   - 'V2Get🛰️ 2026-12-20 23:29 #3'
   - V2Get🛰️ 2026-12-21 09:32
@@ -2293,6 +2293,9 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-09 22:03 #28'
   - 'V2Get🛰️ 2026-12-09 22:03 #29'
   - 'V2Get🛰️ 2026-12-09 22:03 #30'
+  - V2Get🛰️ 2026-12-20 23:29
+  - V2Get🛰️ 2026-12-21 18:35
+  - V2Get🛰️ 2026-12-21 17:00
   - V2Get🛰️ 2026-12-20 10:29
   - V2Get🛰️ 2026-12-21 13:01
   - V2Get🛰️ 2026-10-21 23:59
@@ -2315,8 +2318,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-16 09:30
   - V2Get🛰️ 2026-12-16 10:26
   - V2Get🛰️ 2026-12-18 12:29
-  - V2Get🛰️ 2026-12-21 17:00
-  - V2Get🛰️ 2026-12-21 18:35
   - 'V2Get🛰️ 2026-12-21 17:00 #2'
   - 'V2Get🛰️ 2026-12-21 18:35 #2'
   - V2Get🛰️ 2026-12-20 14:45
@@ -2329,7 +2330,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-01 16:09
   - V2Get🛰️ 2026-12-20 13:30
   - V2Get🛰️ 2026-12-20 21:02
-  - V2Get🛰️ 2026-12-20 23:29
   - 'V2Get🛰️ 2026-12-20 23:29 #2'
   - 'V2Get🛰️ 2026-12-20 23:29 #3'
   - V2Get🛰️ 2026-12-21 09:32
