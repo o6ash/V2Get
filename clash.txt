@@ -392,15 +392,22 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: xMrq6WUbqFW0cYpxrX4vSXHSmV6PurRV
   udp: true
-- name: V2Get🛰️ 2026-10-20 23:12
-  type: vmess
-  server: 67.220.95.3
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
+- name: V2Get🛰️ 2026-12-21 10:32
+  type: vless
+  server: danysl2026-production.up.railway.app
+  port: 443
+  uuid: 393c46ae-f005-49ed-aa9d-6a65ca18fd92
   udp: true
-  network: tcp
+  network: ws
+  tls: true
+  servername: danysl2026-production.up.railway.app
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /ws/a06a9eda-ff17-41b6-ac59-0af5e1cba56a?ed=2560
+    headers:
+      Host: danysl2026-production.up.railway.app
 - name: V2Get🛰️ 2026-10-21 23:59
   type: ss
   server: 185.215.132.9
@@ -2397,7 +2404,7 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-09 22:03 #28'
   - 'V2Get🛰️ 2026-12-09 22:03 #29'
   - 'V2Get🛰️ 2026-12-09 22:03 #30'
-  - V2Get🛰️ 2026-10-20 23:12
+  - V2Get🛰️ 2026-12-21 10:32
   - V2Get🛰️ 2026-10-21 23:59
   - V2Get🛰️ 2026-10-22 21:29
   - V2Get🛰️ 2026-10-25 20:23
@@ -2583,7 +2590,7 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-09 22:03 #28'
   - 'V2Get🛰️ 2026-12-09 22:03 #29'
   - 'V2Get🛰️ 2026-12-09 22:03 #30'
-  - V2Get🛰️ 2026-10-20 23:12
+  - V2Get🛰️ 2026-12-21 10:32
   - V2Get🛰️ 2026-10-21 23:59
   - V2Get🛰️ 2026-10-22 21:29
   - V2Get🛰️ 2026-10-25 20:23
