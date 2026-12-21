@@ -1,0 +1,164 @@
+# OVPN_FRIENDLY_PROFILE_NAME=V2Get🔒 2026-12-16 17:47
+
+dev tun
+auth-nocache
+<connection>
+remote 80.80.238.74 9999 udp
+nobind
+connect-retry 5 5
+</connection>
+compress lz4
+tls-version-min 1.2
+tls-cipher TLS-DHE-RSA-WITH-AES-256-GCM-SHA384:TLS-DHE-RSA-WITH-AES-256-CBC-SHA256:TLS-DHE-RSA-WITH-AES-128-GCM-SHA256:TLS-DHE-RSA-WITH-AES-128-CBC-SHA256
+resolv-retry infinite
+mute-replay-warnings
+verb 3
+cipher AES-256-CBC
+auth SHA512
+<auth-user-pass>
+vpnclientpro3_2
+@vpnclientpro3
+</auth-user-pass>
+client
+<ca>
+-----BEGIN CERTIFICATE-----
+MIIDTTCCAjWgAwIBAgIUG+uH2+44jKV5pbvEeTqmCVEuwLkwDQYJKoZIhvcNAQEL
+BQAwFjEUMBIGA1UEAwwLU2VrdXJWUE4gQ0EwIBcNMjIxMjEwMTkzNzMzWhgPMjEy
+MjExMTYxOTM3MzNaMBYxFDASBgNVBAMMC1Nla3VyVlBOIENBMIIBIjANBgkqhkiG
+9w0BAQEFAAOCAQ8AMIIBCgKCAQEAxJvas9+6V3ZHMvPECOSt1wpMeTFTZJMC4wj5
+IF5c9PpahL/4tOre5pr03DpCQgEeLW9L3XKZRgCM4ZhQXrnPkh+WF7i8dtFT+nCM
+rI06FgUbRMOS6xq5+R6TylL/pysQbyrkuu74VqcRVJ4m2lOHFUQN9DFEIyX/KSNj
+ezqcsLVmkArma7dLDsYojwalDdjUl/p/m0zwCye7Kl/aZyPGacQ7rM7stFp8b8PE
+Z6yLeLbIbtuB2NTl5b4ZLi0psUZZ6Ent6tPuvsbUnlU5cZI5LlGBBDRb9e/xf6lu
+kdgvcMO0dsM96VEr8RpwrNW7sYwd3AJ0AZCT6dxqp8UlIkYpXwIDAQABo4GQMIGN
+MB0GA1UdDgQWBBTnrCH8R2c8ouNWuc1ZEhfnKDyt0DBRBgNVHSMESjBIgBTnrCH8
+R2c8ouNWuc1ZEhfnKDyt0KEapBgwFjEUMBIGA1UEAwwLU2VrdXJWUE4gQ0GCFBvr
+h9vuOIyleaW7xHk6pglRLsC5MAwGA1UdEwQFMAMBAf8wCwYDVR0PBAQDAgEGMA0G
+CSqGSIb3DQEBCwUAA4IBAQCWZv9z+GpMJ6iyiOH7CoXp/44axVUihjDqfOl7T5Xj
+Ps1/QKI2VSAUJW2QQLG28V2r/ciuJf/UtqNywF+jpKszOwT6lD58DJ+XGkE/LMOA
+Dl+W0G9JkHbBqnlokAUZMBzTFf0OJPo0pkYRunWJahY2p5LtREKzZA/2Z7B7wHoH
+GNeKtGsYNGCQN4E0fWdmfU0nQfooLkh6q75Yla+cAABEr69nVEOqEjbb23A7iTHk
+PQ6VMzxokmxNUcpBO2tj8dOGKqv92zAwXLlD05CWjt5rowyQWxkgxNe+Tfp9oLGb
+Olh4WnYJBx3qLfPGQbVPLR5yvJBMLxel9tn7h7UFYfeF
+-----END CERTIFICATE-----
+
+</ca>
+<cert>
+Certificate:
+    Data:
+        Version: 3 (0x2)
+        Serial Number:
+            32:36:5c:c2:96:75:04:51:a7:98:14:c2:b8:df:b5:60
+        Signature Algorithm: sha256WithRSAEncryption
+        Issuer: CN=SekurVPN CA
+        Validity
+            Not Before: Oct 15 19:23:24 2026 GMT
+            Not After : Sep 21 19:23:24 2126 GMT
+        Subject: CN=685ef812-5753-9167-c5c3-296f409b8f2e
+        Subject Public Key Info:
+            Public Key Algorithm: rsaEncryption
+                Public-Key: (2048 bit)
+                Modulus:
+                    00:b3:00:2d:0b:8b:07:e3:38:43:e6:3e:04:0d:ec:
+                    41:31:38:42:d8:0a:d3:3c:86:15:21:8b:a2:45:71:
+                    ff:d9:96:82:72:37:45:a8:19:83:c0:1e:e7:d5:64:
+                    9b:86:91:74:23:27:09:2d:e8:0b:ca:d5:c6:d7:55:
+                    21:47:60:4b:42:5e:59:8f:2e:33:5c:79:f2:75:be:
+                    8c:83:2e:94:93:a9:c1:22:cf:c7:15:87:80:f0:72:
+                    62:d8:76:31:fd:24:95:bc:35:ff:00:b9:b7:42:b5:
+                    d7:06:50:e5:bf:4f:7a:56:4a:85:de:59:f2:83:59:
+                    ca:be:ee:9f:d3:57:94:55:3a:69:80:4c:e0:75:7f:
+                    d6:d5:50:7d:77:b5:7b:3f:ca:d5:7e:cd:4f:ba:0e:
+                    ff:cb:e7:ef:89:b0:81:8f:9f:af:12:41:c9:6f:71:
+                    15:63:91:37:2f:9c:3b:28:97:a0:30:12:e5:e1:d8:
+                    6e:8f:57:db:e7:b0:fb:c4:1b:39:e0:e4:95:06:69:
+                    bf:e8:79:47:fd:84:cf:cc:18:fd:5a:f9:87:a1:3d:
+                    8c:5c:3d:1f:69:6b:64:bc:71:4e:44:af:c3:b4:53:
+                    55:52:b5:8f:2d:0a:a7:47:8f:72:6a:31:20:f2:99:
+                    ff:aa:6f:9f:f8:4a:6d:5c:35:b9:e1:d4:70:94:0f:
+                    19:79
+                Exponent: 65537 (0x10001)
+        X509v3 extensions:
+            X509v3 Basic Constraints: 
+                CA:FALSE
+            X509v3 Subject Key Identifier: 
+                3B:3B:65:07:24:C1:BE:C5:5A:81:33:77:CA:76:D5:36:BA:82:81:F8
+            X509v3 Authority Key Identifier: 
+                keyid:E7:AC:21:FC:47:67:3C:A2:E3:56:B9:CD:59:12:17:E7:28:3C:AD:D0
+                DirName:/CN=SekurVPN CA
+                serial:1B:EB:87:DB:EE:38:8C:A5:79:A5:BB:C4:79:3A:A6:09:51:2E:C0:B9
+            X509v3 Extended Key Usage: 
+                TLS Web Client Authentication
+            X509v3 Key Usage: 
+                Digital Signature
+    Signature Algorithm: sha256WithRSAEncryption
+    Signature Value:
+        3c:44:a5:60:31:8f:a7:ee:bb:70:85:85:f8:19:c9:ca:86:02:
+        5f:66:e8:31:8b:23:96:c9:c3:6d:6d:5c:20:d8:41:fd:05:8e:
+        54:16:0c:c9:1e:da:42:73:e7:52:e5:90:75:20:31:95:84:09:
+        62:1d:b1:00:49:36:48:f3:68:1a:6c:4a:3c:81:c0:03:a6:ba:
+        00:58:79:03:ea:5d:19:b6:c2:90:39:75:1e:9e:07:91:db:24:
+        c4:1e:fd:15:1d:85:a4:9d:0b:62:c4:e9:f5:44:f1:79:d8:77:
+        04:f5:ce:51:73:38:bc:31:f1:3a:26:e6:e1:91:94:51:c8:d7:
+        20:09:a3:52:50:fc:ca:86:7d:f0:63:02:e5:de:de:60:8b:5a:
+        a2:f6:0b:5f:0d:60:fe:80:60:2e:b8:66:c0:9d:5d:88:4e:cf:
+        8c:2b:f8:5a:69:f2:17:f3:d2:1a:9a:8e:d3:66:b8:f1:e7:1c:
+        63:06:4d:a1:0d:46:bd:fb:60:7c:ad:6c:35:90:e3:73:4a:b5:
+        b3:46:ea:88:f3:23:90:26:1f:e3:2d:82:01:3f:a2:09:a5:ef:
+        a1:3c:f6:aa:38:08:46:ff:de:ad:82:dd:9c:41:7c:09:77:92:
+        cb:12:c1:da:49:87:05:fe:0d:75:d2:eb:e5:53:fb:4f:95:97:
+        4a:de:62:cf
+-----BEGIN CERTIFICATE-----
+MIIDdDCCAlygAwIBAgIQMjZcwpZ1BFGnmBTCuN+1YDANBgkqhkiG9w0BAQsFADAW
+MRQwEgYDVQQDDAtTZWt1clZQTiBDQTAgFw0yNjEwMTUxOTIzMjRaGA8yMTI2MDky
+MTE5MjMyNFowLzEtMCsGA1UEAwwkNjg1ZWY4MTItNTc1My05MTY3LWM1YzMtMjk2
+ZjQwOWI4ZjJlMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAswAtC4sH
+4zhD5j4EDexBMThC2ArTPIYVIYuiRXH/2ZaCcjdFqBmDwB7n1WSbhpF0IycJLegL
+ytXG11UhR2BLQl5Zjy4zXHnydb6Mgy6Uk6nBIs/HFYeA8HJi2HYx/SSVvDX/ALm3
+QrXXBlDlv096VkqF3lnyg1nKvu6f01eUVTppgEzgdX/W1VB9d7V7P8rVfs1Pug7/
+y+fvibCBj5+vEkHJb3EVY5E3L5w7KJegMBLl4dhuj1fb57D7xBs54OSVBmm/6HlH
+/YTPzBj9WvmHoT2MXD0faWtkvHFORK/DtFNVUrWPLQqnR49yajEg8pn/qm+f+Ept
+XDW54dRwlA8ZeQIDAQABo4GiMIGfMAkGA1UdEwQCMAAwHQYDVR0OBBYEFDs7ZQck
+wb7FWoEzd8p21Ta6goH4MFEGA1UdIwRKMEiAFOesIfxHZzyi41a5zVkSF+coPK3Q
+oRqkGDAWMRQwEgYDVQQDDAtTZWt1clZQTiBDQYIUG+uH2+44jKV5pbvEeTqmCVEu
+wLkwEwYDVR0lBAwwCgYIKwYBBQUHAwIwCwYDVR0PBAQDAgeAMA0GCSqGSIb3DQEB
+CwUAA4IBAQA8RKVgMY+n7rtwhYX4GcnKhgJfZugxiyOWycNtbVwg2EH9BY5UFgzJ
+HtpCc+dS5ZB1IDGVhAliHbEASTZI82gabEo8gcADproAWHkD6l0ZtsKQOXUengeR
+2yTEHv0VHYWknQtixOn1RPF52HcE9c5Rczi8MfE6JubhkZRRyNcgCaNSUPzKhn3w
+YwLl3t5gi1qi9gtfDWD+gGAuuGbAnV2ITs+MK/haafIX89Iamo7TZrjx5xxjBk2h
+DUa9+2B8rWw1kONzSrWzRuqI8yOQJh/jLYIBP6IJpe+hPPaqOAhG/96tgt2cQXwJ
+d5LLEsHaSYcF/g110uvlU/tPlZdK3mLP
+-----END CERTIFICATE-----
+
+</cert>
+<key>
+-----BEGIN PRIVATE KEY-----
+MIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQCzAC0LiwfjOEPm
+PgQN7EExOELYCtM8hhUhi6JFcf/ZloJyN0WoGYPAHufVZJuGkXQjJwkt6AvK1cbX
+VSFHYEtCXlmPLjNcefJ1voyDLpSTqcEiz8cVh4DwcmLYdjH9JJW8Nf8AubdCtdcG
+UOW/T3pWSoXeWfKDWcq+7p/TV5RVOmmATOB1f9bVUH13tXs/ytV+zU+6Dv/L5++J
+sIGPn68SQclvcRVjkTcvnDsol6AwEuXh2G6PV9vnsPvEGzng5JUGab/oeUf9hM/M
+GP1a+YehPYxcPR9pa2S8cU5Er8O0U1VStY8tCqdHj3JqMSDymf+qb5/4Sm1cNbnh
+1HCUDxl5AgMBAAECggEAJi99rIZ4hIm6fGnS6hhyENqwcc+fX/w3kkwsLhXjb2rL
+AawWXUWyJEBDkzOO9Q5fAOfBLsyfhWIE9OdZfdVGQM6JWwDPXqU6KtGfPpXnhrey
+NqeuEALz5/dy7DwMrnTJR5kaQPCdbmsFx7hmxqDhF3r242f7UveLB5+2szpt7582
+n4tZ7byjqs8sRgKsse8qIFn6ASgbKIOuY9k5C+N8vl3BmKaSqmj6BlQ7RlQYuN7c
+EcFrAiQdItI1boh6P27gb1zTpFgYi8CcoX/FWtwZIrW05BF8KqhLI+Nh6C9+Iekl
+/5KvDGYSIUJ4u93uOx1E08u/n3OwdW4+apmGWTl4vQKBgQDIoO/zd9pFIQWUiLnk
+fTGUNeOFAfnu9ajYEGgrxxvqZzSYjsfPGnIFcYJhbRJ/bYDV1mhFrFs6BM+fjMSv
+hYYGO13KS4NQM/LBveqkSHSsuOvA9OX8NLsmLqdPvdr8DHEGueQDeTl+NKpGFWK8
+aM7vXtrg62YZSwVZqzb5HEAsTQKBgQDkZycHM4Qinht5WSHIGyOTCut6pvpW/1ki
+2CKvbBSqGzgvgrNLQeHCBIUdI2xHdx1Mv2zeOj2W+o33wOxVBy/1f8eSnw7A9CBx
+Sgu01u1RntrCF5XBqBDszAcAL+lEv5iWyvD3COam/xAKAYHIYdRnPR5eLEQ4Ns4T
+nNKwL53H3QKBgA5Ey+v/6SkjeRcgRkBG2yDUWFMcWd8x34lGWXJLneOk5Wu4M+O5
+2MQkV4aAUGF5s0ECF7Zk1LQipXWOeGqXT3nf/QKnLjalCy3WSPrYIFwsZq/5euXe
+BjVn+gRE1283n05AKERK+djM/BMx8CzAM394uo5mj4Na/41qDOXYqYO9AoGBAKEA
+SZWc7dbNJsa6WsLIxqHfP7CcxbjPlJCoVILdqA9k0o1DD4nMLgxqzT6F+szBnUi9
+Y0ufOE0V3z82oiEpyNfAM/kZ3/eJ3tic/nWCT5WKaeAJagoxo4SYKZMrMr7AZBpf
+gc5RWu16vF6hQ0/yDhycC60MfSY3E7rlf+qsFgeNAoGBALLYhHdN1twB/JmZFosN
+BT5U6HsByAQOHJm1/BcZsKr+xI8C3e4vbdyTgqoAG4nZtShyvj0VtSQ+d2e+2NcP
+LbU4NpIlWV3uAoSO4IITnGAPLWE7fPVOIYmJdf9UV4YUzW1pDw5fN4ju6ILI4T6m
+2GkU7tRqdrrPRfdscAGrOm+U
+-----END PRIVATE KEY-----
+
+</key>
