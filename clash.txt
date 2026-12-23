@@ -531,19 +531,15 @@ proxies:
       Host: mitivpn-mitivpn--mitivpn.global.ssl.fastly.net
 - name: V2Get🛰️ 2026-12-24 00:30
   type: vless
-  server: vpnosiris-id-2.avngshop.ir
-  port: 443
-  uuid: 9ad49fcb-82fc-47bf-82f3-60592dcbeb3b
+  server: 198.105.115.155
+  port: 4030
+  uuid: cbcbda4c-621d-4948-b2f6-a5b1d722b321
   udp: true
-  network: xhttp
-  tls: true
-  servername: Www.office.net
-  client-fingerprint: chrome
-  alpn:
-  - h2
+  network: tcp
+  skip-cert-verify: true
 - name: 'V2Get🛰️ 2026-12-24 00:30 #2'
   type: vless
-  server: fastly4.mobilekiyani.ir
+  server: vpnosiris-id-2.avngshop.ir
   port: 443
   uuid: 9ad49fcb-82fc-47bf-82f3-60592dcbeb3b
   udp: true
@@ -555,6 +551,18 @@ proxies:
   - h2
 - name: 'V2Get🛰️ 2026-12-24 00:30 #3'
   type: vless
+  server: fastly4.mobilekiyani.ir
+  port: 443
+  uuid: 9ad49fcb-82fc-47bf-82f3-60592dcbeb3b
+  udp: true
+  network: xhttp
+  tls: true
+  servername: Www.office.net
+  client-fingerprint: chrome
+  alpn:
+  - h2
+- name: 'V2Get🛰️ 2026-12-24 00:30 #4'
+  type: vless
   server: vpnosiris-id-3.avngshop.ir
   port: 443
   uuid: 9ad49fcb-82fc-47bf-82f3-60592dcbeb3b
@@ -565,7 +573,7 @@ proxies:
   client-fingerprint: chrome
   alpn:
   - h2
-- name: 'V2Get🛰️ 2026-12-24 00:30 #4'
+- name: 'V2Get🛰️ 2026-12-24 00:30 #5'
   type: vless
   server: vpnosiris-id-1.avngshop.ir
   port: 443
@@ -577,7 +585,7 @@ proxies:
   client-fingerprint: chrome
   alpn:
   - h2
-- name: 'V2Get🛰️ 2026-12-24 00:30 #5'
+- name: 'V2Get🛰️ 2026-12-24 00:30 #6'
   type: vless
   server: cnam2.avngshop.ir
   port: 443
@@ -2150,18 +2158,6 @@ proxies:
   - http/1.1
   ws-opts:
     path: /Cpanel/Api/Logs/key=hxwon2vicuj0fvsjmoe32qk0qu8xg8voz3nqa3bkuk8s3mqwhixkzzbpd0cwttm5
-- name: 'V2Get🛰️ 2026-12-23 19:16 #4'
-  type: vless
-  server: e3b2d8x.ch1.h1clayd.click
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  udp: true
-  network: xhttp
-  tls: true
-  servername: e3b2d8x.ch1.h1clayd.click
-  reality-opts:
-    public-key: KsGVSj0SERucXqAqKbxFRIv5qioIhW5tCE33Bra2eQE
-    short-id: c898929c408fec52
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -2214,6 +2210,7 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-24 00:30 #3'
   - 'V2Get🛰️ 2026-12-24 00:30 #4'
   - 'V2Get🛰️ 2026-12-24 00:30 #5'
+  - 'V2Get🛰️ 2026-12-24 00:30 #6'
   - V2Get🛰️ 2026-12-24 00:28
   - 'V2Get🛰️ 2026-12-24 00:28 #2'
   - 'V2Get🛰️ 2026-12-24 00:28 #3'
@@ -2363,7 +2360,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-23 19:16
   - 'V2Get🛰️ 2026-12-23 19:16 #2'
   - 'V2Get🛰️ 2026-12-23 19:16 #3'
-  - 'V2Get🛰️ 2026-12-23 19:16 #4'
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2416,6 +2412,7 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-24 00:30 #3'
   - 'V2Get🛰️ 2026-12-24 00:30 #4'
   - 'V2Get🛰️ 2026-12-24 00:30 #5'
+  - 'V2Get🛰️ 2026-12-24 00:30 #6'
   - V2Get🛰️ 2026-12-24 00:28
   - 'V2Get🛰️ 2026-12-24 00:28 #2'
   - 'V2Get🛰️ 2026-12-24 00:28 #3'
@@ -2565,7 +2562,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-23 19:16
   - 'V2Get🛰️ 2026-12-23 19:16 #2'
   - 'V2Get🛰️ 2026-12-23 19:16 #3'
-  - 'V2Get🛰️ 2026-12-23 19:16 #4'
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
