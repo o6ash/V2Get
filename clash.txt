@@ -531,12 +531,26 @@ proxies:
       Host: mitivpn-mitivpn--mitivpn.global.ssl.fastly.net
 - name: V2Get🛰️ 2026-12-23 21:38
   type: ss
+  server: 3.71.79.244
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: 'V2Get🛰️ 2026-12-23 21:38 #2'
+  type: ss
+  server: 108.129.235.95
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: C1x3Ctb6zh3a8Q4XdzzysSfljLpV53eIEn4MKj71CoQ=
+  udp: true
+- name: 'V2Get🛰️ 2026-12-23 21:38 #3'
+  type: ss
   server: 108.129.210.130
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: xABcQeRGi1VBr4zSNwLCcKIH11t4zUhFGGQ8+D06Y6Q=
   udp: true
-- name: 'V2Get🛰️ 2026-12-23 21:38 #2'
+- name: 'V2Get🛰️ 2026-12-23 21:38 #4'
   type: ss
   server: 3.72.21.62
   port: 443
@@ -2146,26 +2160,6 @@ proxies:
   cipher: 2022-blake3-aes-256-gcm
   password: 2CI5Yu0jngp2T4Wdyo4M+EnObMJfc83GHyJ0rYCVP5Q=:C5FMakxBK1K79gtFqwsJh9DcJL/aEsFrXJCW3LKacoU=
   udp: true
-- name: 'V2Get🛰️ 2026-12-23 15:00 #3'
-  type: vless
-  server: de.jichang.pp.ua
-  port: 26261
-  uuid: 0a66dfee-7f0c-4a19-b2de-ba632facc32e
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: w-7Zi8h9ZuTV9WKJdWr5x1HkOQWnrBorOqJIdgNsHRg
-- name: V2Get🛰️ 2026-12-23 14:37
-  type: ss
-  server: 51.89.224.94
-  port: 55407
-  cipher: chacha20-ietf-poly1305
-  password: XYgOzDt5CvwJ1YLi9RSECgY2hVGs2IcP
-  udp: true
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -2215,6 +2209,8 @@ proxy-groups:
   - 'V2Get🛰️ 2026-11-22 15:48 #2'
   - V2Get🛰️ 2026-12-23 21:38
   - 'V2Get🛰️ 2026-12-23 21:38 #2'
+  - 'V2Get🛰️ 2026-12-23 21:38 #3'
+  - 'V2Get🛰️ 2026-12-23 21:38 #4'
   - V2Get🛰️ 2026-12-23 21:31
   - 'V2Get🛰️ 2026-12-23 21:31 #2'
   - 'V2Get🛰️ 2026-12-23 21:31 #3'
@@ -2370,8 +2366,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-23 16:18
   - V2Get🛰️ 2026-12-23 15:00
   - 'V2Get🛰️ 2026-12-23 15:00 #2'
-  - 'V2Get🛰️ 2026-12-23 15:00 #3'
-  - V2Get🛰️ 2026-12-23 14:37
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2421,6 +2415,8 @@ proxy-groups:
   - 'V2Get🛰️ 2026-11-22 15:48 #2'
   - V2Get🛰️ 2026-12-23 21:38
   - 'V2Get🛰️ 2026-12-23 21:38 #2'
+  - 'V2Get🛰️ 2026-12-23 21:38 #3'
+  - 'V2Get🛰️ 2026-12-23 21:38 #4'
   - V2Get🛰️ 2026-12-23 21:31
   - 'V2Get🛰️ 2026-12-23 21:31 #2'
   - 'V2Get🛰️ 2026-12-23 21:31 #3'
@@ -2576,8 +2572,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-23 16:18
   - V2Get🛰️ 2026-12-23 15:00
   - 'V2Get🛰️ 2026-12-23 15:00 #2'
-  - 'V2Get🛰️ 2026-12-23 15:00 #3'
-  - V2Get🛰️ 2026-12-23 14:37
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
