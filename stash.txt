@@ -421,6 +421,34 @@ proxies:
     path: ?28
     headers:
       Host: mitivpn-mitivpn--mitivpn.global.ssl.fastly.net
+- name: V2Get🛰️ 2026-12-23 12:22
+  type: vless
+  server: 38.91.100.240
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: V2Get🛰️ 2026-12-23 12:00
+  type: vless
+  server: aws13-e282.ir-learn.com
+  port: 443
+  uuid: 80e679e1-36ba-4f0d-a0b6-6f14674e18ef
+  udp: true
+  network: ws
+  tls: true
+  servername: aws13-e282.ir-learn.com
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=vrfwk2xglf1to2yeuv6ggwo0ggznutl7ispy8ryea339666zop3s3mqxf8x1feuh
 - name: V2Get🛰️ 2026-12-23 11:23
   type: vmess
   server: tyo2.australiacaregroup.site
@@ -1529,33 +1557,6 @@ proxies:
   udp: true
   network: tcp
   skip-cert-verify: true
-- name: 'V2Get🛰️ 2026-12-22 16:07 #3'
-  type: vless
-  server: p1real1.greewebservices.ir
-  port: 1230
-  uuid: aa835723-fd33-427d-9d44-50b12a17bfb1
-  udp: true
-  network: tcp
-  tls: true
-  servername: play.googleapis.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8
-    short-id: 9b60d3
-- name: V2Get🛰️ 2026-12-22 15:52
-  type: vless
-  server: 177.202.69.225
-  port: 443
-  uuid: 01cc1d60-a71f-448f-a460-95106d6df8e8
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: wyeu.pashalloh.org
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 0Qc9ljCKpCmChVy5zlCiaXPeegD3N1Gfr6tQ3-cBCng
-    short-id: da4d87fa
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -1591,6 +1592,8 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-01 00:55 #7'
   - V2Get🛰️ 2026-11-22 15:48
   - 'V2Get🛰️ 2026-11-22 15:48 #2'
+  - V2Get🛰️ 2026-12-23 12:22
+  - V2Get🛰️ 2026-12-23 12:00
   - V2Get🛰️ 2026-12-23 11:23
   - V2Get🛰️ 2026-12-23 10:31
   - V2Get🛰️ 2026-12-23 10:23
@@ -1685,8 +1688,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-22 16:08
   - V2Get🛰️ 2026-12-22 16:07
   - 'V2Get🛰️ 2026-12-22 16:07 #2'
-  - 'V2Get🛰️ 2026-12-22 16:07 #3'
-  - V2Get🛰️ 2026-12-22 15:52
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -1722,6 +1723,8 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-01 00:55 #7'
   - V2Get🛰️ 2026-11-22 15:48
   - 'V2Get🛰️ 2026-11-22 15:48 #2'
+  - V2Get🛰️ 2026-12-23 12:22
+  - V2Get🛰️ 2026-12-23 12:00
   - V2Get🛰️ 2026-12-23 11:23
   - V2Get🛰️ 2026-12-23 10:31
   - V2Get🛰️ 2026-12-23 10:23
@@ -1816,8 +1819,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-22 16:08
   - V2Get🛰️ 2026-12-22 16:07
   - 'V2Get🛰️ 2026-12-22 16:07 #2'
-  - 'V2Get🛰️ 2026-12-22 16:07 #3'
-  - V2Get🛰️ 2026-12-22 15:52
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
