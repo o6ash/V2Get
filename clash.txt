@@ -529,6 +529,30 @@ proxies:
     path: ?28
     headers:
       Host: mitivpn-mitivpn--mitivpn.global.ssl.fastly.net
+- name: V2Get🛰️ 2026-12-24 01:30
+  type: vless
+  server: ipv44.zedmodeonfu.cyou
+  port: 443
+  uuid: 4abc0bd1-3eac-4715-b248-c77418a0c8a1
+  udp: true
+  network: xhttp
+  tls: true
+  servername: grok.com
+  client-fingerprint: chrome
+  alpn:
+  - h2
+- name: 'V2Get🛰️ 2026-12-24 01:30 #2'
+  type: vless
+  server: ipv4.zedmodeonfu.cyou
+  port: 443
+  uuid: 4abc0bd1-3eac-4715-b248-c77418a0c8a1
+  udp: true
+  network: xhttp
+  tls: true
+  servername: grok.com
+  client-fingerprint: chrome
+  alpn:
+  - h2
 - name: V2Get🛰️ 2026-12-24 01:28
   type: ss
   server: open.zqpm.ir
@@ -2075,29 +2099,6 @@ proxies:
   reality-opts:
     public-key: WrM4D8CXyRqFlPjZAGuqhnDteHOpmwJuddNmHBYErS8
     short-id: 5db16df1fc97258b
-- name: 'V2Get🛰️ 2026-12-23 19:38 #5'
-  type: vless
-  server: tobacco-i.armtech.ir
-  port: 8443
-  uuid: 2d6e6553-5175-4784-bdf7-be80ec761447
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: www.divar.ir
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: PemDp0QopR40Slks6KUIp6WuwndVhRBh2s0_HKM2JzY
-    short-id: 09fbe0f9a5c2005a
-- name: 'V2Get🛰️ 2026-12-23 19:38 #6'
-  type: vmess
-  server: dashboard.aframall.top
-  port: 5386
-  uuid: 41b34d49-10ff-4da4-bdb0-f136ddb80ba4
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: tcp
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -2145,6 +2146,8 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-01 00:55 #9'
   - V2Get🛰️ 2026-11-22 15:48
   - 'V2Get🛰️ 2026-11-22 15:48 #2'
+  - V2Get🛰️ 2026-12-24 01:30
+  - 'V2Get🛰️ 2026-12-24 01:30 #2'
   - V2Get🛰️ 2026-12-24 01:28
   - 'V2Get🛰️ 2026-12-24 01:28 #2'
   - 'V2Get🛰️ 2026-12-24 01:28 #3'
@@ -2294,8 +2297,6 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-23 19:38 #2'
   - 'V2Get🛰️ 2026-12-23 19:38 #3'
   - 'V2Get🛰️ 2026-12-23 19:38 #4'
-  - 'V2Get🛰️ 2026-12-23 19:38 #5'
-  - 'V2Get🛰️ 2026-12-23 19:38 #6'
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2343,6 +2344,8 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-01 00:55 #9'
   - V2Get🛰️ 2026-11-22 15:48
   - 'V2Get🛰️ 2026-11-22 15:48 #2'
+  - V2Get🛰️ 2026-12-24 01:30
+  - 'V2Get🛰️ 2026-12-24 01:30 #2'
   - V2Get🛰️ 2026-12-24 01:28
   - 'V2Get🛰️ 2026-12-24 01:28 #2'
   - 'V2Get🛰️ 2026-12-24 01:28 #3'
@@ -2492,8 +2495,6 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-23 19:38 #2'
   - 'V2Get🛰️ 2026-12-23 19:38 #3'
   - 'V2Get🛰️ 2026-12-23 19:38 #4'
-  - 'V2Get🛰️ 2026-12-23 19:38 #5'
-  - 'V2Get🛰️ 2026-12-23 19:38 #6'
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
