@@ -525,13 +525,33 @@ proxies:
   - h2
 - name: V2Get🛰️ 2026-12-24 22:35
   type: vless
+  server: ip.babyvideos.ir
+  port: 443
+  uuid: 4dee85f2-6ad0-47f0-b58e-d5a03e676f87
+  udp: true
+  network: xhttp
+  tls: true
+  servername: cdnnl.babyvideos.ir
+  client-fingerprint: chrome
+  alpn:
+  - h2
+  - http/1.1
+- name: 'V2Get🛰️ 2026-12-24 22:35 #2'
+  type: ss
+  server: 51.89.224.94
+  port: 55407
+  cipher: chacha20-ietf-poly1305
+  password: XIKTfybVLjoWCWTJkJQeqzwruensdR8a
+  udp: true
+- name: 'V2Get🛰️ 2026-12-24 22:35 #3'
+  type: vless
   server: toni.ehsanazizi-speed-server.com
   port: 8080
   uuid: dd75a6e1-940b-466c-a5a1-a5dfd0bca5b4
   udp: true
   network: xhttp
   skip-cert-verify: true
-- name: 'V2Get🛰️ 2026-12-24 22:35 #2'
+- name: 'V2Get🛰️ 2026-12-24 22:35 #4'
   type: vless
   server: fcmadrid.ehsanazizi-speed-server.com
   port: 2082
@@ -2144,34 +2164,6 @@ proxies:
   - http/1.1
   ws-opts:
     path: /Cpanel/Api/Logs/key=qstd2vqyg3ew8fkjtcpvdgsz7l7ssxcygfom0hc9czrke0f0t5j1w45tr9a56rol
-- name: V2Get🛰️ 2026-12-24 12:43
-  type: vless
-  server: aws49-1d3e.ir-learn.com
-  port: 443
-  uuid: 576e7234-470e-4fef-b094-6d1ddad49d35
-  udp: true
-  network: ws
-  tls: true
-  servername: aws49-1d3e.ir-learn.com
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=a6v18wfw23q4e7e60juzjt2nhfqre1mh0ak05aw5egfkeezk1p598t4orqyylbyo
-- name: V2Get🛰️ 2026-12-24 12:14
-  type: vless
-  server: 51.24.252.205
-  port: 443
-  uuid: 1d00151e-a3c7-479a-877a-0aac4011c6cb
-  udp: true
-  network: ws
-  tls: true
-  servername: aws94-bffb.ir-learn.com
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=sizj2d94osy1kus5vapiph9bfy63clwxsri3zj23dsowmruep9scpmv2qeuofikw
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -2221,6 +2213,8 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-24 01:30 #2'
   - V2Get🛰️ 2026-12-24 22:35
   - 'V2Get🛰️ 2026-12-24 22:35 #2'
+  - 'V2Get🛰️ 2026-12-24 22:35 #3'
+  - 'V2Get🛰️ 2026-12-24 22:35 #4'
   - V2Get🛰️ 2026-12-24 22:34
   - 'V2Get🛰️ 2026-12-24 22:34 #2'
   - 'V2Get🛰️ 2026-12-24 22:34 #3'
@@ -2376,8 +2370,6 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-24 16:59 #7'
   - V2Get🛰️ 2026-12-24 16:13
   - V2Get🛰️ 2026-12-24 12:44
-  - V2Get🛰️ 2026-12-24 12:43
-  - V2Get🛰️ 2026-12-24 12:14
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2427,6 +2419,8 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-24 01:30 #2'
   - V2Get🛰️ 2026-12-24 22:35
   - 'V2Get🛰️ 2026-12-24 22:35 #2'
+  - 'V2Get🛰️ 2026-12-24 22:35 #3'
+  - 'V2Get🛰️ 2026-12-24 22:35 #4'
   - V2Get🛰️ 2026-12-24 22:34
   - 'V2Get🛰️ 2026-12-24 22:34 #2'
   - 'V2Get🛰️ 2026-12-24 22:34 #3'
@@ -2582,8 +2576,6 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-24 16:59 #7'
   - V2Get🛰️ 2026-12-24 16:13
   - V2Get🛰️ 2026-12-24 12:44
-  - V2Get🛰️ 2026-12-24 12:43
-  - V2Get🛰️ 2026-12-24 12:14
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
