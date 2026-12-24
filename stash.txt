@@ -391,6 +391,22 @@ proxies:
     path: /
     headers:
       Host: blog----mitivpn.global.ssl.fastly.net
+- name: V2Get🛰️ 2026-12-24 23:43
+  type: vless
+  server: 51.44.93.1
+  port: 22223
+  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
+  udp: true
+  network: tcp
+  skip-cert-verify: true
+- name: 'V2Get🛰️ 2026-12-24 23:43 #2'
+  type: vless
+  server: 51.44.93.1
+  port: 22222
+  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
+  udp: true
+  network: tcp
+  skip-cert-verify: true
 - name: V2Get🛰️ 2026-12-24 23:35
   type: vless
   server: e-unjd.go.altare.global
@@ -1536,34 +1552,6 @@ proxies:
   - http/1.1
   ws-opts:
     path: /Cpanel/Api/Logs/key=vpjulilck5xikdjnsy0y6yqv5t9v0hgr5wjaw842r0h8fp384ujb4ipygbv0n5g7
-- name: V2Get🛰️ 2026-12-24 18:58
-  type: vless
-  server: 172.99.190.170
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 'V2Get🛰️ 2026-12-24 18:58 #2'
-  type: vless
-  server: 92.242.165.196
-  port: 7823
-  uuid: 6c8cc366-d241-4996-b5ca-f2f014f188a3
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: max.ru
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: MAQju7q8wIeEznBQoDXP9l4SpuAkEs8CGDKaNNpKlHI
-    short-id: '4326'
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -1597,6 +1585,8 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-01 00:55 #5'
   - 'V2Get🛰️ 2026-12-01 00:55 #6'
   - 'V2Get🛰️ 2026-12-01 00:55 #7'
+  - V2Get🛰️ 2026-12-24 23:43
+  - 'V2Get🛰️ 2026-12-24 23:43 #2'
   - V2Get🛰️ 2026-12-24 23:35
   - 'V2Get🛰️ 2026-12-24 23:35 #2'
   - 'V2Get🛰️ 2026-12-24 23:35 #3'
@@ -1688,8 +1678,6 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-24 18:59 #3'
   - 'V2Get🛰️ 2026-12-24 18:59 #4'
   - 'V2Get🛰️ 2026-12-24 18:59 #5'
-  - V2Get🛰️ 2026-12-24 18:58
-  - 'V2Get🛰️ 2026-12-24 18:58 #2'
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -1723,6 +1711,8 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-01 00:55 #5'
   - 'V2Get🛰️ 2026-12-01 00:55 #6'
   - 'V2Get🛰️ 2026-12-01 00:55 #7'
+  - V2Get🛰️ 2026-12-24 23:43
+  - 'V2Get🛰️ 2026-12-24 23:43 #2'
   - V2Get🛰️ 2026-12-24 23:35
   - 'V2Get🛰️ 2026-12-24 23:35 #2'
   - 'V2Get🛰️ 2026-12-24 23:35 #3'
@@ -1814,8 +1804,6 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-24 18:59 #3'
   - 'V2Get🛰️ 2026-12-24 18:59 #4'
   - 'V2Get🛰️ 2026-12-24 18:59 #5'
-  - V2Get🛰️ 2026-12-24 18:58
-  - 'V2Get🛰️ 2026-12-24 18:58 #2'
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
