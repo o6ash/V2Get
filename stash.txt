@@ -1446,6 +1446,20 @@ proxies:
   udp: true
   network: tcp
   skip-cert-verify: true
+- name: V2Get🛰️ 2026-12-23 20:16
+  type: vless
+  server: aws20-a6b4.ir-learn.com
+  port: 443
+  uuid: 39934ef3-de9f-479f-870e-17a5bb1d6080
+  udp: true
+  network: ws
+  tls: true
+  servername: aws20-a6b4.ir-learn.com
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=82588yow2evvxufkicgqw2jt2rylkrayw6d8rfn0nec8vl2vorhvhktq750adlqf
 - name: V2Get🛰️ 2026-12-23 19:35
   type: trojan
   server: 6684c82b33301f686684c82b33301f686684c82b33301f68.valfena.ir
@@ -1467,15 +1481,6 @@ proxies:
   reality-opts:
     public-key: RmJBzxmE3hK4FHfXFVAs78hICID8axKhC8o0nN1nUng
     short-id: 1b
-- name: V2Get🛰️ 2026-12-22 18:53
-  type: vmess
-  server: ot.digistoretg.ir
-  port: 8989
-  uuid: 1e60c56c-43a8-43a0-a0fd-399abcf661c9
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: tcp
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -1596,9 +1601,9 @@ proxy-groups:
   - V2Get🛰️ 2026-12-24 11:13
   - V2Get🛰️ 2026-12-24 08:16
   - V2Get🛰️ 2026-12-23 23:58
+  - V2Get🛰️ 2026-12-23 20:16
   - V2Get🛰️ 2026-12-23 19:35
   - V2Get🛰️ 2026-12-23 00:27
-  - V2Get🛰️ 2026-12-22 18:53
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -1719,9 +1724,9 @@ proxy-groups:
   - V2Get🛰️ 2026-12-24 11:13
   - V2Get🛰️ 2026-12-24 08:16
   - V2Get🛰️ 2026-12-23 23:58
+  - V2Get🛰️ 2026-12-23 20:16
   - V2Get🛰️ 2026-12-23 19:35
   - V2Get🛰️ 2026-12-23 00:27
-  - V2Get🛰️ 2026-12-22 18:53
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
