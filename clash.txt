@@ -523,6 +523,26 @@ proxies:
   client-fingerprint: chrome
   alpn:
   - h2
+- name: V2Get🛰️ 2026-12-24 22:35
+  type: vless
+  server: toni.ehsanazizi-speed-server.com
+  port: 8080
+  uuid: dd75a6e1-940b-466c-a5a1-a5dfd0bca5b4
+  udp: true
+  network: xhttp
+  skip-cert-verify: true
+- name: 'V2Get🛰️ 2026-12-24 22:35 #2'
+  type: vless
+  server: fcmadrid.ehsanazizi-speed-server.com
+  port: 2082
+  uuid: dd75a6e1-940b-466c-a5a1-a5dfd0bca5b4
+  udp: true
+  network: ws
+  skip-cert-verify: true
+  ws-opts:
+    path: /lorden7
+    headers:
+      Host: fcmadrid.ehsanazizi-speed-server.com
 - name: V2Get🛰️ 2026-12-24 22:34
   type: ss
   server: 3.68.183.168
@@ -2152,24 +2172,6 @@ proxies:
   - http/1.1
   ws-opts:
     path: /Cpanel/Api/Logs/key=sizj2d94osy1kus5vapiph9bfy63clwxsri3zj23dsowmruep9scpmv2qeuofikw
-- name: V2Get🛰️ 2026-12-24 11:43
-  type: ss
-  server: 20.166.62.71
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: UKrAduaWojfwd8rT
-  udp: true
-- name: V2Get🛰️ 2026-12-23 19:46
-  type: trojan
-  server: lm10.ehsanazizi-speed-server.com
-  port: 2127
-  password: zvRKizLDqZZZ+BIwkIua50o+BQ3w2OLzk1tXIaGTjwk=
-  udp: true
-  sni: lm10.ehsanazizi-speed-server.com
-  alpn:
-  - h2
-  - http/1.1
-  skip-cert-verify: true
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -2217,6 +2219,8 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-01 00:55 #9'
   - V2Get🛰️ 2026-12-24 01:30
   - 'V2Get🛰️ 2026-12-24 01:30 #2'
+  - V2Get🛰️ 2026-12-24 22:35
+  - 'V2Get🛰️ 2026-12-24 22:35 #2'
   - V2Get🛰️ 2026-12-24 22:34
   - 'V2Get🛰️ 2026-12-24 22:34 #2'
   - 'V2Get🛰️ 2026-12-24 22:34 #3'
@@ -2374,8 +2378,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-24 12:44
   - V2Get🛰️ 2026-12-24 12:43
   - V2Get🛰️ 2026-12-24 12:14
-  - V2Get🛰️ 2026-12-24 11:43
-  - V2Get🛰️ 2026-12-23 19:46
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2423,6 +2425,8 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-01 00:55 #9'
   - V2Get🛰️ 2026-12-24 01:30
   - 'V2Get🛰️ 2026-12-24 01:30 #2'
+  - V2Get🛰️ 2026-12-24 22:35
+  - 'V2Get🛰️ 2026-12-24 22:35 #2'
   - V2Get🛰️ 2026-12-24 22:34
   - 'V2Get🛰️ 2026-12-24 22:34 #2'
   - 'V2Get🛰️ 2026-12-24 22:34 #3'
@@ -2580,8 +2584,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-24 12:44
   - V2Get🛰️ 2026-12-24 12:43
   - V2Get🛰️ 2026-12-24 12:14
-  - V2Get🛰️ 2026-12-24 11:43
-  - V2Get🛰️ 2026-12-23 19:46
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
