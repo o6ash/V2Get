@@ -393,6 +393,15 @@ proxies:
       Host: blog----mitivpn.global.ssl.fastly.net
 - name: V2Get🛰️ 2026-12-24 23:53
   type: vmess
+  server: dashboard.abdshop.top
+  port: 5382
+  uuid: 2887fce4-7c6d-4c10-a201-76062b657cdf
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+- name: 'V2Get🛰️ 2026-12-24 23:53 #2'
+  type: vmess
   server: dashboard.parsishop.top
   port: 5390
   uuid: 2887fce4-7c6d-4c10-a201-76062b657cdf
@@ -1554,19 +1563,6 @@ proxies:
   reality-opts:
     public-key: jPDcOjDQkUpXq_iA9KfHkmgYiyDd4N36JJB2UjPDHzI
     short-id: 5d44fbe8
-- name: 'V2Get🛰️ 2026-12-24 18:59 #2'
-  type: vless
-  server: 82.110.60.61
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -1601,6 +1597,7 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-01 00:55 #6'
   - 'V2Get🛰️ 2026-12-01 00:55 #7'
   - V2Get🛰️ 2026-12-24 23:53
+  - 'V2Get🛰️ 2026-12-24 23:53 #2'
   - V2Get🛰️ 2026-12-24 23:52
   - 'V2Get🛰️ 2026-12-24 23:52 #2'
   - 'V2Get🛰️ 2026-12-24 23:52 #3'
@@ -1695,7 +1692,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-24 19:13
   - 'V2Get🛰️ 2026-12-24 19:13 #2'
   - V2Get🛰️ 2026-12-24 18:59
-  - 'V2Get🛰️ 2026-12-24 18:59 #2'
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -1730,6 +1726,7 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-01 00:55 #6'
   - 'V2Get🛰️ 2026-12-01 00:55 #7'
   - V2Get🛰️ 2026-12-24 23:53
+  - 'V2Get🛰️ 2026-12-24 23:53 #2'
   - V2Get🛰️ 2026-12-24 23:52
   - 'V2Get🛰️ 2026-12-24 23:52 #2'
   - 'V2Get🛰️ 2026-12-24 23:52 #3'
@@ -1824,7 +1821,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-24 19:13
   - 'V2Get🛰️ 2026-12-24 19:13 #2'
   - V2Get🛰️ 2026-12-24 18:59
-  - 'V2Get🛰️ 2026-12-24 18:59 #2'
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
