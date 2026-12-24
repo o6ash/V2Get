@@ -2149,6 +2149,19 @@ proxies:
   udp: true
 - name: V2Get🛰️ 2026-12-24 08:16
   type: vless
+  server: 150.40.126.61
+  port: 443
+  uuid: 507138da-7e9c-45e5-b72c-2afacab290a5
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: rs01.importmsk.org
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: vmfBYuIZJyp4UALCypVQObv91pn1NfkpYnOePp4JyDI
+- name: 'V2Get🛰️ 2026-12-24 08:16 #2'
+  type: vless
   server: host.taghvimtime.ir
   port: 8443
   uuid: 501dd094-eb7e-4c52-9457-04333cc04744
@@ -2159,7 +2172,7 @@ proxies:
   client-fingerprint: chrome
   alpn:
   - h2
-- name: 'V2Get🛰️ 2026-12-24 08:16 #2'
+- name: 'V2Get🛰️ 2026-12-24 08:16 #3'
   type: ss
   server: 3.70.248.44
   port: 443
@@ -2180,13 +2193,6 @@ proxies:
   - http/1.1
   ws-opts:
     path: /Cpanel/Api/Logs/key=m2tf7i63ju60i14jva3f8c2eofa3481j2ai7gpwxx3dihnqrvli1xyrqx181g4u8
-- name: V2Get🛰️ 2026-12-24 07:58
-  type: ss
-  server: 15.237.144.249
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-  udp: true
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -2391,8 +2397,8 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-24 09:28 #2'
   - V2Get🛰️ 2026-12-24 08:16
   - 'V2Get🛰️ 2026-12-24 08:16 #2'
+  - 'V2Get🛰️ 2026-12-24 08:16 #3'
   - V2Get🛰️ 2026-12-24 08:15
-  - V2Get🛰️ 2026-12-24 07:58
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2597,8 +2603,8 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-24 09:28 #2'
   - V2Get🛰️ 2026-12-24 08:16
   - 'V2Get🛰️ 2026-12-24 08:16 #2'
+  - 'V2Get🛰️ 2026-12-24 08:16 #3'
   - V2Get🛰️ 2026-12-24 08:15
-  - V2Get🛰️ 2026-12-24 07:58
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
