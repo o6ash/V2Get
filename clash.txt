@@ -524,20 +524,51 @@ proxies:
   alpn:
   - h2
 - name: V2Get🛰️ 2026-12-24 12:32
+  type: vless
+  server: lkj61hly0c9c.zozothedog.com
+  port: 443
+  uuid: cdc15bea-cd32-45bb-8843-e3e3e2171969
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: lkj61hly0c9c.zozothedog.com
+- name: 'V2Get🛰️ 2026-12-24 12:32 #2'
+  type: vless
+  server: lkj61hly0c9c.zozothedog.com
+  port: 8443
+  uuid: cdc15bea-cd32-45bb-8843-e3e3e2171969
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  skip-cert-verify: true
+- name: 'V2Get🛰️ 2026-12-24 12:32 #3'
+  type: vmess
+  server: lkj61hly0c9c.zozothedog.com
+  port: 2083
+  uuid: cdc15bea-cd32-45bb-8843-e3e3e2171969
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: lkj61hly0c9c.zozothedog.com
+  skip-cert-verify: true
+- name: 'V2Get🛰️ 2026-12-24 12:32 #4'
   type: ss
   server: 51.102.252.84
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-- name: 'V2Get🛰️ 2026-12-24 12:32 #2'
+- name: 'V2Get🛰️ 2026-12-24 12:32 #5'
   type: ss
   server: 3.64.10.48
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-- name: 'V2Get🛰️ 2026-12-24 12:32 #3'
+- name: 'V2Get🛰️ 2026-12-24 12:32 #6'
   type: ss
   server: 18.202.245.19
   port: 443
@@ -2073,35 +2104,6 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: V2Get🛰️ 2026-12-23 22:28
-  type: vless
-  server: 195.206.235.200
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  network: grpc
-  tls: true
-  servername: 15b171g.nl7.h1clayd.click
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
-    short-id: 50a749f0eccb628c
-  grpc-opts:
-    grpc-service-name: 5b79e8a94241
-- name: V2Get🛰️ 2026-12-23 21:59
-  type: ss
-  server: 216.106.178.211
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 'V2Get🛰️ 2026-12-23 21:59 #2'
-  type: ss
-  server: 172.111.36.149
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -2152,6 +2154,9 @@ proxy-groups:
   - V2Get🛰️ 2026-12-24 12:32
   - 'V2Get🛰️ 2026-12-24 12:32 #2'
   - 'V2Get🛰️ 2026-12-24 12:32 #3'
+  - 'V2Get🛰️ 2026-12-24 12:32 #4'
+  - 'V2Get🛰️ 2026-12-24 12:32 #5'
+  - 'V2Get🛰️ 2026-12-24 12:32 #6'
   - V2Get🛰️ 2026-12-24 12:30
   - 'V2Get🛰️ 2026-12-24 12:30 #2'
   - V2Get🛰️ 2026-12-24 12:29
@@ -2299,9 +2304,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-24 00:13
   - 'V2Get🛰️ 2026-12-24 00:13 #2'
   - V2Get🛰️ 2026-12-24 00:00
-  - V2Get🛰️ 2026-12-23 22:28
-  - V2Get🛰️ 2026-12-23 21:59
-  - 'V2Get🛰️ 2026-12-23 21:59 #2'
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2352,6 +2354,9 @@ proxy-groups:
   - V2Get🛰️ 2026-12-24 12:32
   - 'V2Get🛰️ 2026-12-24 12:32 #2'
   - 'V2Get🛰️ 2026-12-24 12:32 #3'
+  - 'V2Get🛰️ 2026-12-24 12:32 #4'
+  - 'V2Get🛰️ 2026-12-24 12:32 #5'
+  - 'V2Get🛰️ 2026-12-24 12:32 #6'
   - V2Get🛰️ 2026-12-24 12:30
   - 'V2Get🛰️ 2026-12-24 12:30 #2'
   - V2Get🛰️ 2026-12-24 12:29
@@ -2499,9 +2504,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-24 00:13
   - 'V2Get🛰️ 2026-12-24 00:13 #2'
   - V2Get🛰️ 2026-12-24 00:00
-  - V2Get🛰️ 2026-12-23 22:28
-  - V2Get🛰️ 2026-12-23 21:59
-  - 'V2Get🛰️ 2026-12-23 21:59 #2'
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
