@@ -2212,6 +2212,19 @@ proxies:
   reality-opts:
     public-key: 3ie1FxvUVye5Vxv5dPjiGSbkVELMvUVJ_NrPdSB2SAU
     short-id: d730b1113d638b44
+- name: V2Get🛰️ 2026-12-23 23:59
+  type: vless
+  server: 188.114.97.6
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  network: ws
+  tls: true
+  servername: site.check-looks.space
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
 - name: V2Get🛰️ 2026-12-23 23:43
   type: ss
   server: 162.251.61.239
@@ -2234,13 +2247,6 @@ proxies:
     short-id: 50a749f0eccb628c
   grpc-opts:
     grpc-service-name: 5b79e8a94241
-- name: V2Get🛰️ 2026-12-23 21:59
-  type: ss
-  server: 216.106.178.211
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -2444,9 +2450,9 @@ proxy-groups:
   - V2Get🛰️ 2026-12-24 02:43
   - V2Get🛰️ 2026-12-24 01:19
   - V2Get🛰️ 2026-12-24 00:58
+  - V2Get🛰️ 2026-12-23 23:59
   - V2Get🛰️ 2026-12-23 23:43
   - V2Get🛰️ 2026-12-23 22:28
-  - V2Get🛰️ 2026-12-23 21:59
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2650,9 +2656,9 @@ proxy-groups:
   - V2Get🛰️ 2026-12-24 02:43
   - V2Get🛰️ 2026-12-24 01:19
   - V2Get🛰️ 2026-12-24 00:58
+  - V2Get🛰️ 2026-12-23 23:59
   - V2Get🛰️ 2026-12-23 23:43
   - V2Get🛰️ 2026-12-23 22:28
-  - V2Get🛰️ 2026-12-23 21:59
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
