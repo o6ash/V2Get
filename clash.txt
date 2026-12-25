@@ -523,6 +523,68 @@ proxies:
   client-fingerprint: chrome
   alpn:
   - h2
+- name: V2Get🛰️ 2026-12-25 18:46
+  type: vless
+  server: 172.67.67.89
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  network: ws
+  tls: true
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: 'V2Get🛰️ 2026-12-25 18:46 #2'
+  type: vless
+  server: www.price.com.hk
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  network: ws
+  tls: true
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: 'V2Get🛰️ 2026-12-25 18:46 #3'
+  type: vless
+  server: www.garmin.com
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  network: ws
+  tls: true
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: 'V2Get🛰️ 2026-12-25 18:46 #4'
+  type: vless
+  server: 83.141.92.243
+  port: 443
+  uuid: 9667894e-7719-4a15-887a-2f16e257892d
+  udp: true
+  network: ws
+  tls: true
+  servername: 83-141-92-243.sslip.io
+  ws-opts:
+    path: /smf-moscow-nl-own-20261211?smf_observe=gN9qRr7CwXqKQWso9m7P2MO48rl-OxbbQYBVfybYCuY
+- name: 'V2Get🛰️ 2026-12-25 18:46 #5'
+  type: ss
+  server: 38.107.226.157
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: V2Get🛰️ 2026-12-25 18:43
   type: vless
   server: 45.132.245.195
@@ -1929,41 +1991,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: V2Get🛰️ 2026-12-25 02:53
-  type: ss
-  server: 18.196.46.76
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 'V2Get🛰️ 2026-12-25 02:53 #2'
-  type: ss
-  server: 47.245.182.150
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: V2Get🛰️ 2026-12-25 02:52
-  type: ss
-  server: usa.sorcekade.ir
-  port: 1080
-  cipher: chacha20-ietf-poly1305
-  password: B4307zwsybee4mdbponeK-wP_yk6oY_T
-  udp: true
-- name: 'V2Get🛰️ 2026-12-25 02:52 #2'
-  type: ss
-  server: 54.195.132.67
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: VuOgWqU2a8Ew0W8VwTVzXC/gevVkZKdzHxXmEnfrC4Y=
-  udp: true
-- name: V2Get🛰️ 2026-12-25 01:58
-  type: ss
-  server: 45.15.155.221
-  port: 1080
-  cipher: chacha20-ietf-poly1305
-  password: UtWhjh720Kl0Lsi5C8Y6qa65WZI5I4sW
-  udp: true
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -2011,6 +2038,11 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-01 00:55 #9'
   - V2Get🛰️ 2026-12-24 01:30
   - 'V2Get🛰️ 2026-12-24 01:30 #2'
+  - V2Get🛰️ 2026-12-25 18:46
+  - 'V2Get🛰️ 2026-12-25 18:46 #2'
+  - 'V2Get🛰️ 2026-12-25 18:46 #3'
+  - 'V2Get🛰️ 2026-12-25 18:46 #4'
+  - 'V2Get🛰️ 2026-12-25 18:46 #5'
   - V2Get🛰️ 2026-12-25 18:43
   - 'V2Get🛰️ 2026-12-25 18:43 #2'
   - 'V2Get🛰️ 2026-12-25 18:43 #3'
@@ -2146,11 +2178,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-25 04:43
   - V2Get🛰️ 2026-12-25 03:58
   - V2Get🛰️ 2026-12-25 02:54
-  - V2Get🛰️ 2026-12-25 02:53
-  - 'V2Get🛰️ 2026-12-25 02:53 #2'
-  - V2Get🛰️ 2026-12-25 02:52
-  - 'V2Get🛰️ 2026-12-25 02:52 #2'
-  - V2Get🛰️ 2026-12-25 01:58
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2198,6 +2225,11 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-01 00:55 #9'
   - V2Get🛰️ 2026-12-24 01:30
   - 'V2Get🛰️ 2026-12-24 01:30 #2'
+  - V2Get🛰️ 2026-12-25 18:46
+  - 'V2Get🛰️ 2026-12-25 18:46 #2'
+  - 'V2Get🛰️ 2026-12-25 18:46 #3'
+  - 'V2Get🛰️ 2026-12-25 18:46 #4'
+  - 'V2Get🛰️ 2026-12-25 18:46 #5'
   - V2Get🛰️ 2026-12-25 18:43
   - 'V2Get🛰️ 2026-12-25 18:43 #2'
   - 'V2Get🛰️ 2026-12-25 18:43 #3'
@@ -2333,11 +2365,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-25 04:43
   - V2Get🛰️ 2026-12-25 03:58
   - V2Get🛰️ 2026-12-25 02:54
-  - V2Get🛰️ 2026-12-25 02:53
-  - 'V2Get🛰️ 2026-12-25 02:53 #2'
-  - V2Get🛰️ 2026-12-25 02:52
-  - 'V2Get🛰️ 2026-12-25 02:52 #2'
-  - V2Get🛰️ 2026-12-25 01:58
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
