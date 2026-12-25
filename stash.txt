@@ -392,6 +392,28 @@ proxies:
     headers:
       Host: blog----mitivpn.global.ssl.fastly.net
 - name: V2Get🛰️ 2026-12-25 18:46
+  type: vmess
+  server: 45.15.154.100
+  port: 660
+  uuid: f439c3a2-fe04-414e-aa03-d63c22023dc3
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+- name: 'V2Get🛰️ 2026-12-25 18:46 #2'
+  type: vless
+  server: 167.233.183.188
+  port: 443
+  uuid: 7e47a7aa-178a-4d53-93ae-180045d9168e
+  udp: true
+  network: tcp
+  tls: true
+  servername: static.108.112.28.2.clients.your-server.de
+  client-fingerprint: chrome
+  alpn:
+  - h2
+  - http/1.1
+- name: 'V2Get🛰️ 2026-12-25 18:46 #3'
   type: vless
   server: 172.67.67.89
   port: 443
@@ -407,7 +429,7 @@ proxies:
     path: /
     headers:
       Host: xx.jimobenpao.com
-- name: 'V2Get🛰️ 2026-12-25 18:46 #2'
+- name: 'V2Get🛰️ 2026-12-25 18:46 #4'
   type: vless
   server: www.price.com.hk
   port: 443
@@ -421,7 +443,7 @@ proxies:
     path: /
     headers:
       Host: xx.jimobenpao.com
-- name: 'V2Get🛰️ 2026-12-25 18:46 #3'
+- name: 'V2Get🛰️ 2026-12-25 18:46 #5'
   type: vless
   server: www.garmin.com
   port: 443
@@ -435,7 +457,7 @@ proxies:
     path: /
     headers:
       Host: xx.jimobenpao.com
-- name: 'V2Get🛰️ 2026-12-25 18:46 #4'
+- name: 'V2Get🛰️ 2026-12-25 18:46 #6'
   type: vless
   server: 83.141.92.243
   port: 443
@@ -1423,29 +1445,6 @@ proxies:
     path: /
     headers:
       Host: Tunde5.pasarguardspeed.ir
-- name: V2Get🛰️ 2026-12-25 06:28
-  type: vless
-  server: sadovaya193.net
-  port: 443
-  uuid: 21eec5ae-e1df-4515-94ea-675afcf9432f
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: sadovaya193.net
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: w3hR6b7WmUzHZyCQ7Fj2y_6POq-sF_eJY6CLyRiN9zs
-    short-id: 98b2b59f5b0f4ccc
-- name: V2Get🛰️ 2026-12-25 04:43
-  type: vmess
-  server: 45.32.57.118
-  port: 4433
-  uuid: 35b89832-0a7c-48dd-8d1c-a2891b522195
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: tcp
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -1483,6 +1482,8 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-25 18:46 #2'
   - 'V2Get🛰️ 2026-12-25 18:46 #3'
   - 'V2Get🛰️ 2026-12-25 18:46 #4'
+  - 'V2Get🛰️ 2026-12-25 18:46 #5'
+  - 'V2Get🛰️ 2026-12-25 18:46 #6'
   - V2Get🛰️ 2026-12-25 18:43
   - V2Get🛰️ 2026-12-25 18:28
   - V2Get🛰️ 2026-12-25 18:14
@@ -1562,8 +1563,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-25 09:02
   - V2Get🛰️ 2026-12-25 06:43
   - 'V2Get🛰️ 2026-12-25 06:43 #2'
-  - V2Get🛰️ 2026-12-25 06:28
-  - V2Get🛰️ 2026-12-25 04:43
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -1601,6 +1600,8 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-25 18:46 #2'
   - 'V2Get🛰️ 2026-12-25 18:46 #3'
   - 'V2Get🛰️ 2026-12-25 18:46 #4'
+  - 'V2Get🛰️ 2026-12-25 18:46 #5'
+  - 'V2Get🛰️ 2026-12-25 18:46 #6'
   - V2Get🛰️ 2026-12-25 18:43
   - V2Get🛰️ 2026-12-25 18:28
   - V2Get🛰️ 2026-12-25 18:14
@@ -1680,8 +1681,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-25 09:02
   - V2Get🛰️ 2026-12-25 06:43
   - 'V2Get🛰️ 2026-12-25 06:43 #2'
-  - V2Get🛰️ 2026-12-25 06:28
-  - V2Get🛰️ 2026-12-25 04:43
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
