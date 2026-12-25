@@ -523,6 +523,20 @@ proxies:
   client-fingerprint: chrome
   alpn:
   - h2
+- name: V2Get🛰️ 2026-12-25 21:48
+  type: vless
+  server: static.152.3.18.78.clients.your-server.de
+  port: 443
+  uuid: 48ac211a-559a-4273-adb7-35281587a7e2
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: static.134.207.31.2.clients.your-server.de
+  client-fingerprint: chrome
+  alpn:
+  - h2
+  - http/1.1
 - name: V2Get🛰️ 2026-12-25 21:47
   type: trojan
   server: durad-v9je.shsshbssvsb.workers.dev
@@ -2122,13 +2136,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: V2Get🛰️ 2026-12-18 18:28
-  type: ss
-  server: 89.222.112.206
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -2176,6 +2183,7 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-01 00:55 #9'
   - V2Get🛰️ 2026-12-24 01:30
   - 'V2Get🛰️ 2026-12-24 01:30 #2'
+  - V2Get🛰️ 2026-12-25 21:48
   - V2Get🛰️ 2026-12-25 21:47
   - 'V2Get🛰️ 2026-12-25 21:47 #2'
   - 'V2Get🛰️ 2026-12-25 21:47 #3'
@@ -2330,7 +2338,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-19 19:31
   - V2Get🛰️ 2026-12-18 18:30
   - V2Get🛰️ 2026-12-18 18:29
-  - V2Get🛰️ 2026-12-18 18:28
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2378,6 +2385,7 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-01 00:55 #9'
   - V2Get🛰️ 2026-12-24 01:30
   - 'V2Get🛰️ 2026-12-24 01:30 #2'
+  - V2Get🛰️ 2026-12-25 21:48
   - V2Get🛰️ 2026-12-25 21:47
   - 'V2Get🛰️ 2026-12-25 21:47 #2'
   - 'V2Get🛰️ 2026-12-25 21:47 #3'
@@ -2532,7 +2540,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-19 19:31
   - V2Get🛰️ 2026-12-18 18:30
   - V2Get🛰️ 2026-12-18 18:29
-  - V2Get🛰️ 2026-12-18 18:28
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
