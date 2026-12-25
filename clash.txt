@@ -524,13 +524,52 @@ proxies:
   alpn:
   - h2
 - name: V2Get🛰️ 2026-12-25 17:48
+  type: vless
+  server: arvancloud.ir
+  port: 2052
+  uuid: 09420db1-ae0e-4918-924d-298cca5e7521
+  udp: true
+  network: ws
+  skip-cert-verify: true
+  ws-opts:
+    path: /
+    headers:
+      Host: mine.heydasgame.ir
+- name: 'V2Get🛰️ 2026-12-25 17:48 #2'
+  type: vless
+  server: a9.tivzok.ir
+  port: 2087
+  uuid: ac9e1e23-e504-4de2-bae7-0ffdc4e76184
+  udp: true
+  network: xhttp
+  tls: true
+  servername: a9.tivzok.ir
+  client-fingerprint: chrome
+  alpn:
+  - h2
+  - http/1.1
+  - h3
+- name: 'V2Get🛰️ 2026-12-25 17:48 #3'
+  type: vless
+  server: 104.25.245.106
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  network: ws
+  tls: true
+  servername: xx.jimobenpao.com
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: 'V2Get🛰️ 2026-12-25 17:48 #4'
   type: ss
   server: usa.sorcekade.ir
   port: 1080
   cipher: chacha20-ietf-poly1305
   password: 36IWMVm8-NlnXG2pGZsq-B-xp5T7d3Dw
   udp: true
-- name: 'V2Get🛰️ 2026-12-25 17:48 #2'
+- name: 'V2Get🛰️ 2026-12-25 17:48 #5'
   type: vless
   server: 45.15.154.100
   port: 880
@@ -538,7 +577,7 @@ proxies:
   udp: true
   network: tcp
   skip-cert-verify: true
-- name: 'V2Get🛰️ 2026-12-25 17:48 #3'
+- name: 'V2Get🛰️ 2026-12-25 17:48 #6'
   type: ss
   server: 45.15.154.100
   port: 1080
@@ -1918,34 +1957,6 @@ proxies:
   grpc-opts:
     grpc-service-name: service-26a089e89452
   tls: true
-- name: V2Get🛰️ 2026-12-24 18:58
-  type: ss
-  server: 18.199.146.199
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: V2Get🛰️ 2026-12-24 17:43
-  type: ss
-  server: 34.240.116.173
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: rHj7jjvR9W20WRbKwzi2Bv0mk7yk2Dsj07lmCUIGM6M=
-  udp: true
-- name: V2Get🛰️ 2026-12-24 17:15
-  type: vless
-  server: 104.17.70.206
-  port: 8443
-  uuid: bb92a111-892e-48a9-ab64-18e263edd643
-  udp: true
-  network: ws
-  tls: true
-  servername: freenettunneling.sahanwickraramasinghe.tech
-  client-fingerprint: '360'
-  ws-opts:
-    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
-    headers:
-      Host: freenettunneling.sahanwickraramasinghe.tech
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -1996,6 +2007,9 @@ proxy-groups:
   - V2Get🛰️ 2026-12-25 17:48
   - 'V2Get🛰️ 2026-12-25 17:48 #2'
   - 'V2Get🛰️ 2026-12-25 17:48 #3'
+  - 'V2Get🛰️ 2026-12-25 17:48 #4'
+  - 'V2Get🛰️ 2026-12-25 17:48 #5'
+  - 'V2Get🛰️ 2026-12-25 17:48 #6'
   - V2Get🛰️ 2026-12-25 17:47
   - 'V2Get🛰️ 2026-12-25 17:47 #2'
   - 'V2Get🛰️ 2026-12-25 17:47 #3'
@@ -2129,9 +2143,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-24 20:28
   - V2Get🛰️ 2026-12-24 19:44
   - V2Get🛰️ 2026-12-24 19:14
-  - V2Get🛰️ 2026-12-24 18:58
-  - V2Get🛰️ 2026-12-24 17:43
-  - V2Get🛰️ 2026-12-24 17:15
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2182,6 +2193,9 @@ proxy-groups:
   - V2Get🛰️ 2026-12-25 17:48
   - 'V2Get🛰️ 2026-12-25 17:48 #2'
   - 'V2Get🛰️ 2026-12-25 17:48 #3'
+  - 'V2Get🛰️ 2026-12-25 17:48 #4'
+  - 'V2Get🛰️ 2026-12-25 17:48 #5'
+  - 'V2Get🛰️ 2026-12-25 17:48 #6'
   - V2Get🛰️ 2026-12-25 17:47
   - 'V2Get🛰️ 2026-12-25 17:47 #2'
   - 'V2Get🛰️ 2026-12-25 17:47 #3'
@@ -2315,9 +2329,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-24 20:28
   - V2Get🛰️ 2026-12-24 19:44
   - V2Get🛰️ 2026-12-24 19:14
-  - V2Get🛰️ 2026-12-24 18:58
-  - V2Get🛰️ 2026-12-24 17:43
-  - V2Get🛰️ 2026-12-24 17:15
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
