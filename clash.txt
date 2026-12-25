@@ -2083,6 +2083,20 @@ proxies:
   udp: true
   network: tcp
   skip-cert-verify: true
+- name: V2Get🛰️ 2026-12-25 18:14
+  type: vless
+  server: 188.164.248.18
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  network: ws
+  tls: true
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
 - name: V2Get🛰️ 2026-12-25 18:13
   type: ss
   server: 51.89.224.94
@@ -2152,13 +2166,6 @@ proxies:
   reality-opts:
     public-key: nkzC6rEOtAUzy1HRf41xUGqYtFFWbquZSX9yw68dEHs
     short-id: 2f5d85f8051704fa
-- name: 'V2Get🛰️ 2026-12-25 17:14 #2'
-  type: ss
-  server: 3.123.36.7
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -2354,13 +2361,13 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-25 18:46 #12'
   - 'V2Get🛰️ 2026-12-25 18:46 #13'
   - V2Get🛰️ 2026-12-25 18:28
+  - V2Get🛰️ 2026-12-25 18:14
   - V2Get🛰️ 2026-12-25 18:13
   - V2Get🛰️ 2026-12-25 18:01
   - V2Get🛰️ 2026-12-25 17:59
   - V2Get🛰️ 2026-12-25 17:46
   - V2Get🛰️ 2026-12-25 17:43
   - V2Get🛰️ 2026-12-25 17:14
-  - 'V2Get🛰️ 2026-12-25 17:14 #2'
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2556,13 +2563,13 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-25 18:46 #12'
   - 'V2Get🛰️ 2026-12-25 18:46 #13'
   - V2Get🛰️ 2026-12-25 18:28
+  - V2Get🛰️ 2026-12-25 18:14
   - V2Get🛰️ 2026-12-25 18:13
   - V2Get🛰️ 2026-12-25 18:01
   - V2Get🛰️ 2026-12-25 17:59
   - V2Get🛰️ 2026-12-25 17:46
   - V2Get🛰️ 2026-12-25 17:43
   - V2Get🛰️ 2026-12-25 17:14
-  - 'V2Get🛰️ 2026-12-25 17:14 #2'
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
