@@ -523,6 +523,27 @@ proxies:
   client-fingerprint: chrome
   alpn:
   - h2
+- name: V2Get🛰️ 2026-12-26 07:22
+  type: vless
+  server: 8.6.112.0
+  port: 443
+  uuid: 320d3e8e-59d7-4389-90cf-da4a9be248bf
+  udp: true
+  network: ws
+  tls: true
+  servername: worker3.gogimi1942.workers.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: worker3.gogimi1942.workers.dev
+- name: V2Get🛰️ 2026-12-26 07:02
+  type: ss
+  server: 18.170.86.246
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g%2FGk%2FAvsrYZGhAJeGnQIx4=
+  udp: true
 - name: V2Get🛰️ 2026-12-26 06:15
   type: ss
   server: 64.204.147.126
@@ -2242,32 +2263,6 @@ proxies:
   reality-opts:
     public-key: U7HBZ8z_lEujP46JoRz5YmA_iKLd4Gx3TP3nG5LV7VQ
     short-id: 8cb4b6e9719e
-- name: 'V2Get🛰️ 2026-12-25 21:29 #2'
-  type: vless
-  server: 23.162.152.26
-  port: 8443
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: adfstat.yandex.ru
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: 'V2Get🛰️ 2026-12-25 21:29 #3'
-  type: vless
-  server: 167.17.64.218
-  port: 8443
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: adfstat.yandex.ru
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -2315,6 +2310,8 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-01 00:55 #9'
   - V2Get🛰️ 2026-12-24 01:30
   - 'V2Get🛰️ 2026-12-24 01:30 #2'
+  - V2Get🛰️ 2026-12-26 07:22
+  - V2Get🛰️ 2026-12-26 07:02
   - V2Get🛰️ 2026-12-26 06:15
   - 'V2Get🛰️ 2026-12-26 06:15 #2'
   - 'V2Get🛰️ 2026-12-26 06:15 #3'
@@ -2472,8 +2469,6 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-25 21:35 #2'
   - V2Get🛰️ 2026-12-25 21:34
   - V2Get🛰️ 2026-12-25 21:29
-  - 'V2Get🛰️ 2026-12-25 21:29 #2'
-  - 'V2Get🛰️ 2026-12-25 21:29 #3'
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2521,6 +2516,8 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-01 00:55 #9'
   - V2Get🛰️ 2026-12-24 01:30
   - 'V2Get🛰️ 2026-12-24 01:30 #2'
+  - V2Get🛰️ 2026-12-26 07:22
+  - V2Get🛰️ 2026-12-26 07:02
   - V2Get🛰️ 2026-12-26 06:15
   - 'V2Get🛰️ 2026-12-26 06:15 #2'
   - 'V2Get🛰️ 2026-12-26 06:15 #3'
@@ -2678,8 +2675,6 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-25 21:35 #2'
   - V2Get🛰️ 2026-12-25 21:34
   - V2Get🛰️ 2026-12-25 21:29
-  - 'V2Get🛰️ 2026-12-25 21:29 #2'
-  - 'V2Get🛰️ 2026-12-25 21:29 #3'
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
