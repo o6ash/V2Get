@@ -523,6 +523,30 @@ proxies:
   client-fingerprint: chrome
   alpn:
   - h2
+- name: V2Get🛰️ 2026-12-27 01:52
+  type: vless
+  server: 62.238.72.90
+  port: 4030
+  uuid: d900678c-0e2c-4449-9755-7f3a8d2dc3fa
+  udp: true
+  network: tcp
+  skip-cert-verify: true
+- name: 'V2Get🛰️ 2026-12-27 01:52 #2'
+  type: vless
+  server: cf.0sm.com
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  network: ws
+  tls: true
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
 - name: V2Get🛰️ 2026-12-27 01:15
   type: ss
   server: leviko-ch9538.shopingggg.ir
@@ -2096,20 +2120,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 'V2Get🛰️ 2026-12-26 13:50 #4'
-  type: ss
-  server: 142.202.48.118
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 'V2Get🛰️ 2026-12-26 13:50 #5'
-  type: ss
-  server: 38.91.100.21
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -2157,6 +2167,8 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-01 00:55 #9'
   - V2Get🛰️ 2026-12-24 01:30
   - 'V2Get🛰️ 2026-12-24 01:30 #2'
+  - V2Get🛰️ 2026-12-27 01:52
+  - 'V2Get🛰️ 2026-12-27 01:52 #2'
   - V2Get🛰️ 2026-12-27 01:15
   - 'V2Get🛰️ 2026-12-27 01:15 #2'
   - 'V2Get🛰️ 2026-12-27 01:15 #3'
@@ -2313,8 +2325,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-26 13:50
   - 'V2Get🛰️ 2026-12-26 13:50 #2'
   - 'V2Get🛰️ 2026-12-26 13:50 #3'
-  - 'V2Get🛰️ 2026-12-26 13:50 #4'
-  - 'V2Get🛰️ 2026-12-26 13:50 #5'
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2362,6 +2372,8 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-01 00:55 #9'
   - V2Get🛰️ 2026-12-24 01:30
   - 'V2Get🛰️ 2026-12-24 01:30 #2'
+  - V2Get🛰️ 2026-12-27 01:52
+  - 'V2Get🛰️ 2026-12-27 01:52 #2'
   - V2Get🛰️ 2026-12-27 01:15
   - 'V2Get🛰️ 2026-12-27 01:15 #2'
   - 'V2Get🛰️ 2026-12-27 01:15 #3'
@@ -2518,8 +2530,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-26 13:50
   - 'V2Get🛰️ 2026-12-26 13:50 #2'
   - 'V2Get🛰️ 2026-12-26 13:50 #3'
-  - 'V2Get🛰️ 2026-12-26 13:50 #4'
-  - 'V2Get🛰️ 2026-12-26 13:50 #5'
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
