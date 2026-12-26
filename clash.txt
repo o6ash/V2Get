@@ -523,6 +523,20 @@ proxies:
   client-fingerprint: chrome
   alpn:
   - h2
+- name: V2Get🛰️ 2026-12-26 15:50
+  type: vless
+  server: durad-v9je.shsshbssvsb.workers.dev
+  port: 443
+  uuid: 31fbf6b9-d1bc-43e8-8128-c317f5a15475
+  udp: true
+  network: ws
+  tls: true
+  servername: durad-v9je.shsshbssvsb.workers.dev
+  client-fingerprint: firefox
+  ws-opts:
+    path: /stream/DEVCOP/c317f5a15475/loc-0?ed=2048
+    headers:
+      Host: durad-v9je.shsshbssvsb.workers.dev
 - name: V2Get🛰️ 2026-12-26 15:23
   type: vless
   server: 172.64.150.17
@@ -1792,13 +1806,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: V2Get🛰️ 2026-12-20 07:43
-  type: ss
-  server: 37.120.147.10
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -1846,6 +1853,7 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-01 00:55 #9'
   - V2Get🛰️ 2026-12-24 01:30
   - 'V2Get🛰️ 2026-12-24 01:30 #2'
+  - V2Get🛰️ 2026-12-26 15:50
   - V2Get🛰️ 2026-12-26 15:23
   - 'V2Get🛰️ 2026-12-26 15:23 #2'
   - 'V2Get🛰️ 2026-12-26 15:23 #3'
@@ -2004,7 +2012,6 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-20 11:14 #2'
   - V2Get🛰️ 2026-12-20 10:14
   - V2Get🛰️ 2026-12-20 07:59
-  - V2Get🛰️ 2026-12-20 07:43
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2052,6 +2059,7 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-01 00:55 #9'
   - V2Get🛰️ 2026-12-24 01:30
   - 'V2Get🛰️ 2026-12-24 01:30 #2'
+  - V2Get🛰️ 2026-12-26 15:50
   - V2Get🛰️ 2026-12-26 15:23
   - 'V2Get🛰️ 2026-12-26 15:23 #2'
   - 'V2Get🛰️ 2026-12-26 15:23 #3'
@@ -2210,7 +2218,6 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-20 11:14 #2'
   - V2Get🛰️ 2026-12-20 10:14
   - V2Get🛰️ 2026-12-20 07:59
-  - V2Get🛰️ 2026-12-20 07:43
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
