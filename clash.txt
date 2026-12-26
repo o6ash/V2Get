@@ -525,6 +525,30 @@ proxies:
   - h2
 - name: V2Get🛰️ 2026-12-26 15:50
   type: vless
+  server: 2.56.179.86
+  port: 880
+  uuid: 4992310a-9d6d-40d4-a057-98f9c07e1605
+  udp: true
+  network: tcp
+  skip-cert-verify: true
+- name: 'V2Get🛰️ 2026-12-26 15:50 #2'
+  type: vmess
+  server: 2.56.179.86
+  port: 660
+  uuid: 01a8df2c-9146-46b3-b53c-474aa45b2781
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+- name: 'V2Get🛰️ 2026-12-26 15:50 #3'
+  type: ss
+  server: 2.56.179.86
+  port: 1080
+  cipher: chacha20-ietf-poly1305
+  password: e0rHxKXCVSWh5dxCyYZ-UWgsq6oh2YfA
+  udp: true
+- name: 'V2Get🛰️ 2026-12-26 15:50 #4'
+  type: vless
   server: durad-v9je.shsshbssvsb.workers.dev
   port: 443
   uuid: 31fbf6b9-d1bc-43e8-8128-c317f5a15475
@@ -1785,27 +1809,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 'V2Get🛰️ 2026-12-20 11:14 #2'
-  type: ss
-  server: 38.114.121.2
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: V2Get🛰️ 2026-12-20 10:14
-  type: ss
-  server: 66.163.122.94
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: V2Get🛰️ 2026-12-20 07:59
-  type: ss
-  server: 38.107.226.111
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -1854,6 +1857,9 @@ proxy-groups:
   - V2Get🛰️ 2026-12-24 01:30
   - 'V2Get🛰️ 2026-12-24 01:30 #2'
   - V2Get🛰️ 2026-12-26 15:50
+  - 'V2Get🛰️ 2026-12-26 15:50 #2'
+  - 'V2Get🛰️ 2026-12-26 15:50 #3'
+  - 'V2Get🛰️ 2026-12-26 15:50 #4'
   - V2Get🛰️ 2026-12-26 15:23
   - 'V2Get🛰️ 2026-12-26 15:23 #2'
   - 'V2Get🛰️ 2026-12-26 15:23 #3'
@@ -2009,9 +2015,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-20 14:58
   - V2Get🛰️ 2026-12-20 11:15
   - V2Get🛰️ 2026-12-20 11:14
-  - 'V2Get🛰️ 2026-12-20 11:14 #2'
-  - V2Get🛰️ 2026-12-20 10:14
-  - V2Get🛰️ 2026-12-20 07:59
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2060,6 +2063,9 @@ proxy-groups:
   - V2Get🛰️ 2026-12-24 01:30
   - 'V2Get🛰️ 2026-12-24 01:30 #2'
   - V2Get🛰️ 2026-12-26 15:50
+  - 'V2Get🛰️ 2026-12-26 15:50 #2'
+  - 'V2Get🛰️ 2026-12-26 15:50 #3'
+  - 'V2Get🛰️ 2026-12-26 15:50 #4'
   - V2Get🛰️ 2026-12-26 15:23
   - 'V2Get🛰️ 2026-12-26 15:23 #2'
   - 'V2Get🛰️ 2026-12-26 15:23 #3'
@@ -2215,9 +2221,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-20 14:58
   - V2Get🛰️ 2026-12-20 11:15
   - V2Get🛰️ 2026-12-20 11:14
-  - 'V2Get🛰️ 2026-12-20 11:14 #2'
-  - V2Get🛰️ 2026-12-20 10:14
-  - V2Get🛰️ 2026-12-20 07:59
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
