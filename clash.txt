@@ -1242,6 +1242,13 @@ proxies:
   - http/1.1
   ws-opts:
     path: /Cpanel/Api/Logs/key=82588yow2evvxufkicgqw2jt2rylkrayw6d8rfn0nec8vl2vorhvhktq750adlqf
+- name: V2Get🛰️ 2026-12-25 14:42
+  type: ss
+  server: 8.211.48.252
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
 - name: V2Get🛰️ 2026-12-25 00:28
   type: ss
   server: 38.91.100.146
@@ -1270,6 +1277,38 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: V2Get🛰️ 2026-12-24 19:14
+  type: vless
+  server: 160.21.150.180
+  port: 2083
+  uuid: e3a869b9-b2cd-4070-a209-0e7ada53de9c
+  udp: true
+  network: grpc
+  skip-cert-verify: true
+  grpc-opts:
+    grpc-service-name: service-26a089e89452
+  tls: true
+- name: V2Get🛰️ 2026-12-24 17:43
+  type: ss
+  server: 34.240.116.173
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: rHj7jjvR9W20WRbKwzi2Bv0mk7yk2Dsj07lmCUIGM6M=
+  udp: true
+- name: V2Get🛰️ 2026-12-24 12:14
+  type: vless
+  server: 51.24.252.205
+  port: 443
+  uuid: 1d00151e-a3c7-479a-877a-0aac4011c6cb
+  udp: true
+  network: ws
+  tls: true
+  servername: aws94-bffb.ir-learn.com
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=sizj2d94osy1kus5vapiph9bfy63clwxsri3zj23dsowmruep9scpmv2qeuofikw
 - name: V2Get🛰️ 2026-12-24 09:31
   type: ss
   server: 3.251.96.193
@@ -1687,34 +1726,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: V2Get🛰️ 2026-12-19 18:58
-  type: ss
-  server: 38.114.121.5
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: V2Get🛰️ 2026-12-19 18:52
-  type: ss
-  server: 142.202.49.108
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: V2Get🛰️ 2026-12-19 17:58
-  type: ss
-  server: 169.197.141.53
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: V2Get🛰️ 2026-12-19 07:59
-  type: ss
-  server: 172.111.38.161
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -1860,10 +1871,14 @@ proxy-groups:
   - V2Get🛰️ 2026-12-25 20:43
   - V2Get🛰️ 2026-12-25 20:15
   - V2Get🛰️ 2026-12-25 15:30
+  - V2Get🛰️ 2026-12-25 14:42
   - V2Get🛰️ 2026-12-25 00:28
   - V2Get🛰️ 2026-12-24 21:59
   - V2Get🛰️ 2026-12-24 21:28
   - V2Get🛰️ 2026-12-24 20:28
+  - V2Get🛰️ 2026-12-24 19:14
+  - V2Get🛰️ 2026-12-24 17:43
+  - V2Get🛰️ 2026-12-24 12:14
   - V2Get🛰️ 2026-12-24 09:31
   - V2Get🛰️ 2026-12-24 07:28
   - V2Get🛰️ 2026-12-24 03:28
@@ -1917,10 +1932,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-19 20:16
   - V2Get🛰️ 2026-12-19 20:15
   - 'V2Get🛰️ 2026-12-19 20:15 #2'
-  - V2Get🛰️ 2026-12-19 18:58
-  - V2Get🛰️ 2026-12-19 18:52
-  - V2Get🛰️ 2026-12-19 17:58
-  - V2Get🛰️ 2026-12-19 07:59
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2066,10 +2077,14 @@ proxy-groups:
   - V2Get🛰️ 2026-12-25 20:43
   - V2Get🛰️ 2026-12-25 20:15
   - V2Get🛰️ 2026-12-25 15:30
+  - V2Get🛰️ 2026-12-25 14:42
   - V2Get🛰️ 2026-12-25 00:28
   - V2Get🛰️ 2026-12-24 21:59
   - V2Get🛰️ 2026-12-24 21:28
   - V2Get🛰️ 2026-12-24 20:28
+  - V2Get🛰️ 2026-12-24 19:14
+  - V2Get🛰️ 2026-12-24 17:43
+  - V2Get🛰️ 2026-12-24 12:14
   - V2Get🛰️ 2026-12-24 09:31
   - V2Get🛰️ 2026-12-24 07:28
   - V2Get🛰️ 2026-12-24 03:28
@@ -2123,10 +2138,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-19 20:16
   - V2Get🛰️ 2026-12-19 20:15
   - 'V2Get🛰️ 2026-12-19 20:15 #2'
-  - V2Get🛰️ 2026-12-19 18:58
-  - V2Get🛰️ 2026-12-19 18:52
-  - V2Get🛰️ 2026-12-19 17:58
-  - V2Get🛰️ 2026-12-19 07:59
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
