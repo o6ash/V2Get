@@ -523,6 +523,20 @@ proxies:
   client-fingerprint: chrome
   alpn:
   - h2
+- name: V2Get🛰️ 2026-12-26 08:49
+  type: vless
+  server: static.159.132.31.2.clients.your-server.de
+  port: 443
+  uuid: 707b87e4-3525-41e8-b4e7-4baeac490f6d
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: static.83.193.233.167.clients.your-server.de
+  client-fingerprint: chrome
+  alpn:
+  - h2
+  - http/1.1
 - name: V2Get🛰️ 2026-12-26 07:22
   type: vless
   server: 8.6.112.0
@@ -2250,19 +2264,6 @@ proxies:
   udp: true
   network: xhttp
   skip-cert-verify: true
-- name: V2Get🛰️ 2026-12-25 21:29
-  type: vless
-  server: 84.32.215.27
-  port: 443
-  uuid: a5d47cbf-5cc7-4054-a4af-9db90eb080f1
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: lt.bvps.cloud
-  reality-opts:
-    public-key: U7HBZ8z_lEujP46JoRz5YmA_iKLd4Gx3TP3nG5LV7VQ
-    short-id: 8cb4b6e9719e
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -2310,6 +2311,7 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-01 00:55 #9'
   - V2Get🛰️ 2026-12-24 01:30
   - 'V2Get🛰️ 2026-12-24 01:30 #2'
+  - V2Get🛰️ 2026-12-26 08:49
   - V2Get🛰️ 2026-12-26 07:22
   - V2Get🛰️ 2026-12-26 07:02
   - V2Get🛰️ 2026-12-26 06:15
@@ -2468,7 +2470,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-25 21:35
   - 'V2Get🛰️ 2026-12-25 21:35 #2'
   - V2Get🛰️ 2026-12-25 21:34
-  - V2Get🛰️ 2026-12-25 21:29
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2516,6 +2517,7 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-01 00:55 #9'
   - V2Get🛰️ 2026-12-24 01:30
   - 'V2Get🛰️ 2026-12-24 01:30 #2'
+  - V2Get🛰️ 2026-12-26 08:49
   - V2Get🛰️ 2026-12-26 07:22
   - V2Get🛰️ 2026-12-26 07:02
   - V2Get🛰️ 2026-12-26 06:15
@@ -2674,7 +2676,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-25 21:35
   - 'V2Get🛰️ 2026-12-25 21:35 #2'
   - V2Get🛰️ 2026-12-25 21:34
-  - V2Get🛰️ 2026-12-25 21:29
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
