@@ -457,13 +457,26 @@ proxies:
   alpn:
   - h2
 - name: V2Get🛰️ 2026-12-28 01:57
+  type: trojan
+  server: 208.103.161.212
+  port: 443
+  password: mitivpn
+  udp: true
+  sni: n-3.miti.lifeStyle
+  alpn:
+  - h3
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: c2b4956b747881d0fc683d63d3afb854
+- name: 'V2Get🛰️ 2026-12-28 01:57 #2'
   type: ss
   server: 52.57.122.57
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-- name: 'V2Get🛰️ 2026-12-28 01:57 #2'
+- name: 'V2Get🛰️ 2026-12-28 01:57 #3'
   type: ss
   server: 8.211.117.182
   port: 443
@@ -2151,13 +2164,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: V2Get🛰️ 2026-11-22 02:27
-  type: ss
-  server: 51.77.144.182
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: mfhq1kdsuyy55inq
-  udp: true
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -2200,6 +2206,7 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-24 01:30 #2'
   - V2Get🛰️ 2026-12-28 01:57
   - 'V2Get🛰️ 2026-12-28 01:57 #2'
+  - 'V2Get🛰️ 2026-12-28 01:57 #3'
   - V2Get🛰️ 2026-12-28 01:54
   - V2Get🛰️ 2026-12-28 01:49
   - 'V2Get🛰️ 2026-12-28 01:49 #2'
@@ -2358,7 +2365,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-21 16:45
   - V2Get🛰️ 2026-12-20 12:44
   - V2Get🛰️ 2026-12-19 19:58
-  - V2Get🛰️ 2026-11-22 02:27
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2401,6 +2407,7 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-24 01:30 #2'
   - V2Get🛰️ 2026-12-28 01:57
   - 'V2Get🛰️ 2026-12-28 01:57 #2'
+  - 'V2Get🛰️ 2026-12-28 01:57 #3'
   - V2Get🛰️ 2026-12-28 01:54
   - V2Get🛰️ 2026-12-28 01:49
   - 'V2Get🛰️ 2026-12-28 01:49 #2'
@@ -2559,7 +2566,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-21 16:45
   - V2Get🛰️ 2026-12-20 12:44
   - V2Get🛰️ 2026-12-19 19:58
-  - V2Get🛰️ 2026-11-22 02:27
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
