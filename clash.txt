@@ -2002,6 +2002,20 @@ proxies:
     short-id: 646903b46c069439
 - name: V2Get🛰️ 2026-12-26 22:53
   type: vless
+  server: time.is
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  network: ws
+  tls: true
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: 'V2Get🛰️ 2026-12-26 22:53 #2'
+  type: vless
   server: 172.66.0.172
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
@@ -2066,19 +2080,6 @@ proxies:
   - http/1.1
   ws-opts:
     path: /Cpanel/Api/Logs/key=u8zmbhdn7zk43f552yzlxctyfd50wgzy5g0hp8amn01wxgymuu39vsvqvvpdot3n
-- name: V2Get🛰️ 2026-12-25 17:48
-  type: vless
-  server: 104.25.245.106
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  network: ws
-  tls: true
-  servername: xx.jimobenpao.com
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -2275,11 +2276,11 @@ proxy-groups:
   - V2Get🛰️ 2026-12-27 01:15
   - V2Get🛰️ 2026-12-27 00:28
   - V2Get🛰️ 2026-12-26 22:53
+  - 'V2Get🛰️ 2026-12-26 22:53 #2'
   - V2Get🛰️ 2026-12-26 22:38
   - V2Get🛰️ 2026-12-26 21:22
   - V2Get🛰️ 2026-12-26 00:14
   - V2Get🛰️ 2026-12-25 21:37
-  - V2Get🛰️ 2026-12-25 17:48
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2476,11 +2477,11 @@ proxy-groups:
   - V2Get🛰️ 2026-12-27 01:15
   - V2Get🛰️ 2026-12-27 00:28
   - V2Get🛰️ 2026-12-26 22:53
+  - 'V2Get🛰️ 2026-12-26 22:53 #2'
   - V2Get🛰️ 2026-12-26 22:38
   - V2Get🛰️ 2026-12-26 21:22
   - V2Get🛰️ 2026-12-26 00:14
   - V2Get🛰️ 2026-12-25 21:37
-  - V2Get🛰️ 2026-12-25 17:48
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
