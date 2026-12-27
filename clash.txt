@@ -14,6 +14,38 @@ dns:
 proxies:
 - name: V2Get🛰️ 2026-12-27 22:56
   type: vless
+  server: ger2v6.zedmodeonfu.cyou
+  port: 25565
+  uuid: 4abc0bd1-3eac-4715-b248-c77418a0c8a1
+  udp: true
+  network: tcp
+  skip-cert-verify: true
+- name: 'V2Get🛰️ 2026-12-27 22:56 #2'
+  type: vless
+  server: ipv4.zedmodeonfu.cyou
+  port: 443
+  uuid: 4abc0bd1-3eac-4715-b248-c77418a0c8a1
+  udp: true
+  network: xhttp
+  tls: true
+  servername: grok.com
+  client-fingerprint: chrome
+  alpn:
+  - h2
+- name: 'V2Get🛰️ 2026-12-27 22:56 #3'
+  type: vless
+  server: ipv44.zedmodeonfu.cyou
+  port: 443
+  uuid: 4abc0bd1-3eac-4715-b248-c77418a0c8a1
+  udp: true
+  network: xhttp
+  tls: true
+  servername: grok.com
+  client-fingerprint: chrome
+  alpn:
+  - h2
+- name: 'V2Get🛰️ 2026-12-27 22:56 #4'
+  type: vless
   server: 216.106.187.170
   port: 443
   uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
@@ -22,21 +54,21 @@ proxies:
   tls: true
   servername: kuruish.org
   client-fingerprint: chrome
-- name: 'V2Get🛰️ 2026-12-27 22:56 #2'
+- name: 'V2Get🛰️ 2026-12-27 22:56 #5'
   type: ss
   server: 185.184.128.1
   port: 22
   cipher: chacha20-ietf-poly1305
   password: YxcLKKJQXxQYojaF
   udp: true
-- name: 'V2Get🛰️ 2026-12-27 22:56 #3'
+- name: 'V2Get🛰️ 2026-12-27 22:56 #6'
   type: ss
   server: 23.166.88.207
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 'V2Get🛰️ 2026-12-27 22:56 #4'
+- name: 'V2Get🛰️ 2026-12-27 22:56 #7'
   type: vless
   server: 188.114.97.6
   port: 443
@@ -52,35 +84,35 @@ proxies:
     path: /
     headers:
       Host: xx.jimobenpao.com
-- name: 'V2Get🛰️ 2026-12-27 22:56 #5'
+- name: 'V2Get🛰️ 2026-12-27 22:56 #8'
   type: ss
   server: 34.245.145.19
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: mSWFe+EQZHV6hoiALEeGn/8fA3LWPy/3KbOAgLZYy10=
   udp: true
-- name: 'V2Get🛰️ 2026-12-27 22:56 #6'
+- name: 'V2Get🛰️ 2026-12-27 22:56 #9'
   type: ss
   server: 52.49.158.194
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: JWYbAj/rgOhNHqDuVaE5lC9uBDzTsuIqkTAn0DJ2Ec8=
   udp: true
-- name: 'V2Get🛰️ 2026-12-27 22:56 #7'
+- name: 'V2Get🛰️ 2026-12-27 22:56 #10'
   type: ss
   server: 3.70.112.17
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-- name: 'V2Get🛰️ 2026-12-27 22:56 #8'
+- name: 'V2Get🛰️ 2026-12-27 22:56 #11'
   type: ss
   server: 3.250.129.76
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: WpKc4SE5TBuat1T8P+CXXyU9a8hDii+6LzyvoSt1x4M=
   udp: true
-- name: 'V2Get🛰️ 2026-12-27 22:56 #9'
+- name: 'V2Get🛰️ 2026-12-27 22:56 #12'
   type: vmess
   server: 188.114.97.6
   port: 443
@@ -96,425 +128,13 @@ proxies:
     path: /truth
     headers:
       Host: www.gptcloudai.com
-- name: 'V2Get🛰️ 2026-12-27 22:56 #10'
+- name: 'V2Get🛰️ 2026-12-27 22:56 #13'
   type: ss
   server: 54.76.32.111
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: KtRD2LIwyIZlklcLECcDOoyyI7fD5yhjMfwjyBa7WRo=
   udp: true
-- name: V2Get🛰️ 2026-12-09 22:03
-  type: ss
-  server: 51.222.200.165
-  port: 5000
-  cipher: aes-256-gcm
-  password: Y6R9pAtvxxzmGC
-  udp: true
-- name: 'V2Get🛰️ 2026-12-09 22:03 #2'
-  type: trojan
-  server: 188.114.97.0
-  port: 2096
-  password: f808e7f9-ec34-43df-8ef1-e6945a0cd61a
-  udp: true
-  sni: x-ui.proton13851377.workers.dev
-  alpn:
-  - http/1.1
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /files/readme/proxyip=188.166.27.250?ed=2560
-    headers:
-      Host: x-ui.proton13851377.workers.dev
-- name: 'V2Get🛰️ 2026-12-09 22:03 #3'
-  type: vless
-  server: oracle.585456.xyz
-  port: 443
-  uuid: ee1075f8-9e83-45d5-969d-8fd7c122d4af
-  udp: true
-  network: ws
-  tls: true
-  servername: oracle.585456.xyz
-  client-fingerprint: chrome
-  ws-opts:
-    path: /oracle-ws
-    headers:
-      Host: oracle.585456.xyz
-- name: 'V2Get🛰️ 2026-12-09 22:03 #4'
-  type: vless
-  server: 45.131.4.255
-  port: 443
-  uuid: 326145ce-3a76-410d-9c40-6b1e0efcc3e8
-  udp: true
-  network: ws
-  tls: true
-  servername: kfz.enzonic.dev
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
-  ws-opts:
-    path: /
-- name: 'V2Get🛰️ 2026-12-09 22:03 #5'
-  type: vless
-  server: 2cgn5kmj.easyiran.org
-  port: 8443
-  uuid: 65821d20-b22d-49a4-9d64-878986861204
-  udp: true
-  network: ws
-  tls: true
-  servername: 2cgn5kmj.easyiran.org
-  client-fingerprint: chrome
-  alpn:
-  - h2
-  - http/1.1
-  - h3
-  ws-opts:
-    path: /
-    headers:
-      Host: 2cgn5kmj.easyiran.org
-- name: 'V2Get🛰️ 2026-12-09 22:03 #6'
-  type: vless
-  server: 45.131.4.255
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  network: ws
-  tls: true
-  servername: site.check-looks.space
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: 'V2Get🛰️ 2026-12-09 22:03 #7'
-  type: vless
-  server: demsnp.welnax.ir
-  port: 2087
-  uuid: cf333cda-0935-5b11-3b59-2617f7f59afd
-  udp: true
-  network: xhttp
-  tls: true
-  servername: demsnp.welnax.ir
-  client-fingerprint: chrome
-  alpn:
-  - h2
-  - http/1.1
-- name: 'V2Get🛰️ 2026-12-09 22:03 #8'
-  type: vless
-  server: 172.64.150.13
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  network: ws
-  tls: true
-  servername: site.check-looks.space
-  client-fingerprint: safari
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: 'V2Get🛰️ 2026-12-09 22:03 #9'
-  type: vless
-  server: demsnp.welnax.ir
-  port: 2087
-  uuid: 235a314a-d480-520e-fcd2-9820cc7b57b9
-  udp: true
-  network: xhttp
-  tls: true
-  servername: demsnp.welnax.ir
-  client-fingerprint: chrome
-- name: 'V2Get🛰️ 2026-12-09 22:03 #10'
-  type: vless
-  server: res.plumstatic.com
-  port: 443
-  uuid: 397ed0a1-5afd-472b-b3d8-3112146bceef
-  udp: true
-  network: ws
-  tls: true
-  servername: res.plumstatic.com
-  ws-opts:
-    path: /ws
-- name: 'V2Get🛰️ 2026-12-09 22:03 #11'
-  type: vless
-  server: fi-outgress.cdn.msemse.ru
-  port: 443
-  uuid: 06285b43-b428-4512-9e49-715154406d4a
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: fi-outgress.cdn.msemse.ru
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww
-    short-id: 56cf3d9448b626bf
-- name: 'V2Get🛰️ 2026-12-09 22:03 #12'
-  type: vless
-  server: 170.114.52.2
-  port: 443
-  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
-  udp: true
-  network: ws
-  tls: true
-  servername: matrix.phonicsindia.mobi
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: matrix.phonicsindia.mobi
-- name: 'V2Get🛰️ 2026-12-09 22:03 #13'
-  type: vmess
-  server: 45.131.4.255
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  tls: true
-  servername: v2ray1.dozapp.xyz
-  skip-cert-verify: true
-  ws-opts:
-    path: /lMnsZUN4/
-- name: 'V2Get🛰️ 2026-12-09 22:03 #14'
-  type: vless
-  server: demsnp.welnax.ir
-  port: 2087
-  uuid: 235a314a-d480-520e-fcd2-9820cc7b57b9
-  udp: true
-  network: xhttp
-  tls: true
-  servername: demsnp.welnax.ir
-  client-fingerprint: chrome
-  alpn:
-  - h2
-  - http/1.1
-- name: 'V2Get🛰️ 2026-12-09 22:03 #15'
-  type: ss
-  server: 211.233.33.228
-  port: 8388
-  cipher: aes-256-gcm
-  password: qpowi_vip_tunnel_2026_secure
-  udp: true
-- name: 'V2Get🛰️ 2026-12-09 22:03 #16'
-  type: ss
-  server: 15.204.247.124
-  port: 2375
-  cipher: aes-256-gcm
-  password: faBAoD54k87UJG7
-  udp: true
-- name: 'V2Get🛰️ 2026-12-09 22:03 #17'
-  type: vless
-  server: 45.131.4.255
-  port: 443
-  uuid: FCEAD694-2E27-4EEB-8836-9D4ACF3E028B
-  udp: true
-  network: ws
-  tls: true
-  servername: ws.liuzedong.ltd
-  ws-opts:
-    path: /ws
-    headers:
-      Host: ws.liuzedong.ltd
-- name: 'V2Get🛰️ 2026-12-09 22:03 #18'
-  type: vless
-  server: durov.sky-vault.top
-  port: 8443
-  uuid: c53ea5e9-ed8b-4990-805d-7f1d6451426c
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: durov.sky-vault.top
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI
-    short-id: 3cbc3d737fb9c4af
-- name: 'V2Get🛰️ 2026-12-09 22:03 #19'
-  type: vless
-  server: 104.17.145.145
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  network: ws
-  tls: true
-  servername: site.check-looks.space
-  client-fingerprint: edge
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: 'V2Get🛰️ 2026-12-09 22:03 #20'
-  type: vmess
-  server: news.zoom.us
-  port: 8443
-  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  tls: true
-  servername: matrix.phonicsindia.mobi
-  skip-cert-verify: true
-  ws-opts:
-    path: /
-    headers:
-      Host: matrix.phonicsindia.mobi
-- name: 'V2Get🛰️ 2026-12-09 22:03 #21'
-  type: vmess
-  server: 172.64.147.239
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  tls: true
-  servername: v2ray1.dozapp.xyz
-  skip-cert-verify: true
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-- name: 'V2Get🛰️ 2026-12-09 22:03 #22'
-  type: vmess
-  server: 104.21.0.1
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  tls: true
-  servername: v2ray1.dozapp.xyz
-  skip-cert-verify: true
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-- name: 'V2Get🛰️ 2026-12-09 22:03 #23'
-  type: vless
-  server: 161.97.160.224
-  port: 443
-  uuid: b81b4d1b-7f20-48f1-82dc-d24bef898cab
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: passport.yandex.ru
-  reality-opts:
-    public-key: 33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0
-    short-id: e6
-- name: 'V2Get🛰️ 2026-12-09 22:03 #24'
-  type: vless
-  server: demsnp.welnax.ir
-  port: 2087
-  uuid: cf333cda-0935-5b11-3b59-2617f7f59afd
-  udp: true
-  network: xhttp
-  tls: true
-  servername: demsnp.welnax.ir
-  client-fingerprint: chrome
-- name: 'V2Get🛰️ 2026-12-09 22:03 #25'
-  type: vless
-  server: upload.plumstatic.com
-  port: 443
-  uuid: 397ed0a1-5afd-472b-b3d8-3112146bceef
-  udp: true
-  network: ws
-  tls: true
-  servername: upload.plumstatic.com
-  ws-opts:
-    path: /ws
-- name: 'V2Get🛰️ 2026-12-09 22:03 #26'
-  type: vless
-  server: mojif.fusetea.ir
-  port: 1080
-  uuid: e923b311-f4be-4e82-88d7-b8c973309e91
-  udp: true
-  network: xhttp
-  tls: true
-  servername: www.aparat.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: u3EnhSlPtnsjoA4OQwRa8Pk5mQCnBXHYWSP1bfdjYm8
-    short-id: a17c76d6a2f35aaf
-- name: 'V2Get🛰️ 2026-12-09 22:03 #27'
-  type: vless
-  server: 31.77.131.6
-  port: 443
-  uuid: 31bb50c4-06cf-43f0-a599-71cc3e76dc10
-  udp: true
-  network: ws
-  tls: true
-  servername: nl6.mmgse.dynv6.net
-  client-fingerprint: firefox
-  alpn:
-  - http/1.1
-  ws-opts:
-    path: /e7b3f2a1
-    headers:
-      Host: nl6.mmgse.dynv6.net
-- name: 'V2Get🛰️ 2026-12-09 22:03 #28'
-  type: vmess
-  server: 57.129.132.223
-  port: 80
-  uuid: a25cbf11-2908-4a1b-a3a8-9a571777dca3
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /vmess/?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-    headers:
-      Host: google.com
-- name: 'V2Get🛰️ 2026-12-09 22:03 #29'
-  type: ss
-  server: 141.98.101.178
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-- name: 'V2Get🛰️ 2026-12-09 22:03 #30'
-  type: ss
-  server: mojigr.fusetea.ir
-  port: 1202
-  cipher: chacha20-ietf-poly1305
-  password: xMrq6WUbqFW0cYpxrX4vSXHSmV6PurRV
-  udp: true
-- name: V2Get🛰️ 2026-12-27 21:56
-  type: vless
-  server: ger2v6.zedmodeonfu.cyou
-  port: 25565
-  uuid: 4abc0bd1-3eac-4715-b248-c77418a0c8a1
-  udp: true
-  network: tcp
-  skip-cert-verify: true
-- name: 'V2Get🛰️ 2026-12-27 21:56 #2'
-  type: vless
-  server: ipv4.zedmodeonfu.cyou
-  port: 443
-  uuid: 4abc0bd1-3eac-4715-b248-c77418a0c8a1
-  udp: true
-  network: xhttp
-  tls: true
-  servername: grok.com
-  client-fingerprint: chrome
-  alpn:
-  - h2
-- name: 'V2Get🛰️ 2026-12-27 21:56 #3'
-  type: vless
-  server: ipv44.zedmodeonfu.cyou
-  port: 443
-  uuid: 4abc0bd1-3eac-4715-b248-c77418a0c8a1
-  udp: true
-  network: xhttp
-  tls: true
-  servername: grok.com
-  client-fingerprint: chrome
-  alpn:
-  - h2
 - name: V2Get🛰️ 2026-12-24 01:30
   type: vless
   server: ipv4.zedmodeonfu.cyou
@@ -2143,6 +1763,322 @@ proxies:
     path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=512
     headers:
       Host: specialforces.asia
+- name: V2Get🛰️ 2026-12-27 17:55
+  type: vmess
+  server: ttnl2.sublinkplas.ir
+  port: 37703
+  uuid: 5b58d402-bcd4-42d2-8d87-4463bba16c54
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+- name: 'V2Get🛰️ 2026-12-27 17:55 #2'
+  type: vmess
+  server: ttsp.sublinkplas.ir
+  port: 37703
+  uuid: fee8097c-e555-4ed6-a7b0-58646b2dd80b
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+- name: 'V2Get🛰️ 2026-12-27 17:55 #3'
+  type: vmess
+  server: ttnl2.sublinkplas.ir
+  port: 37703
+  uuid: fee8097c-e555-4ed6-a7b0-58646b2dd80b
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+- name: V2Get🛰️ 2026-12-27 17:15
+  type: vmess
+  server: nl.vpn.guardxvpn.com
+  port: 22000
+  uuid: 05b0e596-4b35-4f1a-9209-808941353b65
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /vynox-nl-vmess-722e73a5
+- name: V2Get🛰️ 2026-12-27 16:59
+  type: ss
+  server: 3.250.34.76
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: nf/AMlpsWBQakG6pZ+DDC5XG79ZxDwMpsN4W/yozwKc=
+  udp: true
+- name: V2Get🛰️ 2026-12-27 16:55
+  type: vless
+  server: kala.fortresshost.ir
+  port: 443
+  uuid: e09c2ee4-ccec-47b9-fe5c-9d3a3de10a8a
+  udp: true
+  network: xhttp
+  tls: true
+  servername: kala.fortresshost.ir
+  client-fingerprint: chrome
+  alpn:
+  - h2
+- name: 'V2Get🛰️ 2026-12-27 16:55 #2'
+  type: vless
+  server: 196.240.5.35
+  port: 443
+  uuid: 297df900-66da-4427-8261-3f6cdb524015
+  udp: true
+  network: xhttp
+  tls: true
+  servername: 297df900.ferrin.uk
+  client-fingerprint: firefox
+  alpn:
+  - h2
+- name: 'V2Get🛰️ 2026-12-27 16:55 #3'
+  type: vless
+  server: 54a2930ba989.salzivo.ir
+  port: 443
+  uuid: 194ae8b9-0426-43ac-9bd5-6da9ea92857c
+  udp: true
+  network: xhttp
+  tls: true
+  servername: office.net
+  client-fingerprint: chrome
+- name: 'V2Get🛰️ 2026-12-27 16:55 #4'
+  type: vmess
+  server: ttsp.sublinkplas.ir
+  port: 37703
+  uuid: 5b58d402-bcd4-42d2-8d87-4463bba16c54
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+- name: 'V2Get🛰️ 2026-12-27 16:55 #5'
+  type: vmess
+  server: uk.vpn.guardxvpn.com
+  port: 22000
+  uuid: 03a95d4a-94bc-4b8f-ae7f-8bd1909d5e7f
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /vynox-uk-vmess-76d7de1b
+- name: V2Get🛰️ 2026-12-27 15:33
+  type: ss
+  server: 34.245.145.19
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: mSWFe+EQZHV6hoiALEeGn/8fA3LWPy/3KbOAgLZYy10=
+  udp: true
+- name: 'V2Get🛰️ 2026-12-27 15:33 #2'
+  type: ss
+  server: 3.70.112.17
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: 'V2Get🛰️ 2026-12-27 15:33 #3'
+  type: vless
+  server: bugfreenet.outlineishere.cv
+  port: 443
+  uuid: fcfa7a61-5de5-4c1e-8ce2-18a118a79a36
+  udp: true
+  network: httpupgrade
+  tls: true
+  servername: bugfreenet.outlineishere.cv
+  client-fingerprint: chrome
+  alpn:
+  - h2
+  - http/1.1
+  - h3
+- name: 'V2Get🛰️ 2026-12-27 15:33 #4'
+  type: vless
+  server: aws51-d795.ir-learn.com
+  port: 443
+  uuid: e4a56071-6cb0-4d14-9d51-81bfcc2e9f8d
+  udp: true
+  network: ws
+  tls: true
+  servername: aws51-d795.ir-learn.com
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=kqlld4ubec991hfqpsyt0ydqjjwcp76eg3wlz1h37ly54mr8glywp9ps5xb4cuta
+- name: V2Get🛰️ 2026-12-27 13:57
+  type: vless
+  server: dl.clts.ir
+  port: 443
+  uuid: 2f6e60e1-0350-4983-8e66-1eae2e399f09
+  udp: true
+  network: xhttp
+  tls: true
+  servername: dl.clts.ir
+  client-fingerprint: chrome
+  alpn:
+  - h2
+- name: 'V2Get🛰️ 2026-12-27 13:57 #2'
+  type: vless
+  server: arubcheck2.footballfantasyforum.com
+  port: 8443
+  uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
+  udp: true
+  network: tcp
+  tls: true
+  servername: arubcheck2.footballfantasyforum.com
+  client-fingerprint: chrome
+  alpn:
+  - h2
+  - http/1.1
+- name: V2Get🛰️ 2026-12-27 12:54
+  type: ss
+  server: 52.49.158.194
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: JWYbAj/rgOhNHqDuVaE5lC9uBDzTsuIqkTAn0DJ2Ec8=
+  udp: true
+- name: 'V2Get🛰️ 2026-12-27 12:54 #2'
+  type: ss
+  server: 54.246.249.138
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: yywAuxulgiNO1T6I2RxtGmRPFATLYHfjg+D9a8PIK20=
+  udp: true
+- name: 'V2Get🛰️ 2026-12-27 12:54 #3'
+  type: ss
+  server: 3.250.129.76
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: WpKc4SE5TBuat1T8P+CXXyU9a8hDii+6LzyvoSt1x4M=
+  udp: true
+- name: V2Get🛰️ 2026-12-27 08:54
+  type: ss
+  server: 54.76.32.111
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: KtRD2LIwyIZlklcLECcDOoyyI7fD5yhjMfwjyBa7WRo=
+  udp: true
+- name: 'V2Get🛰️ 2026-12-27 08:54 #2'
+  type: ss
+  server: 13.38.91.212
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  udp: true
+- name: V2Get🛰️ 2026-12-27 01:52
+  type: vless
+  server: cf.0sm.com
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  network: ws
+  tls: true
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: V2Get🛰️ 2026-12-27 01:15
+  type: ss
+  server: leviko-ch9538.shopingggg.ir
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: V2Get🛰️ 2026-12-27 00:28
+  type: vless
+  server: 146.103.124.79
+  port: 443
+  uuid: 9acefc01-f649-42f8-a09e-9d62414f140b
+  udp: true
+  network: xhttp
+  tls: true
+  servername: nl16.blog-forme.ru
+  client-fingerprint: qq
+  reality-opts:
+    public-key: b4IjSqjLCM2MZyRiqv-VBsRB1D7CrRaQCDXaUIfp6mA
+    short-id: 646903b46c069439
+- name: V2Get🛰️ 2026-12-26 22:53
+  type: vless
+  server: 172.66.0.172
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  network: ws
+  tls: true
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: V2Get🛰️ 2026-12-26 22:38
+  type: vless
+  server: api.ferrin.uk
+  port: 443
+  uuid: bc28780a-98a3-409f-9343-70bf2260f31e
+  udp: true
+  network: xhttp
+  tls: true
+  servername: bc28780a.ferrin.uk
+  alpn:
+  - h2
+- name: V2Get🛰️ 2026-12-26 21:22
+  type: vless
+  server: 196.240.7.7
+  port: 443
+  uuid: bc28780a-98a3-409f-9343-70bf2260f31e
+  udp: true
+  network: xhttp
+  tls: true
+  servername: bc28780a.ferrin.uk
+  client-fingerprint: firefox
+  alpn:
+  - h2
+- name: V2Get🛰️ 2026-12-26 00:14
+  type: vless
+  server: 132.243.65.76
+  port: 8443
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  udp: true
+  network: xhttp
+  tls: true
+  servername: ee2.relaysurf.icu
+  client-fingerprint: chrome
+  alpn:
+  - h2
+  - http/1.1
+- name: V2Get🛰️ 2026-12-25 21:37
+  type: vless
+  server: leviko-se0632.shopingggg.ir
+  port: 443
+  uuid: 63c3eab5-4333-463c-aaff-e2b1dfbadad5
+  udp: true
+  network: ws
+  tls: true
+  servername: aws92-a1f3.ir-learn.com
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=u8zmbhdn7zk43f552yzlxctyfd50wgzy5g0hp8amn01wxgymuu39vsvqvvpdot3n
+- name: V2Get🛰️ 2026-12-25 17:48
+  type: vless
+  server: 104.25.245.106
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  network: ws
+  tls: true
+  servername: xx.jimobenpao.com
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -2159,39 +2095,9 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-27 22:56 #8'
   - 'V2Get🛰️ 2026-12-27 22:56 #9'
   - 'V2Get🛰️ 2026-12-27 22:56 #10'
-  - V2Get🛰️ 2026-12-09 22:03
-  - 'V2Get🛰️ 2026-12-09 22:03 #2'
-  - 'V2Get🛰️ 2026-12-09 22:03 #3'
-  - 'V2Get🛰️ 2026-12-09 22:03 #4'
-  - 'V2Get🛰️ 2026-12-09 22:03 #5'
-  - 'V2Get🛰️ 2026-12-09 22:03 #6'
-  - 'V2Get🛰️ 2026-12-09 22:03 #7'
-  - 'V2Get🛰️ 2026-12-09 22:03 #8'
-  - 'V2Get🛰️ 2026-12-09 22:03 #9'
-  - 'V2Get🛰️ 2026-12-09 22:03 #10'
-  - 'V2Get🛰️ 2026-12-09 22:03 #11'
-  - 'V2Get🛰️ 2026-12-09 22:03 #12'
-  - 'V2Get🛰️ 2026-12-09 22:03 #13'
-  - 'V2Get🛰️ 2026-12-09 22:03 #14'
-  - 'V2Get🛰️ 2026-12-09 22:03 #15'
-  - 'V2Get🛰️ 2026-12-09 22:03 #16'
-  - 'V2Get🛰️ 2026-12-09 22:03 #17'
-  - 'V2Get🛰️ 2026-12-09 22:03 #18'
-  - 'V2Get🛰️ 2026-12-09 22:03 #19'
-  - 'V2Get🛰️ 2026-12-09 22:03 #20'
-  - 'V2Get🛰️ 2026-12-09 22:03 #21'
-  - 'V2Get🛰️ 2026-12-09 22:03 #22'
-  - 'V2Get🛰️ 2026-12-09 22:03 #23'
-  - 'V2Get🛰️ 2026-12-09 22:03 #24'
-  - 'V2Get🛰️ 2026-12-09 22:03 #25'
-  - 'V2Get🛰️ 2026-12-09 22:03 #26'
-  - 'V2Get🛰️ 2026-12-09 22:03 #27'
-  - 'V2Get🛰️ 2026-12-09 22:03 #28'
-  - 'V2Get🛰️ 2026-12-09 22:03 #29'
-  - 'V2Get🛰️ 2026-12-09 22:03 #30'
-  - V2Get🛰️ 2026-12-27 21:56
-  - 'V2Get🛰️ 2026-12-27 21:56 #2'
-  - 'V2Get🛰️ 2026-12-27 21:56 #3'
+  - 'V2Get🛰️ 2026-12-27 22:56 #11'
+  - 'V2Get🛰️ 2026-12-27 22:56 #12'
+  - 'V2Get🛰️ 2026-12-27 22:56 #13'
   - V2Get🛰️ 2026-12-24 01:30
   - 'V2Get🛰️ 2026-12-24 01:30 #2'
   - V2Get🛰️ 2026-12-27 22:57
@@ -2344,6 +2250,36 @@ proxy-groups:
   - V2Get🛰️ 2026-12-27 19:15
   - 'V2Get🛰️ 2026-12-27 19:15 #2'
   - V2Get🛰️ 2026-12-27 19:14
+  - V2Get🛰️ 2026-12-27 17:55
+  - 'V2Get🛰️ 2026-12-27 17:55 #2'
+  - 'V2Get🛰️ 2026-12-27 17:55 #3'
+  - V2Get🛰️ 2026-12-27 17:15
+  - V2Get🛰️ 2026-12-27 16:59
+  - V2Get🛰️ 2026-12-27 16:55
+  - 'V2Get🛰️ 2026-12-27 16:55 #2'
+  - 'V2Get🛰️ 2026-12-27 16:55 #3'
+  - 'V2Get🛰️ 2026-12-27 16:55 #4'
+  - 'V2Get🛰️ 2026-12-27 16:55 #5'
+  - V2Get🛰️ 2026-12-27 15:33
+  - 'V2Get🛰️ 2026-12-27 15:33 #2'
+  - 'V2Get🛰️ 2026-12-27 15:33 #3'
+  - 'V2Get🛰️ 2026-12-27 15:33 #4'
+  - V2Get🛰️ 2026-12-27 13:57
+  - 'V2Get🛰️ 2026-12-27 13:57 #2'
+  - V2Get🛰️ 2026-12-27 12:54
+  - 'V2Get🛰️ 2026-12-27 12:54 #2'
+  - 'V2Get🛰️ 2026-12-27 12:54 #3'
+  - V2Get🛰️ 2026-12-27 08:54
+  - 'V2Get🛰️ 2026-12-27 08:54 #2'
+  - V2Get🛰️ 2026-12-27 01:52
+  - V2Get🛰️ 2026-12-27 01:15
+  - V2Get🛰️ 2026-12-27 00:28
+  - V2Get🛰️ 2026-12-26 22:53
+  - V2Get🛰️ 2026-12-26 22:38
+  - V2Get🛰️ 2026-12-26 21:22
+  - V2Get🛰️ 2026-12-26 00:14
+  - V2Get🛰️ 2026-12-25 21:37
+  - V2Get🛰️ 2026-12-25 17:48
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2360,39 +2296,9 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-27 22:56 #8'
   - 'V2Get🛰️ 2026-12-27 22:56 #9'
   - 'V2Get🛰️ 2026-12-27 22:56 #10'
-  - V2Get🛰️ 2026-12-09 22:03
-  - 'V2Get🛰️ 2026-12-09 22:03 #2'
-  - 'V2Get🛰️ 2026-12-09 22:03 #3'
-  - 'V2Get🛰️ 2026-12-09 22:03 #4'
-  - 'V2Get🛰️ 2026-12-09 22:03 #5'
-  - 'V2Get🛰️ 2026-12-09 22:03 #6'
-  - 'V2Get🛰️ 2026-12-09 22:03 #7'
-  - 'V2Get🛰️ 2026-12-09 22:03 #8'
-  - 'V2Get🛰️ 2026-12-09 22:03 #9'
-  - 'V2Get🛰️ 2026-12-09 22:03 #10'
-  - 'V2Get🛰️ 2026-12-09 22:03 #11'
-  - 'V2Get🛰️ 2026-12-09 22:03 #12'
-  - 'V2Get🛰️ 2026-12-09 22:03 #13'
-  - 'V2Get🛰️ 2026-12-09 22:03 #14'
-  - 'V2Get🛰️ 2026-12-09 22:03 #15'
-  - 'V2Get🛰️ 2026-12-09 22:03 #16'
-  - 'V2Get🛰️ 2026-12-09 22:03 #17'
-  - 'V2Get🛰️ 2026-12-09 22:03 #18'
-  - 'V2Get🛰️ 2026-12-09 22:03 #19'
-  - 'V2Get🛰️ 2026-12-09 22:03 #20'
-  - 'V2Get🛰️ 2026-12-09 22:03 #21'
-  - 'V2Get🛰️ 2026-12-09 22:03 #22'
-  - 'V2Get🛰️ 2026-12-09 22:03 #23'
-  - 'V2Get🛰️ 2026-12-09 22:03 #24'
-  - 'V2Get🛰️ 2026-12-09 22:03 #25'
-  - 'V2Get🛰️ 2026-12-09 22:03 #26'
-  - 'V2Get🛰️ 2026-12-09 22:03 #27'
-  - 'V2Get🛰️ 2026-12-09 22:03 #28'
-  - 'V2Get🛰️ 2026-12-09 22:03 #29'
-  - 'V2Get🛰️ 2026-12-09 22:03 #30'
-  - V2Get🛰️ 2026-12-27 21:56
-  - 'V2Get🛰️ 2026-12-27 21:56 #2'
-  - 'V2Get🛰️ 2026-12-27 21:56 #3'
+  - 'V2Get🛰️ 2026-12-27 22:56 #11'
+  - 'V2Get🛰️ 2026-12-27 22:56 #12'
+  - 'V2Get🛰️ 2026-12-27 22:56 #13'
   - V2Get🛰️ 2026-12-24 01:30
   - 'V2Get🛰️ 2026-12-24 01:30 #2'
   - V2Get🛰️ 2026-12-27 22:57
@@ -2545,6 +2451,36 @@ proxy-groups:
   - V2Get🛰️ 2026-12-27 19:15
   - 'V2Get🛰️ 2026-12-27 19:15 #2'
   - V2Get🛰️ 2026-12-27 19:14
+  - V2Get🛰️ 2026-12-27 17:55
+  - 'V2Get🛰️ 2026-12-27 17:55 #2'
+  - 'V2Get🛰️ 2026-12-27 17:55 #3'
+  - V2Get🛰️ 2026-12-27 17:15
+  - V2Get🛰️ 2026-12-27 16:59
+  - V2Get🛰️ 2026-12-27 16:55
+  - 'V2Get🛰️ 2026-12-27 16:55 #2'
+  - 'V2Get🛰️ 2026-12-27 16:55 #3'
+  - 'V2Get🛰️ 2026-12-27 16:55 #4'
+  - 'V2Get🛰️ 2026-12-27 16:55 #5'
+  - V2Get🛰️ 2026-12-27 15:33
+  - 'V2Get🛰️ 2026-12-27 15:33 #2'
+  - 'V2Get🛰️ 2026-12-27 15:33 #3'
+  - 'V2Get🛰️ 2026-12-27 15:33 #4'
+  - V2Get🛰️ 2026-12-27 13:57
+  - 'V2Get🛰️ 2026-12-27 13:57 #2'
+  - V2Get🛰️ 2026-12-27 12:54
+  - 'V2Get🛰️ 2026-12-27 12:54 #2'
+  - 'V2Get🛰️ 2026-12-27 12:54 #3'
+  - V2Get🛰️ 2026-12-27 08:54
+  - 'V2Get🛰️ 2026-12-27 08:54 #2'
+  - V2Get🛰️ 2026-12-27 01:52
+  - V2Get🛰️ 2026-12-27 01:15
+  - V2Get🛰️ 2026-12-27 00:28
+  - V2Get🛰️ 2026-12-26 22:53
+  - V2Get🛰️ 2026-12-26 22:38
+  - V2Get🛰️ 2026-12-26 21:22
+  - V2Get🛰️ 2026-12-26 00:14
+  - V2Get🛰️ 2026-12-25 21:37
+  - V2Get🛰️ 2026-12-25 17:48
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
