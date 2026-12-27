@@ -391,6 +391,14 @@ proxies:
     path: /
     headers:
       Host: blog----mitivpn.global.ssl.fastly.net
+- name: V2Get🛰️ 2026-12-27 08:53
+  type: vless
+  server: gets.samesung.tr
+  port: 8080
+  uuid: f3ad7446-a8a5-40e2-a76b-f29ce5a37159
+  udp: true
+  network: tcp
+  skip-cert-verify: true
 - name: V2Get🛰️ 2026-12-27 08:29
   type: vless
   server: helixgaming.ir
@@ -1338,22 +1346,6 @@ proxies:
     path: /stream/DEVCOP/c317f5a15475/loc-0?ed=2048
     headers:
       Host: durad-v9je.shsshbssvsb.workers.dev
-- name: V2Get🛰️ 2026-12-26 15:23
-  type: vless
-  server: 172.64.150.17
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  network: ws
-  tls: true
-  servername: xx.jimobenpao.com
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -1387,6 +1379,7 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-01 00:55 #5'
   - 'V2Get🛰️ 2026-12-01 00:55 #6'
   - 'V2Get🛰️ 2026-12-01 00:55 #7'
+  - V2Get🛰️ 2026-12-27 08:53
   - V2Get🛰️ 2026-12-27 08:29
   - V2Get🛰️ 2026-12-27 02:57
   - V2Get🛰️ 2026-12-27 02:20
@@ -1465,7 +1458,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-26 15:50
   - 'V2Get🛰️ 2026-12-26 15:50 #2'
   - 'V2Get🛰️ 2026-12-26 15:50 #3'
-  - V2Get🛰️ 2026-12-26 15:23
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -1499,6 +1491,7 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-01 00:55 #5'
   - 'V2Get🛰️ 2026-12-01 00:55 #6'
   - 'V2Get🛰️ 2026-12-01 00:55 #7'
+  - V2Get🛰️ 2026-12-27 08:53
   - V2Get🛰️ 2026-12-27 08:29
   - V2Get🛰️ 2026-12-27 02:57
   - V2Get🛰️ 2026-12-27 02:20
@@ -1577,7 +1570,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-26 15:50
   - 'V2Get🛰️ 2026-12-26 15:50 #2'
   - 'V2Get🛰️ 2026-12-26 15:50 #3'
-  - V2Get🛰️ 2026-12-26 15:23
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
