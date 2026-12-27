@@ -523,6 +523,33 @@ proxies:
   client-fingerprint: chrome
   alpn:
   - h2
+- name: V2Get🛰️ 2026-12-27 17:55
+  type: vmess
+  server: ttnl2.sublinkplas.ir
+  port: 37703
+  uuid: 5b58d402-bcd4-42d2-8d87-4463bba16c54
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+- name: 'V2Get🛰️ 2026-12-27 17:55 #2'
+  type: vmess
+  server: ttsp.sublinkplas.ir
+  port: 37703
+  uuid: fee8097c-e555-4ed6-a7b0-58646b2dd80b
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+- name: 'V2Get🛰️ 2026-12-27 17:55 #3'
+  type: vmess
+  server: ttnl2.sublinkplas.ir
+  port: 37703
+  uuid: fee8097c-e555-4ed6-a7b0-58646b2dd80b
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
 - name: V2Get🛰️ 2026-12-27 17:45
   type: vless
   server: imaginary-warren.video-streams.org
@@ -2112,27 +2139,6 @@ proxies:
   cipher: 2022-blake3-chacha20-poly1305
   password: 4U1rP6YC6FwYz2pTgEooNgQCbPlo0NrVa5f+56rvbB8=
   udp: true
-- name: 'V2Get🛰️ 2026-12-26 23:26 #7'
-  type: ss
-  server: 8.211.4.81
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 'V2Get🛰️ 2026-12-26 23:26 #8'
-  type: ss
-  server: 63.176.138.22
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 'V2Get🛰️ 2026-12-26 23:26 #9'
-  type: ss
-  server: 63.180.203.188
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -2180,6 +2186,9 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-01 00:55 #9'
   - V2Get🛰️ 2026-12-24 01:30
   - 'V2Get🛰️ 2026-12-24 01:30 #2'
+  - V2Get🛰️ 2026-12-27 17:55
+  - 'V2Get🛰️ 2026-12-27 17:55 #2'
+  - 'V2Get🛰️ 2026-12-27 17:55 #3'
   - V2Get🛰️ 2026-12-27 17:45
   - V2Get🛰️ 2026-12-27 17:44
   - V2Get🛰️ 2026-12-27 17:30
@@ -2336,9 +2345,6 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-26 23:26 #4'
   - 'V2Get🛰️ 2026-12-26 23:26 #5'
   - 'V2Get🛰️ 2026-12-26 23:26 #6'
-  - 'V2Get🛰️ 2026-12-26 23:26 #7'
-  - 'V2Get🛰️ 2026-12-26 23:26 #8'
-  - 'V2Get🛰️ 2026-12-26 23:26 #9'
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2386,6 +2392,9 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-01 00:55 #9'
   - V2Get🛰️ 2026-12-24 01:30
   - 'V2Get🛰️ 2026-12-24 01:30 #2'
+  - V2Get🛰️ 2026-12-27 17:55
+  - 'V2Get🛰️ 2026-12-27 17:55 #2'
+  - 'V2Get🛰️ 2026-12-27 17:55 #3'
   - V2Get🛰️ 2026-12-27 17:45
   - V2Get🛰️ 2026-12-27 17:44
   - V2Get🛰️ 2026-12-27 17:30
@@ -2542,9 +2551,6 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-26 23:26 #4'
   - 'V2Get🛰️ 2026-12-26 23:26 #5'
   - 'V2Get🛰️ 2026-12-26 23:26 #6'
-  - 'V2Get🛰️ 2026-12-26 23:26 #7'
-  - 'V2Get🛰️ 2026-12-26 23:26 #8'
-  - 'V2Get🛰️ 2026-12-26 23:26 #9'
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
