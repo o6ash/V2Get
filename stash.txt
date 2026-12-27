@@ -391,6 +391,18 @@ proxies:
     path: /
     headers:
       Host: blog----mitivpn.global.ssl.fastly.net
+- name: V2Get🛰️ 2026-12-27 08:29
+  type: vless
+  server: helixgaming.ir
+  port: 80
+  uuid: 15080085-ffb4-474e-91b2-b09e6f702939
+  udp: true
+  network: ws
+  skip-cert-verify: true
+  ws-opts:
+    path: /
+    headers:
+      Host: play.google.com
 - name: V2Get🛰️ 2026-12-27 02:57
   type: vless
   server: 13.37.161.55
@@ -1342,20 +1354,6 @@ proxies:
     path: /
     headers:
       Host: xx.jimobenpao.com
-- name: 'V2Get🛰️ 2026-12-26 15:23 #2'
-  type: vless
-  server: 162.251.60.44
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -1389,6 +1387,7 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-01 00:55 #5'
   - 'V2Get🛰️ 2026-12-01 00:55 #6'
   - 'V2Get🛰️ 2026-12-01 00:55 #7'
+  - V2Get🛰️ 2026-12-27 08:29
   - V2Get🛰️ 2026-12-27 02:57
   - V2Get🛰️ 2026-12-27 02:20
   - 'V2Get🛰️ 2026-12-27 02:20 #2'
@@ -1467,7 +1466,6 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-26 15:50 #2'
   - 'V2Get🛰️ 2026-12-26 15:50 #3'
   - V2Get🛰️ 2026-12-26 15:23
-  - 'V2Get🛰️ 2026-12-26 15:23 #2'
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -1501,6 +1499,7 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-01 00:55 #5'
   - 'V2Get🛰️ 2026-12-01 00:55 #6'
   - 'V2Get🛰️ 2026-12-01 00:55 #7'
+  - V2Get🛰️ 2026-12-27 08:29
   - V2Get🛰️ 2026-12-27 02:57
   - V2Get🛰️ 2026-12-27 02:20
   - 'V2Get🛰️ 2026-12-27 02:20 #2'
@@ -1579,7 +1578,6 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-26 15:50 #2'
   - 'V2Get🛰️ 2026-12-26 15:50 #3'
   - V2Get🛰️ 2026-12-26 15:23
-  - 'V2Get🛰️ 2026-12-26 15:23 #2'
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
