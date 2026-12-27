@@ -524,6 +524,14 @@ proxies:
   alpn:
   - h2
 - name: V2Get🛰️ 2026-12-27 17:55
+  type: vless
+  server: 62.238.74.89
+  port: 4030
+  uuid: d900678c-0e2c-4449-9755-7f3a8d2dc3fa
+  udp: true
+  network: tcp
+  skip-cert-verify: true
+- name: 'V2Get🛰️ 2026-12-27 17:55 #2'
   type: vmess
   server: ttnl2.sublinkplas.ir
   port: 37703
@@ -532,7 +540,7 @@ proxies:
   cipher: auto
   udp: true
   network: tcp
-- name: 'V2Get🛰️ 2026-12-27 17:55 #2'
+- name: 'V2Get🛰️ 2026-12-27 17:55 #3'
   type: vmess
   server: ttsp.sublinkplas.ir
   port: 37703
@@ -541,7 +549,7 @@ proxies:
   cipher: auto
   udp: true
   network: tcp
-- name: 'V2Get🛰️ 2026-12-27 17:55 #3'
+- name: 'V2Get🛰️ 2026-12-27 17:55 #4'
   type: vmess
   server: ttnl2.sublinkplas.ir
   port: 37703
@@ -2132,13 +2140,6 @@ proxies:
   cipher: 2022-blake3-chacha20-poly1305
   password: ufONg4qs89aj76HMnmuSy80e6dtvpQl0SRpSAClRbig=
   udp: true
-- name: 'V2Get🛰️ 2026-12-26 23:26 #6'
-  type: ss
-  server: 34.249.98.232
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 4U1rP6YC6FwYz2pTgEooNgQCbPlo0NrVa5f+56rvbB8=
-  udp: true
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -2189,6 +2190,7 @@ proxy-groups:
   - V2Get🛰️ 2026-12-27 17:55
   - 'V2Get🛰️ 2026-12-27 17:55 #2'
   - 'V2Get🛰️ 2026-12-27 17:55 #3'
+  - 'V2Get🛰️ 2026-12-27 17:55 #4'
   - V2Get🛰️ 2026-12-27 17:45
   - V2Get🛰️ 2026-12-27 17:44
   - V2Get🛰️ 2026-12-27 17:30
@@ -2344,7 +2346,6 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-26 23:26 #3'
   - 'V2Get🛰️ 2026-12-26 23:26 #4'
   - 'V2Get🛰️ 2026-12-26 23:26 #5'
-  - 'V2Get🛰️ 2026-12-26 23:26 #6'
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2395,6 +2396,7 @@ proxy-groups:
   - V2Get🛰️ 2026-12-27 17:55
   - 'V2Get🛰️ 2026-12-27 17:55 #2'
   - 'V2Get🛰️ 2026-12-27 17:55 #3'
+  - 'V2Get🛰️ 2026-12-27 17:55 #4'
   - V2Get🛰️ 2026-12-27 17:45
   - V2Get🛰️ 2026-12-27 17:44
   - V2Get🛰️ 2026-12-27 17:30
@@ -2550,7 +2552,6 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-26 23:26 #3'
   - 'V2Get🛰️ 2026-12-26 23:26 #4'
   - 'V2Get🛰️ 2026-12-26 23:26 #5'
-  - 'V2Get🛰️ 2026-12-26 23:26 #6'
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
