@@ -523,6 +523,41 @@ proxies:
   client-fingerprint: chrome
   alpn:
   - h2
+- name: V2Get🛰️ 2026-12-27 18:55
+  type: ss
+  server: 38.91.101.118
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 'V2Get🛰️ 2026-12-27 18:55 #2'
+  type: ss
+  server: 169.197.141.13
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 'V2Get🛰️ 2026-12-27 18:55 #3'
+  type: vless
+  server: sparkling-gadabout.quick-cdn.net
+  port: 443
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  udp: true
+  network: ws
+  tls: true
+  servername: sparkling-gadabout.quick-cdn.net
+  client-fingerprint: chrome
+  ws-opts:
+    path: /ws
+    headers:
+      Host: sparkling-gadabout.quick-cdn.net
+- name: 'V2Get🛰️ 2026-12-27 18:55 #4'
+  type: ss
+  server: 169.197.141.56
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: V2Get🛰️ 2026-12-27 18:54
   type: vless
   server: v2b.irfast.isroot.in
@@ -2149,40 +2184,6 @@ proxies:
   cipher: 2022-blake3-chacha20-poly1305
   password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
   udp: true
-- name: 'V2Get🛰️ 2026-12-27 08:54 #5'
-  type: ss
-  server: 54.76.32.111
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: KtRD2LIwyIZlklcLECcDOoyyI7fD5yhjMfwjyBa7WRo=
-  udp: true
-- name: 'V2Get🛰️ 2026-12-27 08:54 #6'
-  type: ss
-  server: 13.38.91.212
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-  udp: true
-- name: V2Get🛰️ 2026-12-27 08:53
-  type: vless
-  server: gets.samesung.tr
-  port: 8080
-  uuid: f3ad7446-a8a5-40e2-a76b-f29ce5a37159
-  udp: true
-  network: tcp
-  skip-cert-verify: true
-- name: V2Get🛰️ 2026-12-27 08:29
-  type: vless
-  server: helixgaming.ir
-  port: 80
-  uuid: 15080085-ffb4-474e-91b2-b09e6f702939
-  udp: true
-  network: ws
-  skip-cert-verify: true
-  ws-opts:
-    path: /
-    headers:
-      Host: play.google.com
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -2230,6 +2231,10 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-01 00:55 #9'
   - V2Get🛰️ 2026-12-24 01:30
   - 'V2Get🛰️ 2026-12-24 01:30 #2'
+  - V2Get🛰️ 2026-12-27 18:55
+  - 'V2Get🛰️ 2026-12-27 18:55 #2'
+  - 'V2Get🛰️ 2026-12-27 18:55 #3'
+  - 'V2Get🛰️ 2026-12-27 18:55 #4'
   - V2Get🛰️ 2026-12-27 18:54
   - 'V2Get🛰️ 2026-12-27 18:54 #2'
   - 'V2Get🛰️ 2026-12-27 18:54 #3'
@@ -2385,10 +2390,6 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-27 08:54 #2'
   - 'V2Get🛰️ 2026-12-27 08:54 #3'
   - 'V2Get🛰️ 2026-12-27 08:54 #4'
-  - 'V2Get🛰️ 2026-12-27 08:54 #5'
-  - 'V2Get🛰️ 2026-12-27 08:54 #6'
-  - V2Get🛰️ 2026-12-27 08:53
-  - V2Get🛰️ 2026-12-27 08:29
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2436,6 +2437,10 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-01 00:55 #9'
   - V2Get🛰️ 2026-12-24 01:30
   - 'V2Get🛰️ 2026-12-24 01:30 #2'
+  - V2Get🛰️ 2026-12-27 18:55
+  - 'V2Get🛰️ 2026-12-27 18:55 #2'
+  - 'V2Get🛰️ 2026-12-27 18:55 #3'
+  - 'V2Get🛰️ 2026-12-27 18:55 #4'
   - V2Get🛰️ 2026-12-27 18:54
   - 'V2Get🛰️ 2026-12-27 18:54 #2'
   - 'V2Get🛰️ 2026-12-27 18:54 #3'
@@ -2591,10 +2596,6 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-27 08:54 #2'
   - 'V2Get🛰️ 2026-12-27 08:54 #3'
   - 'V2Get🛰️ 2026-12-27 08:54 #4'
-  - 'V2Get🛰️ 2026-12-27 08:54 #5'
-  - 'V2Get🛰️ 2026-12-27 08:54 #6'
-  - V2Get🛰️ 2026-12-27 08:53
-  - V2Get🛰️ 2026-12-27 08:29
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
