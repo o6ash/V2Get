@@ -1558,6 +1558,15 @@ proxies:
   client-fingerprint: firefox
   reality-opts:
     public-key: j4KJG7Is1mnh0j3xMcIXojXPiVjgL5TMwBWc6QF2a0s
+- name: V2Get🛰️ 2026-12-28 12:59
+  type: vmess
+  server: 62.60.146.83
+  port: 5050
+  uuid: 2e561f85-b0bf-4a31-8988-86fabfef13f5
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
 - name: V2Get🛰️ 2026-12-28 12:00
   type: vless
   server: 15.224.250.59
@@ -1652,20 +1661,6 @@ proxies:
   reality-opts:
     public-key: OKksVHWL5JepTv7if7Ta_L_7vn8OxW0INwV71HJM1jI
     short-id: 3869d49a9a79e06a
-- name: V2Get🛰️ 2026-12-27 19:44
-  type: vless
-  server: 38.109.228.76
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -1801,6 +1796,7 @@ proxy-groups:
   - V2Get🛰️ 2026-12-28 14:15
   - V2Get🛰️ 2026-12-28 14:14
   - V2Get🛰️ 2026-12-28 13:16
+  - V2Get🛰️ 2026-12-28 12:59
   - V2Get🛰️ 2026-12-28 12:00
   - 'V2Get🛰️ 2026-12-28 12:00 #2'
   - V2Get🛰️ 2026-12-28 11:01
@@ -1808,7 +1804,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-28 02:15
   - V2Get🛰️ 2026-12-28 01:14
   - V2Get🛰️ 2026-12-28 00:57
-  - V2Get🛰️ 2026-12-27 19:44
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -1944,6 +1939,7 @@ proxy-groups:
   - V2Get🛰️ 2026-12-28 14:15
   - V2Get🛰️ 2026-12-28 14:14
   - V2Get🛰️ 2026-12-28 13:16
+  - V2Get🛰️ 2026-12-28 12:59
   - V2Get🛰️ 2026-12-28 12:00
   - 'V2Get🛰️ 2026-12-28 12:00 #2'
   - V2Get🛰️ 2026-12-28 11:01
@@ -1951,7 +1947,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-28 02:15
   - V2Get🛰️ 2026-12-28 01:14
   - V2Get🛰️ 2026-12-28 00:57
-  - V2Get🛰️ 2026-12-27 19:44
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
