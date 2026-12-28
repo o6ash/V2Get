@@ -470,6 +470,36 @@ proxies:
   alpn:
   - h2
 - name: V2Get🛰️ 2026-12-28 19:01
+  type: trojan
+  server: 208.103.161.98
+  port: 2053
+  password: mitivpn
+  udp: true
+  sni: mitivpn.cdn.miti.lifeStyle
+  alpn:
+  - http/1.1
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /mitivpn?2020
+    headers:
+      Host: mitivpn.cdn.miti.lifeStyle.
+- name: 'V2Get🛰️ 2026-12-28 19:01 #2'
+  type: trojan
+  server: 63.141.128.234
+  port: 2096
+  password: mitivpn
+  udp: true
+  sni: mitivpn.cdn.miti.lifeStyle
+  alpn:
+  - http/1.1
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /mitivpn?2063
+    headers:
+      Host: mitivpn.cdn.miti.lifeStyle.
+- name: 'V2Get🛰️ 2026-12-28 19:01 #3'
   type: vless
   server: 51.159.222.34
   port: 8620
@@ -2184,33 +2214,6 @@ proxies:
     path: /ws
     headers:
       Host: imaginary-warren.video-streams.org
-- name: V2Get🛰️ 2026-12-27 11:05
-  type: vless
-  server: 3.69.57.134
-  port: 443
-  uuid: a5842ead-4a3a-48fb-8bf8-40b8cabcb948
-  udp: true
-  network: ws
-  tls: true
-  servername: aws100-e525.ir-learn.com
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=zemhofvjubbzw8zsu0wop3u9df4r1mx7vl4j9cnirq7tw5p5rxu3jr9fofo0dykg
-- name: V2Get🛰️ 2026-12-27 00:28
-  type: vless
-  server: 146.103.124.79
-  port: 443
-  uuid: 9acefc01-f649-42f8-a09e-9d62414f140b
-  udp: true
-  network: xhttp
-  tls: true
-  servername: nl16.blog-forme.ru
-  client-fingerprint: qq
-  reality-opts:
-    public-key: b4IjSqjLCM2MZyRiqv-VBsRB1D7CrRaQCDXaUIfp6mA
-    short-id: 646903b46c069439
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -2253,6 +2256,8 @@ proxy-groups:
   - V2Get🛰️ 2026-12-24 01:30
   - 'V2Get🛰️ 2026-12-24 01:30 #2'
   - V2Get🛰️ 2026-12-28 19:01
+  - 'V2Get🛰️ 2026-12-28 19:01 #2'
+  - 'V2Get🛰️ 2026-12-28 19:01 #3'
   - V2Get🛰️ 2026-12-28 19:00
   - 'V2Get🛰️ 2026-12-28 19:00 #2'
   - 'V2Get🛰️ 2026-12-28 19:00 #3'
@@ -2410,8 +2415,6 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-28 05:21 #3'
   - V2Get🛰️ 2026-12-28 01:14
   - V2Get🛰️ 2026-12-27 17:45
-  - V2Get🛰️ 2026-12-27 11:05
-  - V2Get🛰️ 2026-12-27 00:28
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2454,6 +2457,8 @@ proxy-groups:
   - V2Get🛰️ 2026-12-24 01:30
   - 'V2Get🛰️ 2026-12-24 01:30 #2'
   - V2Get🛰️ 2026-12-28 19:01
+  - 'V2Get🛰️ 2026-12-28 19:01 #2'
+  - 'V2Get🛰️ 2026-12-28 19:01 #3'
   - V2Get🛰️ 2026-12-28 19:00
   - 'V2Get🛰️ 2026-12-28 19:00 #2'
   - 'V2Get🛰️ 2026-12-28 19:00 #3'
@@ -2611,8 +2616,6 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-28 05:21 #3'
   - V2Get🛰️ 2026-12-28 01:14
   - V2Get🛰️ 2026-12-27 17:45
-  - V2Get🛰️ 2026-12-27 11:05
-  - V2Get🛰️ 2026-12-27 00:28
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
