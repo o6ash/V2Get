@@ -112,6 +112,37 @@ proxies:
   client-fingerprint: chrome
   alpn:
   - h2
+- name: V2Get🛰️ 2026-12-28 22:02
+  type: vless
+  server: hshryabz5b90.2prax.com
+  port: 443
+  uuid: 6b6fbec1-1358-489f-b09d-2f521e369906
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: hshryabz5b90.2prax.com
+- name: 'V2Get🛰️ 2026-12-28 22:02 #2'
+  type: vless
+  server: hshryabz5b90.2prax.com
+  port: 8443
+  uuid: 6b6fbec1-1358-489f-b09d-2f521e369906
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  skip-cert-verify: true
+- name: 'V2Get🛰️ 2026-12-28 22:02 #3'
+  type: vmess
+  server: hshryabz5b90.2prax.com
+  port: 2083
+  uuid: 6b6fbec1-1358-489f-b09d-2f521e369906
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: hshryabz5b90.2prax.com
+  skip-cert-verify: true
 - name: V2Get🛰️ 2026-12-28 22:00
   type: vless
   server: ir.lnternet.top
@@ -2164,38 +2195,6 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
   udp: true
-- name: V2Get🛰️ 2026-11-05 02:01
-  type: vless
-  server: 103.106.229.177
-  port: 21001
-  uuid: 67952583-8572-42e1-943d-0602794f885b
-  udp: true
-  network: tcp
-  tls: true
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
-    short-id: a51c3ccb2320024a
-- name: V2Get🛰️ 2026-11-04 09:55
-  type: vmess
-  server: 149.7.16.228
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: V2Get🛰️ 2026-10-29 17:51
-  type: ss
-  server: 82.38.31.176
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -2210,6 +2209,9 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-27 21:56 #3'
   - V2Get🛰️ 2026-12-24 01:30
   - 'V2Get🛰️ 2026-12-24 01:30 #2'
+  - V2Get🛰️ 2026-12-28 22:02
+  - 'V2Get🛰️ 2026-12-28 22:02 #2'
+  - 'V2Get🛰️ 2026-12-28 22:02 #3'
   - V2Get🛰️ 2026-12-28 22:00
   - V2Get🛰️ 2026-12-28 21:59
   - 'V2Get🛰️ 2026-12-28 21:59 #2'
@@ -2399,9 +2401,6 @@ proxy-groups:
   - V2Get🛰️ 2026-11-07 03:57
   - V2Get🛰️ 2026-11-05 22:56
   - V2Get🛰️ 2026-11-05 11:46
-  - V2Get🛰️ 2026-11-05 02:01
-  - V2Get🛰️ 2026-11-04 09:55
-  - V2Get🛰️ 2026-10-29 17:51
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2416,6 +2415,9 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-27 21:56 #3'
   - V2Get🛰️ 2026-12-24 01:30
   - 'V2Get🛰️ 2026-12-24 01:30 #2'
+  - V2Get🛰️ 2026-12-28 22:02
+  - 'V2Get🛰️ 2026-12-28 22:02 #2'
+  - 'V2Get🛰️ 2026-12-28 22:02 #3'
   - V2Get🛰️ 2026-12-28 22:00
   - V2Get🛰️ 2026-12-28 21:59
   - 'V2Get🛰️ 2026-12-28 21:59 #2'
@@ -2605,9 +2607,6 @@ proxy-groups:
   - V2Get🛰️ 2026-11-07 03:57
   - V2Get🛰️ 2026-11-05 22:56
   - V2Get🛰️ 2026-11-05 11:46
-  - V2Get🛰️ 2026-11-05 02:01
-  - V2Get🛰️ 2026-11-04 09:55
-  - V2Get🛰️ 2026-10-29 17:51
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
