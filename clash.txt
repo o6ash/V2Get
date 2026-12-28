@@ -469,6 +469,69 @@ proxies:
   client-fingerprint: chrome
   alpn:
   - h2
+- name: V2Get🛰️ 2026-12-28 18:00
+  type: vless
+  server: 185.117.0.135
+  port: 8080
+  uuid: bb61232f-1a83-416d-a4ff-7840d71198e6
+  udp: true
+  network: tcp
+  tls: true
+  servername: g.co
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: alvfuelEF32F-QY7TfRGpCUUxzY-WiZetB_Kz9ABDhU
+    short-id: b8b36d4f18
+- name: V2Get🛰️ 2026-12-28 17:59
+  type: vless
+  server: 172.67.74.177
+  port: 8443
+  uuid: 9955847f-fa71-4179-8123-1a30c275f51a
+  udp: true
+  network: ws
+  tls: true
+  servername: uk.safebridge.ir
+  client-fingerprint: random
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /
+    headers:
+      Host: uk.safebridge.ir
+- name: V2Get🛰️ 2026-12-28 17:30
+  type: vless
+  server: game.celvixo.ir
+  port: 2087
+  uuid: 1f184094-39bc-4bd6-f52b-eaba27c4f7ec
+  udp: true
+  network: ws
+  skip-cert-verify: true
+  ws-opts:
+    path: /
+    headers:
+      Host: cp.xelzano.ir
+- name: V2Get🛰️ 2026-12-28 17:15
+  type: trojan
+  server: 2a06
+  port: 443
+  password: SvCfTrojanbcdd0a945ddc
+  udp: true
+  sni: proxy.csctvawtfagent.com
+  alpn:
+  - http/1.1
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /trojan-cf
+    headers:
+      Host: proxy.csctvawtfagent.com
+- name: 'V2Get🛰️ 2026-12-28 17:15 #2'
+  type: ss
+  server: 3.67.180.109
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
 - name: V2Get🛰️ 2026-12-28 17:01
   type: ss
   server: octpus.qavmuk.ir
@@ -1367,13 +1430,6 @@ proxies:
   password: 1a1LrEpZrWRz+/ShNhftz7IQlMJQO3ISU5ysxWPageg=
   udp: true
 - name: 'V2Get🛰️ 2026-12-28 14:00 #9'
-  type: ss
-  server: 3.67.180.109
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 'V2Get🛰️ 2026-12-28 14:00 #10'
   type: vless
   server: zhenti.zalize.com
   port: 443
@@ -2132,84 +2188,41 @@ proxies:
   reality-opts:
     public-key: rK1-GO3M7h-87QfV7vTL8RrlyAH9YJbYQgAx-czi-gs
     short-id: 4cc13b9ea2272f0e
-- name: V2Get🛰️ 2026-12-28 10:59
-  type: vless
-  server: 83.168.124.21
-  port: 443
-  uuid: 9cfb9531-936a-4b4d-815f-fe56d777d621
+- name: V2Get🛰️ 2026-12-28 06:59
+  type: vmess
+  server: 66.185.30.186
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   network: tcp
-  flow: xtls-rprx-vision
   tls: true
-  servername: pl.syserv1.net
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: IYvnJ6R6tVMVRUUMO5FS0WdtZGKoozagUq8ddkK07x8
-    short-id: f852bc42b7ad6bce
-- name: 'V2Get🛰️ 2026-12-28 10:59 #2'
-  type: ss
-  server: 38.107.226.241
-  port: 2375
-  cipher: aes-256-gcm
-  password: faBAoD54k87UJG7
-  udp: true
-- name: V2Get🛰️ 2026-12-28 10:57
-  type: vless
-  server: 135.126.21.111
-  port: 443
-  uuid: f2493dae-f175-4f78-8fcb-17b11f0c5113
-  udp: true
-  network: grpc
-  tls: true
-  servername: ger02.deflink.net
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: DGQl3M7_WbAo-fZh5S9PxPwnc2qTz9O0To2PTX0WRlw
-    short-id: 7313dd580ee6969c
-  grpc-opts:
-    grpc-service-name: grpc-tunnel
-- name: 'V2Get🛰️ 2026-12-28 10:57 #2'
-  type: vless
-  server: 144.31.175.112
-  port: 8443
-  uuid: 2b0d507b-34d0-456b-8de4-3a1eb314feb0
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+- name: V2Get🛰️ 2026-12-27 23:17
+  type: vmess
+  server: 66.154.101.91
+  port: 2083
+  uuid: e0b310f1-df35-4b2a-8953-0e49e661ecb8
+  alterId: 0
+  cipher: auto
   udp: true
   network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: wetdreams.io
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: Z4VYalGPjPEkGCGZw6t0DU22wkZkiIKHV1IKspSVpgg
-    short-id: 742ecbdec3b2ee43
-- name: 'V2Get🛰️ 2026-12-28 10:57 #3'
+- name: V2Get🛰️ 2026-12-27 20:14
   type: vless
-  server: 135.126.18.82
+  server: 34.255.236.200
   port: 443
-  uuid: 316aa74c-4a28-43e7-a72f-4c8909df0936
+  uuid: 8ebb90ec-bc3e-4a67-b230-040cb9fd2229
   udp: true
-  network: tcp
-  flow: xtls-rprx-vision
+  network: ws
   tls: true
-  servername: fr.static-s3.org
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: J6mIdFX4vQDp7UrqzuqaiIkiWu8MGFI1cgM7URcf50E
-    short-id: e0ac34bb304ec6e5
-- name: 'V2Get🛰️ 2026-12-28 10:57 #4'
-  type: ss
-  server: 139.162.146.220
-  port: 8443
-  cipher: xchacha20-ietf-poly1305
-  password: kprorinhxfk5isqr
-  udp: true
-- name: 'V2Get🛰️ 2026-12-28 10:57 #5'
-  type: ss
-  server: 139.162.146.220
-  port: 443
-  cipher: xchacha20-ietf-poly1305
-  password: kprorinhxfk5isqr
-  udp: true
+  servername: aws23-5f99.ir-learn.com
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -2251,6 +2264,11 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-27 21:56 #3'
   - V2Get🛰️ 2026-12-24 01:30
   - 'V2Get🛰️ 2026-12-24 01:30 #2'
+  - V2Get🛰️ 2026-12-28 18:00
+  - V2Get🛰️ 2026-12-28 17:59
+  - V2Get🛰️ 2026-12-28 17:30
+  - V2Get🛰️ 2026-12-28 17:15
+  - 'V2Get🛰️ 2026-12-28 17:15 #2'
   - V2Get🛰️ 2026-12-28 17:01
   - 'V2Get🛰️ 2026-12-28 17:01 #2'
   - V2Get🛰️ 2026-12-28 17:00
@@ -2335,7 +2353,6 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-28 14:00 #7'
   - 'V2Get🛰️ 2026-12-28 14:00 #8'
   - 'V2Get🛰️ 2026-12-28 14:00 #9'
-  - 'V2Get🛰️ 2026-12-28 14:00 #10'
   - V2Get🛰️ 2026-12-28 13:46
   - 'V2Get🛰️ 2026-12-28 13:46 #2'
   - 'V2Get🛰️ 2026-12-28 13:46 #3'
@@ -2404,13 +2421,9 @@ proxy-groups:
   - V2Get🛰️ 2026-12-28 11:00
   - 'V2Get🛰️ 2026-12-28 11:00 #2'
   - 'V2Get🛰️ 2026-12-28 11:00 #3'
-  - V2Get🛰️ 2026-12-28 10:59
-  - 'V2Get🛰️ 2026-12-28 10:59 #2'
-  - V2Get🛰️ 2026-12-28 10:57
-  - 'V2Get🛰️ 2026-12-28 10:57 #2'
-  - 'V2Get🛰️ 2026-12-28 10:57 #3'
-  - 'V2Get🛰️ 2026-12-28 10:57 #4'
-  - 'V2Get🛰️ 2026-12-28 10:57 #5'
+  - V2Get🛰️ 2026-12-28 06:59
+  - V2Get🛰️ 2026-12-27 23:17
+  - V2Get🛰️ 2026-12-27 20:14
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2452,6 +2465,11 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-27 21:56 #3'
   - V2Get🛰️ 2026-12-24 01:30
   - 'V2Get🛰️ 2026-12-24 01:30 #2'
+  - V2Get🛰️ 2026-12-28 18:00
+  - V2Get🛰️ 2026-12-28 17:59
+  - V2Get🛰️ 2026-12-28 17:30
+  - V2Get🛰️ 2026-12-28 17:15
+  - 'V2Get🛰️ 2026-12-28 17:15 #2'
   - V2Get🛰️ 2026-12-28 17:01
   - 'V2Get🛰️ 2026-12-28 17:01 #2'
   - V2Get🛰️ 2026-12-28 17:00
@@ -2536,7 +2554,6 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-28 14:00 #7'
   - 'V2Get🛰️ 2026-12-28 14:00 #8'
   - 'V2Get🛰️ 2026-12-28 14:00 #9'
-  - 'V2Get🛰️ 2026-12-28 14:00 #10'
   - V2Get🛰️ 2026-12-28 13:46
   - 'V2Get🛰️ 2026-12-28 13:46 #2'
   - 'V2Get🛰️ 2026-12-28 13:46 #3'
@@ -2605,13 +2622,9 @@ proxy-groups:
   - V2Get🛰️ 2026-12-28 11:00
   - 'V2Get🛰️ 2026-12-28 11:00 #2'
   - 'V2Get🛰️ 2026-12-28 11:00 #3'
-  - V2Get🛰️ 2026-12-28 10:59
-  - 'V2Get🛰️ 2026-12-28 10:59 #2'
-  - V2Get🛰️ 2026-12-28 10:57
-  - 'V2Get🛰️ 2026-12-28 10:57 #2'
-  - 'V2Get🛰️ 2026-12-28 10:57 #3'
-  - 'V2Get🛰️ 2026-12-28 10:57 #4'
-  - 'V2Get🛰️ 2026-12-28 10:57 #5'
+  - V2Get🛰️ 2026-12-28 06:59
+  - V2Get🛰️ 2026-12-27 23:17
+  - V2Get🛰️ 2026-12-27 20:14
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
