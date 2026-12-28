@@ -333,6 +333,20 @@ proxies:
   skip-cert-verify: true
 - name: V2Get🛰️ 2026-12-28 11:00
   type: vless
+  server: 85.192.31.110
+  port: 11443
+  uuid: 05522c21-2c05-47eb-824c-75aaa8f2b718
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: library.noralvio.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 7DOi-_7P7m5erGRiVxongHUSDAUh8cV5xTRJEzWMSX0
+    short-id: c51cb1633e08f229
+- name: 'V2Get🛰️ 2026-12-28 11:00 #2'
+  type: vless
   server: 201.58.153.66
   port: 2095
   uuid: 62042f4d-edda-48f7-9988-6e4e99c2ee2b
@@ -1556,19 +1570,6 @@ proxies:
   - http/1.1
   ws-opts:
     path: /Cpanel/Api/Logs/key=m2tf7i63ju60i14jva3f8c2eofa3481j2ai7gpwxx3dihnqrvli1xyrqx181g4u8
-- name: V2Get🛰️ 2026-12-24 14:43
-  type: vless
-  server: 172.99.190.209
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -1600,6 +1601,7 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-28 00:57 #22'
   - V2Get🛰️ 2026-12-27 21:56
   - V2Get🛰️ 2026-12-28 11:00
+  - 'V2Get🛰️ 2026-12-28 11:00 #2'
   - V2Get🛰️ 2026-12-28 10:57
   - 'V2Get🛰️ 2026-12-28 10:57 #2'
   - 'V2Get🛰️ 2026-12-28 10:57 #3'
@@ -1695,7 +1697,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-26 22:53
   - V2Get🛰️ 2026-12-26 12:43
   - V2Get🛰️ 2026-12-25 21:13
-  - V2Get🛰️ 2026-12-24 14:43
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -1727,6 +1728,7 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-28 00:57 #22'
   - V2Get🛰️ 2026-12-27 21:56
   - V2Get🛰️ 2026-12-28 11:00
+  - 'V2Get🛰️ 2026-12-28 11:00 #2'
   - V2Get🛰️ 2026-12-28 10:57
   - 'V2Get🛰️ 2026-12-28 10:57 #2'
   - 'V2Get🛰️ 2026-12-28 10:57 #3'
@@ -1822,7 +1824,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-26 22:53
   - V2Get🛰️ 2026-12-26 12:43
   - V2Get🛰️ 2026-12-25 21:13
-  - V2Get🛰️ 2026-12-24 14:43
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
