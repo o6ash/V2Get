@@ -1521,20 +1521,22 @@ proxies:
     path: /
     headers:
       Host: play.google.com
-- name: V2Get🛰️ 2026-12-27 23:16
+- name: V2Get🛰️ 2026-12-28 00:01
   type: vless
-  server: 85d7c15fb5b2.xorvia.ir
+  server: 188.114.97.6
   port: 443
-  uuid: 194ae8b9-0426-43ac-9bd5-6da9ea92857c
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
-  network: tcp
-  flow: xtls-rprx-vision
+  network: ws
   tls: true
-  servername: static.214.145.90.157.clients.your-server.de
+  servername: xx.jimobenpao.com
   client-fingerprint: chrome
   alpn:
-  - h2
   - http/1.1
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -1661,7 +1663,7 @@ proxy-groups:
   - V2Get🛰️ 2026-12-28 01:45
   - 'V2Get🛰️ 2026-12-28 01:45 #2'
   - 'V2Get🛰️ 2026-12-28 01:45 #3'
-  - V2Get🛰️ 2026-12-27 23:16
+  - V2Get🛰️ 2026-12-28 00:01
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -1788,7 +1790,7 @@ proxy-groups:
   - V2Get🛰️ 2026-12-28 01:45
   - 'V2Get🛰️ 2026-12-28 01:45 #2'
   - 'V2Get🛰️ 2026-12-28 01:45 #3'
-  - V2Get🛰️ 2026-12-27 23:16
+  - V2Get🛰️ 2026-12-28 00:01
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
