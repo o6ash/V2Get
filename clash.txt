@@ -113,6 +113,27 @@ proxies:
   alpn:
   - h2
 - name: V2Get🛰️ 2026-12-29 00:02
+  type: ss
+  server: 35.176.243.183
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+  udp: true
+- name: 'V2Get🛰️ 2026-12-29 00:02 #2'
+  type: ss
+  server: 15.188.246.76
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  udp: true
+- name: 'V2Get🛰️ 2026-12-29 00:02 #3'
+  type: ss
+  server: 43.114.183.144
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
+  udp: true
+- name: 'V2Get🛰️ 2026-12-29 00:02 #4'
   type: vless
   server: user.samesung.tr
   port: 8080
@@ -120,7 +141,7 @@ proxies:
   udp: true
   network: tcp
   skip-cert-verify: true
-- name: 'V2Get🛰️ 2026-12-29 00:02 #2'
+- name: 'V2Get🛰️ 2026-12-29 00:02 #5'
   type: vless
   server: all.samesung.tr
   port: 8080
@@ -2049,34 +2070,6 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-- name: V2Get🛰️ 2026-10-27 10:54
-  type: vless
-  server: 15.204.97.216
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: fuck.rkn
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-- name: V2Get🛰️ 2026-10-27 07:24
-  type: ss
-  server: 82.38.31.220
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: V2Get🛰️ 2026-10-27 07:09
-  type: ss
-  server: 82.38.31.157
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -2093,6 +2086,9 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-24 01:30 #2'
   - V2Get🛰️ 2026-12-29 00:02
   - 'V2Get🛰️ 2026-12-29 00:02 #2'
+  - 'V2Get🛰️ 2026-12-29 00:02 #3'
+  - 'V2Get🛰️ 2026-12-29 00:02 #4'
+  - 'V2Get🛰️ 2026-12-29 00:02 #5'
   - V2Get🛰️ 2026-12-29 00:01
   - 'V2Get🛰️ 2026-12-29 00:01 #2'
   - 'V2Get🛰️ 2026-12-29 00:01 #3'
@@ -2279,9 +2275,6 @@ proxy-groups:
   - V2Get🛰️ 2026-10-27 17:13
   - 'V2Get🛰️ 2026-10-27 17:13 #2'
   - V2Get🛰️ 2026-10-27 17:12
-  - V2Get🛰️ 2026-10-27 10:54
-  - V2Get🛰️ 2026-10-27 07:24
-  - V2Get🛰️ 2026-10-27 07:09
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2298,6 +2291,9 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-24 01:30 #2'
   - V2Get🛰️ 2026-12-29 00:02
   - 'V2Get🛰️ 2026-12-29 00:02 #2'
+  - 'V2Get🛰️ 2026-12-29 00:02 #3'
+  - 'V2Get🛰️ 2026-12-29 00:02 #4'
+  - 'V2Get🛰️ 2026-12-29 00:02 #5'
   - V2Get🛰️ 2026-12-29 00:01
   - 'V2Get🛰️ 2026-12-29 00:01 #2'
   - 'V2Get🛰️ 2026-12-29 00:01 #3'
@@ -2484,9 +2480,6 @@ proxy-groups:
   - V2Get🛰️ 2026-10-27 17:13
   - 'V2Get🛰️ 2026-10-27 17:13 #2'
   - V2Get🛰️ 2026-10-27 17:12
-  - V2Get🛰️ 2026-10-27 10:54
-  - V2Get🛰️ 2026-10-27 07:24
-  - V2Get🛰️ 2026-10-27 07:09
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
