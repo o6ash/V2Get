@@ -1739,6 +1739,20 @@ proxies:
   - http/1.1
   ws-opts:
     path: /Cpanel/Api/Logs/key=t3btdn8ivej77va5rf87uvm7zrp8vs5k42tdprssm14wd0qv7uvfanc21pkcc17m
+- name: V2Get🛰️ 2026-12-28 11:01
+  type: vless
+  server: 89.125.124.254
+  port: 443
+  uuid: 8e8aed49-cd8c-4673-9673-28f274a1f861
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: uk.vitform.com.ru
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: eDY1YyoxhNWwBG3upVuAGL0XbaJTrRId_ZVktZDDfT4
+    short-id: a1b2c3d4e5f6
 - name: V2Get🛰️ 2026-12-28 10:16
   type: vless
   server: 143.246.210.242
@@ -2089,43 +2103,27 @@ proxies:
   reality-opts:
     public-key: 3RUgfhmxVJRfeVCXTaS2wsCR1mkAQoMUP_2_rXktYX4
     short-id: 9f3c71a2b8d4e5f6
-- name: V2Get🛰️ 2026-12-16 10:26
+- name: V2Get🛰️ 2026-12-11 18:39
   type: vless
-  server: 158.173.196.71
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  server: 188.114.99.137
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   udp: true
-  network: tcp
-  flow: xtls-rprx-vision
+  network: ws
   tls: true
-  servername: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: V2Get🛰️ 2026-12-12 08:08
-  type: vless
-  server: 179.254.166.3
-  port: 443
-  uuid: 1c8a8bf6-f6a6-40a4-a573-4db5010b2bd2
+  servername: site.check-looks.space
+  client-fingerprint: edge
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: V2Get🛰️ 2026-11-04 19:41
+  type: ss
+  server: 149.40.57.134
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  network: grpc
-  tls: true
-  servername: graphregion.cleanfoodshop.org
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-- name: V2Get🛰️ 2026-12-10 16:15
-  type: vless
-  server: 143.246.202.102
-  port: 8010
-  uuid: 43875cea-4940-4e9c-8362-b3858171968f
-  udp: true
-  network: xhttp
-  tls: true
-  servername: ch2.skskks.top
-  client-fingerprint: chrome
-  alpn:
-  - h2
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -2290,6 +2288,7 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-28 12:44 #3'
   - 'V2Get🛰️ 2026-12-28 12:44 #4'
   - V2Get🛰️ 2026-12-28 12:00
+  - V2Get🛰️ 2026-12-28 11:01
   - V2Get🛰️ 2026-12-28 10:16
   - V2Get🛰️ 2026-12-28 10:01
   - 'V2Get🛰️ 2026-12-28 10:01 #2'
@@ -2324,9 +2323,8 @@ proxy-groups:
   - V2Get🛰️ 2026-12-18 15:43
   - V2Get🛰️ 2026-12-18 13:44
   - V2Get🛰️ 2026-12-18 12:59
-  - V2Get🛰️ 2026-12-16 10:26
-  - V2Get🛰️ 2026-12-12 08:08
-  - V2Get🛰️ 2026-12-10 16:15
+  - V2Get🛰️ 2026-12-11 18:39
+  - V2Get🛰️ 2026-11-04 19:41
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2491,6 +2489,7 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-28 12:44 #3'
   - 'V2Get🛰️ 2026-12-28 12:44 #4'
   - V2Get🛰️ 2026-12-28 12:00
+  - V2Get🛰️ 2026-12-28 11:01
   - V2Get🛰️ 2026-12-28 10:16
   - V2Get🛰️ 2026-12-28 10:01
   - 'V2Get🛰️ 2026-12-28 10:01 #2'
@@ -2525,9 +2524,8 @@ proxy-groups:
   - V2Get🛰️ 2026-12-18 15:43
   - V2Get🛰️ 2026-12-18 13:44
   - V2Get🛰️ 2026-12-18 12:59
-  - V2Get🛰️ 2026-12-16 10:26
-  - V2Get🛰️ 2026-12-12 08:08
-  - V2Get🛰️ 2026-12-10 16:15
+  - V2Get🛰️ 2026-12-11 18:39
+  - V2Get🛰️ 2026-11-04 19:41
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
