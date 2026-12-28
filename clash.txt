@@ -469,6 +469,22 @@ proxies:
   client-fingerprint: chrome
   alpn:
   - h2
+- name: V2Get🛰️ 2026-12-28 16:01
+  type: vless
+  server: profil.awexai.ir
+  port: 443
+  uuid: aa3e776b-970e-af07-af03-b25e81d22ba2
+  udp: true
+  network: ws
+  tls: true
+  servername: profil.awexai.ir
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /ch
+    headers:
+      Host: profil.awexai.ir
 - name: V2Get🛰️ 2026-12-28 16:00
   type: ss
   server: 79.127.184.113
@@ -2175,13 +2191,6 @@ proxies:
   client-fingerprint: chrome
   alpn:
   - h2
-- name: V2Get🛰️ 2026-12-27 18:54
-  type: ss
-  server: 57.129.130.176
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -2223,6 +2232,7 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-27 21:56 #3'
   - V2Get🛰️ 2026-12-24 01:30
   - 'V2Get🛰️ 2026-12-24 01:30 #2'
+  - V2Get🛰️ 2026-12-28 16:01
   - V2Get🛰️ 2026-12-28 16:00
   - V2Get🛰️ 2026-12-28 15:59
   - 'V2Get🛰️ 2026-12-28 15:59 #2'
@@ -2382,7 +2392,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-28 05:21
   - V2Get🛰️ 2026-12-27 23:29
   - V2Get🛰️ 2026-12-27 23:01
-  - V2Get🛰️ 2026-12-27 18:54
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2424,6 +2433,7 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-27 21:56 #3'
   - V2Get🛰️ 2026-12-24 01:30
   - 'V2Get🛰️ 2026-12-24 01:30 #2'
+  - V2Get🛰️ 2026-12-28 16:01
   - V2Get🛰️ 2026-12-28 16:00
   - V2Get🛰️ 2026-12-28 15:59
   - 'V2Get🛰️ 2026-12-28 15:59 #2'
@@ -2583,7 +2593,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-28 05:21
   - V2Get🛰️ 2026-12-27 23:29
   - V2Get🛰️ 2026-12-27 23:01
-  - V2Get🛰️ 2026-12-27 18:54
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
