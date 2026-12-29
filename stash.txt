@@ -1013,6 +1013,24 @@ proxies:
   reality-opts:
     public-key: PjR-SM4fOm2fY4mTqWoqZDRyxontvpailM0gBqUxlUQ
     short-id: e8f4426268c05621
+- name: V2Get🛰️ 2026-12-29 02:00
+  type: vless
+  server: 162.159.147.77
+  port: 443
+  uuid: adfbb4be-575a-4bd9-b245-d5861c722052
+  udp: true
+  network: ws
+  tls: true
+  servername: ai.filibo.info
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  - h2
+  - h3
+  ws-opts:
+    path: /asonet
+    headers:
+      Host: ai.filibo.info
 - name: V2Get🛰️ 2026-12-28 12:14
   type: vless
   server: 48.102.40.143
@@ -1099,20 +1117,6 @@ proxies:
   tls: true
   servername: de11.hagrid-connected.com
   client-fingerprint: firefox
-- name: V2Get🛰️ 2026-12-18 15:43
-  type: vless
-  server: 179.253.160.51
-  port: 8443
-  uuid: 5cddd303-5908-4838-b90f-edc5044ff969
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: nl20.zelviroi.org
-  client-fingerprint: edge
-  reality-opts:
-    public-key: ilbq6Njk7yI7eFVcESkLcZoO3XGoalnQpDXY1AjYekE
-    short-id: d81829213f791f06
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -1203,6 +1207,7 @@ proxy-groups:
   - V2Get🛰️ 2026-12-29 10:15
   - 'V2Get🛰️ 2026-12-29 10:15 #2'
   - 'V2Get🛰️ 2026-12-29 10:15 #3'
+  - V2Get🛰️ 2026-12-29 02:00
   - V2Get🛰️ 2026-12-28 12:14
   - V2Get🛰️ 2026-12-28 12:00
   - V2Get🛰️ 2026-12-28 09:45
@@ -1210,7 +1215,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-25 00:50
   - V2Get🛰️ 2026-12-23 23:59
   - V2Get🛰️ 2026-12-21 20:14
-  - V2Get🛰️ 2026-12-18 15:43
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -1301,6 +1305,7 @@ proxy-groups:
   - V2Get🛰️ 2026-12-29 10:15
   - 'V2Get🛰️ 2026-12-29 10:15 #2'
   - 'V2Get🛰️ 2026-12-29 10:15 #3'
+  - V2Get🛰️ 2026-12-29 02:00
   - V2Get🛰️ 2026-12-28 12:14
   - V2Get🛰️ 2026-12-28 12:00
   - V2Get🛰️ 2026-12-28 09:45
@@ -1308,7 +1313,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-25 00:50
   - V2Get🛰️ 2026-12-23 23:59
   - V2Get🛰️ 2026-12-21 20:14
-  - V2Get🛰️ 2026-12-18 15:43
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
