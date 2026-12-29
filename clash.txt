@@ -180,6 +180,14 @@ proxies:
   - h2
 - name: V2Get🛰️ 2026-12-29 21:07
   type: vless
+  server: 172.65.126.90
+  port: 22
+  uuid: 03f8db74-0e97-40c3-b375-a1445ecadd46
+  udp: true
+  network: tcp
+  skip-cert-verify: true
+- name: 'V2Get🛰️ 2026-12-29 21:07 #2'
+  type: vless
   server: 62.238.75.102
   port: 443
   uuid: 03f8db74-0e97-40c3-b375-a1445ecadd46
@@ -189,21 +197,21 @@ proxies:
   tls: true
   servername: static.163.176.109.65.clients.your-server.de
   client-fingerprint: chrome
-- name: 'V2Get🛰️ 2026-12-29 21:07 #2'
+- name: 'V2Get🛰️ 2026-12-29 21:07 #3'
   type: ss
   server: 18.130.227.64
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
   udp: true
-- name: 'V2Get🛰️ 2026-12-29 21:07 #3'
+- name: 'V2Get🛰️ 2026-12-29 21:07 #4'
   type: ss
   server: 8.211.125.42
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
   udp: true
-- name: 'V2Get🛰️ 2026-12-29 21:07 #4'
+- name: 'V2Get🛰️ 2026-12-29 21:07 #5'
   type: ss
   server: 35.179.128.230
   port: 443
@@ -2219,14 +2227,6 @@ proxies:
     path: /assignment
     headers:
       Host: www.multiplydose.com
-- name: V2Get🛰️ 2026-12-19 21:13
-  type: trojan
-  server: tyy129.magiclampcloud.com
-  port: 59443
-  password: 35d0b407d742f02e3aceaa9c28f60e15
-  udp: true
-  sni: tyy129.magiclampcloud.com
-  skip-cert-verify: true
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -2251,6 +2251,7 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-29 21:07 #2'
   - 'V2Get🛰️ 2026-12-29 21:07 #3'
   - 'V2Get🛰️ 2026-12-29 21:07 #4'
+  - 'V2Get🛰️ 2026-12-29 21:07 #5'
   - V2Get🛰️ 2026-12-29 21:02
   - 'V2Get🛰️ 2026-12-29 21:02 #2'
   - 'V2Get🛰️ 2026-12-29 21:02 #3'
@@ -2432,7 +2433,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-24 20:29
   - V2Get🛰️ 2026-12-23 20:16
   - V2Get🛰️ 2026-12-20 10:59
-  - V2Get🛰️ 2026-12-19 21:13
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2457,6 +2457,7 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-29 21:07 #2'
   - 'V2Get🛰️ 2026-12-29 21:07 #3'
   - 'V2Get🛰️ 2026-12-29 21:07 #4'
+  - 'V2Get🛰️ 2026-12-29 21:07 #5'
   - V2Get🛰️ 2026-12-29 21:02
   - 'V2Get🛰️ 2026-12-29 21:02 #2'
   - 'V2Get🛰️ 2026-12-29 21:02 #3'
@@ -2638,7 +2639,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-24 20:29
   - V2Get🛰️ 2026-12-23 20:16
   - V2Get🛰️ 2026-12-20 10:59
-  - V2Get🛰️ 2026-12-19 21:13
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
