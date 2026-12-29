@@ -1072,6 +1072,22 @@ proxies:
   tls: true
   servername: v5p.sabermusic.ir
   client-fingerprint: chrome
+- name: V2Get🛰️ 2026-12-28 00:29
+  type: vmess
+  server: 188.114.97.6
+  port: 443
+  uuid: e70a5b70-f63c-4450-af8b-94990cdf80c0
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  tls: true
+  servername: www.gptcloudai.com
+  skip-cert-verify: true
+  ws-opts:
+    path: /truth
+    headers:
+      Host: www.gptcloudai.com
 - name: V2Get🛰️ 2026-12-27 20:14
   type: vless
   server: 34.255.236.200
@@ -1156,20 +1172,6 @@ proxies:
   - http/1.1
   ws-opts:
     path: /Cpanel/Api/Logs/key=82588yow2evvxufkicgqw2jt2rylkrayw6d8rfn0nec8vl2vorhvhktq750adlqf
-- name: V2Get🛰️ 2026-12-18 15:43
-  type: vless
-  server: 179.253.160.51
-  port: 8443
-  uuid: 5cddd303-5908-4838-b90f-edc5044ff969
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: nl20.zelviroi.org
-  client-fingerprint: edge
-  reality-opts:
-    public-key: ilbq6Njk7yI7eFVcESkLcZoO3XGoalnQpDXY1AjYekE
-    short-id: d81829213f791f06
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -1268,13 +1270,13 @@ proxy-groups:
   - V2Get🛰️ 2026-12-28 08:14
   - V2Get🛰️ 2026-12-28 05:21
   - V2Get🛰️ 2026-12-28 01:14
+  - V2Get🛰️ 2026-12-28 00:29
   - V2Get🛰️ 2026-12-27 20:14
   - V2Get🛰️ 2026-12-27 11:05
   - V2Get🛰️ 2026-12-25 20:43
   - V2Get🛰️ 2026-12-24 12:29
   - V2Get🛰️ 2026-12-24 12:14
   - V2Get🛰️ 2026-12-23 20:16
-  - V2Get🛰️ 2026-12-18 15:43
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -1373,13 +1375,13 @@ proxy-groups:
   - V2Get🛰️ 2026-12-28 08:14
   - V2Get🛰️ 2026-12-28 05:21
   - V2Get🛰️ 2026-12-28 01:14
+  - V2Get🛰️ 2026-12-28 00:29
   - V2Get🛰️ 2026-12-27 20:14
   - V2Get🛰️ 2026-12-27 11:05
   - V2Get🛰️ 2026-12-25 20:43
   - V2Get🛰️ 2026-12-24 12:29
   - V2Get🛰️ 2026-12-24 12:14
   - V2Get🛰️ 2026-12-23 20:16
-  - V2Get🛰️ 2026-12-18 15:43
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
