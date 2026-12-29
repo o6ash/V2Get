@@ -28,6 +28,22 @@ proxies:
   udp: true
   network: tcp
   skip-cert-verify: true
+- name: V2Get🛰️ 2026-12-30 00:07
+  type: vless
+  server: f96eb7fd66d4.salzivo.ir
+  port: 5549
+  uuid: da0aefed-1166-4013-b855-8f3ff16729ca
+  udp: true
+  network: tcp
+  skip-cert-verify: true
+- name: 'V2Get🛰️ 2026-12-30 00:07 #2'
+  type: vless
+  server: f96eb7fd66d4.salzivo.ir
+  port: 5549
+  uuid: 1e475b26-16d7-4013-85b2-de3c2da4f35e
+  udp: true
+  network: tcp
+  skip-cert-verify: true
 - name: V2Get🛰️ 2026-12-30 00:02
   type: vless
   server: 51.158.203.6
@@ -1189,34 +1205,6 @@ proxies:
   - http/1.1
   ws-opts:
     path: /Cpanel/Api/Logs/key=sizj2d94osy1kus5vapiph9bfy63clwxsri3zj23dsowmruep9scpmv2qeuofikw
-- name: V2Get🛰️ 2026-12-18 15:43
-  type: vless
-  server: 179.253.160.51
-  port: 8443
-  uuid: 5cddd303-5908-4838-b90f-edc5044ff969
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: nl20.zelviroi.org
-  client-fingerprint: edge
-  reality-opts:
-    public-key: ilbq6Njk7yI7eFVcESkLcZoO3XGoalnQpDXY1AjYekE
-    short-id: d81829213f791f06
-- name: V2Get🛰️ 2026-12-15 14:09
-  type: vless
-  server: 48.102.167.68
-  port: 443
-  uuid: 9f6cb107-93db-4b1a-baf8-8b557d9f0921
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: www.asus.com
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: JU4raPtQVSMnDE7qcak9XI4Eo4DHOfqtT8Gef43uQV8
-    short-id: b79e34c67850ba15
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -1225,6 +1213,8 @@ proxy-groups:
   - DIRECT
   - V2Get🛰️ 2026-12-29 19:06
   - V2Get🛰️ 2026-12-27 21:56
+  - V2Get🛰️ 2026-12-30 00:07
+  - 'V2Get🛰️ 2026-12-30 00:07 #2'
   - V2Get🛰️ 2026-12-30 00:02
   - 'V2Get🛰️ 2026-12-30 00:02 #2'
   - V2Get🛰️ 2026-12-30 00:01
@@ -1325,8 +1315,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-25 17:15
   - V2Get🛰️ 2026-12-25 00:13
   - V2Get🛰️ 2026-12-24 12:14
-  - V2Get🛰️ 2026-12-18 15:43
-  - V2Get🛰️ 2026-12-15 14:09
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -1335,6 +1323,8 @@ proxy-groups:
   proxies:
   - V2Get🛰️ 2026-12-29 19:06
   - V2Get🛰️ 2026-12-27 21:56
+  - V2Get🛰️ 2026-12-30 00:07
+  - 'V2Get🛰️ 2026-12-30 00:07 #2'
   - V2Get🛰️ 2026-12-30 00:02
   - 'V2Get🛰️ 2026-12-30 00:02 #2'
   - V2Get🛰️ 2026-12-30 00:01
@@ -1435,8 +1425,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-25 17:15
   - V2Get🛰️ 2026-12-25 00:13
   - V2Get🛰️ 2026-12-24 12:14
-  - V2Get🛰️ 2026-12-18 15:43
-  - V2Get🛰️ 2026-12-15 14:09
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
