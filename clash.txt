@@ -2249,13 +2249,18 @@ proxies:
   client-fingerprint: firefox
   alpn:
   - h2
-- name: V2Get🛰️ 2026-12-27 21:00
-  type: ss
-  server: 108.130.116.227
+- name: V2Get🛰️ 2026-12-27 23:45
+  type: vless
+  server: ipv44.zedmodeonfu.cyou
   port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: JT2I/ehYTjSdyuy6FCYeoGStYCLm9npTQhgTZnpOqRw=
+  uuid: 4abc0bd1-3eac-4715-b248-c77418a0c8a1
   udp: true
+  network: xhttp
+  tls: true
+  servername: grok.com
+  client-fingerprint: chrome
+  alpn:
+  - h2
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -2461,7 +2466,7 @@ proxy-groups:
   - V2Get🛰️ 2026-12-28 09:45
   - V2Get🛰️ 2026-12-28 05:21
   - V2Get🛰️ 2026-12-28 02:14
-  - V2Get🛰️ 2026-12-27 21:00
+  - V2Get🛰️ 2026-12-27 23:45
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2667,7 +2672,7 @@ proxy-groups:
   - V2Get🛰️ 2026-12-28 09:45
   - V2Get🛰️ 2026-12-28 05:21
   - V2Get🛰️ 2026-12-28 02:14
-  - V2Get🛰️ 2026-12-27 21:00
+  - V2Get🛰️ 2026-12-27 23:45
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
