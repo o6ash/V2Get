@@ -124,6 +124,19 @@ proxies:
   - h2
 - name: V2Get🛰️ 2026-12-29 16:06
   type: vless
+  server: copy_az_channel_faragate.web3.ndjp.net
+  port: 443
+  uuid: 73c92711-93a4-42cc-8407-a294ca4e4aaf
+  udp: true
+  network: xhttp
+  tls: true
+  servername: mongodb.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: SWC2DB9isx_I970FiPmw-NO-SGlt-2NfGoTadJ-v-TU
+    short-id: db
+- name: 'V2Get🛰️ 2026-12-29 16:06 #2'
+  type: vless
   server: ipfaast2.kingmna.com
   port: 443
   uuid: f391b71b-ce56-4cea-834b-5a88b1bc4b3d
@@ -2200,13 +2213,6 @@ proxies:
   reality-opts:
     public-key: IdqrygjwHBEMCOamBl7a504TVk6uMAtTRj0xLWcFcxY
     short-id: e3d38cee79d4f94c
-- name: V2Get🛰️ 2026-10-23 19:08
-  type: ss
-  server: 82.38.31.208
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -2223,6 +2229,7 @@ proxy-groups:
   - V2Get🛰️ 2026-12-24 01:30
   - 'V2Get🛰️ 2026-12-24 01:30 #2'
   - V2Get🛰️ 2026-12-29 16:06
+  - 'V2Get🛰️ 2026-12-29 16:06 #2'
   - V2Get🛰️ 2026-12-29 16:00
   - 'V2Get🛰️ 2026-12-29 16:00 #2'
   - V2Get🛰️ 2026-12-29 15:59
@@ -2412,7 +2419,6 @@ proxy-groups:
   - 'V2Get🛰️ 2026-10-25 17:24 #8'
   - V2Get🛰️ 2026-10-25 17:23
   - 'V2Get🛰️ 2026-10-25 17:23 #2'
-  - V2Get🛰️ 2026-10-23 19:08
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2429,6 +2435,7 @@ proxy-groups:
   - V2Get🛰️ 2026-12-24 01:30
   - 'V2Get🛰️ 2026-12-24 01:30 #2'
   - V2Get🛰️ 2026-12-29 16:06
+  - 'V2Get🛰️ 2026-12-29 16:06 #2'
   - V2Get🛰️ 2026-12-29 16:00
   - 'V2Get🛰️ 2026-12-29 16:00 #2'
   - V2Get🛰️ 2026-12-29 15:59
@@ -2618,7 +2625,6 @@ proxy-groups:
   - 'V2Get🛰️ 2026-10-25 17:24 #8'
   - V2Get🛰️ 2026-10-25 17:23
   - 'V2Get🛰️ 2026-10-25 17:23 #2'
-  - V2Get🛰️ 2026-10-23 19:08
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
