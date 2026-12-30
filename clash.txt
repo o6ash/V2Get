@@ -2110,6 +2110,18 @@ proxies:
   tls: true
   servername: v5p.sabermusic.ir
   client-fingerprint: chrome
+- name: V2Get🛰️ 2026-12-27 23:29
+  type: vless
+  server: ipv4.zedmodeonfu.cyou
+  port: 443
+  uuid: 4abc0bd1-3eac-4715-b248-c77418a0c8a1
+  udp: true
+  network: xhttp
+  tls: true
+  servername: grok.com
+  client-fingerprint: chrome
+  alpn:
+  - h2
 - name: V2Get🛰️ 2026-12-27 01:15
   type: ss
   server: 54.36.209.221
@@ -2117,30 +2129,18 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: rvwD6ST56X0IqCVxinkkz7
   udp: true
-- name: V2Get🛰️ 2026-12-23 23:59
+- name: V2Get🛰️ 2026-12-25 00:13
   type: vless
-  server: 188.114.97.6
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
   udp: true
   network: ws
-  tls: true
-  servername: site.check-looks.space
+  skip-cert-verify: true
   ws-opts:
-    path: /
+    path: /yay
     headers:
-      Host: site.check-looks.space
-- name: V2Get🛰️ 2026-12-21 20:14
-  type: vless
-  server: 194.77.69.247
-  port: 443
-  uuid: d3ef4b75-1bd6-4e0f-9c85-f30acd846006
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: de11.hagrid-connected.com
-  client-fingerprint: firefox
+      Host: d37bawnvqx75hf.cloudfront.net
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -2337,9 +2337,9 @@ proxy-groups:
   - V2Get🛰️ 2026-12-28 14:59
   - V2Get🛰️ 2026-12-28 13:29
   - V2Get🛰️ 2026-12-28 01:14
+  - V2Get🛰️ 2026-12-27 23:29
   - V2Get🛰️ 2026-12-27 01:15
-  - V2Get🛰️ 2026-12-23 23:59
-  - V2Get🛰️ 2026-12-21 20:14
+  - V2Get🛰️ 2026-12-25 00:13
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2536,9 +2536,9 @@ proxy-groups:
   - V2Get🛰️ 2026-12-28 14:59
   - V2Get🛰️ 2026-12-28 13:29
   - V2Get🛰️ 2026-12-28 01:14
+  - V2Get🛰️ 2026-12-27 23:29
   - V2Get🛰️ 2026-12-27 01:15
-  - V2Get🛰️ 2026-12-23 23:59
-  - V2Get🛰️ 2026-12-21 20:14
+  - V2Get🛰️ 2026-12-25 00:13
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
