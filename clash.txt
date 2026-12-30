@@ -1920,6 +1920,18 @@ proxies:
   udp: true
   sni: 43.200.1.210
   skip-cert-verify: true
+- name: V2Get🛰️ 2026-12-27 23:29
+  type: vless
+  server: ipv4.zedmodeonfu.cyou
+  port: 443
+  uuid: 4abc0bd1-3eac-4715-b248-c77418a0c8a1
+  udp: true
+  network: xhttp
+  tls: true
+  servername: grok.com
+  client-fingerprint: chrome
+  alpn:
+  - h2
 - name: V2Get🛰️ 2026-12-27 23:01
   type: vless
   server: kala.fortresshost.ir
@@ -2094,20 +2106,6 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: V2Get🛰️ 2026-12-25 13:33
-  type: vless
-  server: 3.96.230.43
-  port: 443
-  uuid: 01a020fd-22a3-4684-9022-3df41b6b17ef
-  udp: true
-  network: ws
-  tls: true
-  servername: aws93-89e0.ir-learn.com
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=tb3icqwbp0sb5edcfc6u6ggbsvq4hlzpfearwptb5u5gzjkzkvtc2qqd9ymsnftc
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -2289,6 +2287,7 @@ proxy-groups:
   - V2Get🛰️ 2026-12-28 12:00
   - 'V2Get🛰️ 2026-12-28 12:00 #2'
   - V2Get🛰️ 2026-12-28 05:20
+  - V2Get🛰️ 2026-12-27 23:29
   - V2Get🛰️ 2026-12-27 23:01
   - V2Get🛰️ 2026-12-27 20:45
   - V2Get🛰️ 2026-12-27 20:29
@@ -2302,7 +2301,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-25 20:43
   - 'V2Get🛰️ 2026-12-25 20:43 #2'
   - V2Get🛰️ 2026-12-25 16:58
-  - V2Get🛰️ 2026-12-25 13:33
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2484,6 +2482,7 @@ proxy-groups:
   - V2Get🛰️ 2026-12-28 12:00
   - 'V2Get🛰️ 2026-12-28 12:00 #2'
   - V2Get🛰️ 2026-12-28 05:20
+  - V2Get🛰️ 2026-12-27 23:29
   - V2Get🛰️ 2026-12-27 23:01
   - V2Get🛰️ 2026-12-27 20:45
   - V2Get🛰️ 2026-12-27 20:29
@@ -2497,7 +2496,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-25 20:43
   - 'V2Get🛰️ 2026-12-25 20:43 #2'
   - V2Get🛰️ 2026-12-25 16:58
-  - V2Get🛰️ 2026-12-25 13:33
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
