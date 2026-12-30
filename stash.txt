@@ -28,6 +28,20 @@ proxies:
   udp: true
   network: tcp
   skip-cert-verify: true
+- name: V2Get🛰️ 2026-12-30 18:12
+  type: vless
+  server: nivi-dvfb.gdhdds.workers.dev
+  port: 443
+  uuid: 4479a004-e8ea-45f4-b2a6-78d5e44101d3
+  udp: true
+  network: ws
+  tls: true
+  servername: nivi-dvfb.gdhdds.workers.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /stream/DEVCOP/78d5e44101d3/loc-0?ed=2048
+    headers:
+      Host: nivi-dvfb.gdhdds.workers.dev
 - name: V2Get🛰️ 2026-12-30 18:01
   type: vless
   server: tracknl.hobbybroken.com
@@ -1377,20 +1391,6 @@ proxies:
     path: /
     headers:
       Host: site.check-looks.space
-- name: V2Get🛰️ 2026-12-23 20:16
-  type: vless
-  server: aws20-a6b4.ir-learn.com
-  port: 443
-  uuid: 39934ef3-de9f-479f-870e-17a5bb1d6080
-  udp: true
-  network: ws
-  tls: true
-  servername: aws20-a6b4.ir-learn.com
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=82588yow2evvxufkicgqw2jt2rylkrayw6d8rfn0nec8vl2vorhvhktq750adlqf
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -1399,6 +1399,7 @@ proxy-groups:
   - DIRECT
   - V2Get🛰️ 2026-12-29 19:06
   - V2Get🛰️ 2026-12-27 21:56
+  - V2Get🛰️ 2026-12-30 18:12
   - V2Get🛰️ 2026-12-30 18:01
   - 'V2Get🛰️ 2026-12-30 18:01 #2'
   - 'V2Get🛰️ 2026-12-30 18:01 #3'
@@ -1503,7 +1504,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-24 13:29
   - V2Get🛰️ 2026-12-24 12:14
   - V2Get🛰️ 2026-12-23 23:59
-  - V2Get🛰️ 2026-12-23 20:16
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -1512,6 +1512,7 @@ proxy-groups:
   proxies:
   - V2Get🛰️ 2026-12-29 19:06
   - V2Get🛰️ 2026-12-27 21:56
+  - V2Get🛰️ 2026-12-30 18:12
   - V2Get🛰️ 2026-12-30 18:01
   - 'V2Get🛰️ 2026-12-30 18:01 #2'
   - 'V2Get🛰️ 2026-12-30 18:01 #3'
@@ -1616,7 +1617,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-24 13:29
   - V2Get🛰️ 2026-12-24 12:14
   - V2Get🛰️ 2026-12-23 23:59
-  - V2Get🛰️ 2026-12-23 20:16
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
