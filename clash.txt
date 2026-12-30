@@ -148,6 +148,20 @@ proxies:
   client-fingerprint: chrome
   alpn:
   - h2
+- name: V2Get🛰️ 2026-12-30 09:11
+  type: vless
+  server: ir-fi.topingr.ir
+  port: 42590
+  uuid: 064b368b-e587-4212-9776-edb0ed28ab0e
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: graphs.4cdn.de
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: sHH755E4na2PeMdoLjzfC-p3T2AJ743-9Jk3oh933QY
+    short-id: a4166b5aacc2f541
 - name: V2Get🛰️ 2026-12-30 09:10
   type: vless
   server: 167.82.66.22
@@ -2124,13 +2138,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: V2Get🛰️ 2026-12-22 10:52
-  type: ss
-  server: 23.154.136.13
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -2149,6 +2156,7 @@ proxy-groups:
   - V2Get🛰️ 2026-12-27 21:56
   - 'V2Get🛰️ 2026-12-27 21:56 #2'
   - 'V2Get🛰️ 2026-12-27 21:56 #3'
+  - V2Get🛰️ 2026-12-30 09:11
   - V2Get🛰️ 2026-12-30 09:10
   - 'V2Get🛰️ 2026-12-30 09:10 #2'
   - V2Get🛰️ 2026-12-30 09:00
@@ -2334,7 +2342,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-24 01:58
   - V2Get🛰️ 2026-12-23 20:15
   - V2Get🛰️ 2026-12-22 23:16
-  - V2Get🛰️ 2026-12-22 10:52
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2353,6 +2360,7 @@ proxy-groups:
   - V2Get🛰️ 2026-12-27 21:56
   - 'V2Get🛰️ 2026-12-27 21:56 #2'
   - 'V2Get🛰️ 2026-12-27 21:56 #3'
+  - V2Get🛰️ 2026-12-30 09:11
   - V2Get🛰️ 2026-12-30 09:10
   - 'V2Get🛰️ 2026-12-30 09:10 #2'
   - V2Get🛰️ 2026-12-30 09:00
@@ -2538,7 +2546,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-24 01:58
   - V2Get🛰️ 2026-12-23 20:15
   - V2Get🛰️ 2026-12-22 23:16
-  - V2Get🛰️ 2026-12-22 10:52
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
