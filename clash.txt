@@ -2047,15 +2047,22 @@ proxies:
   password: baBXuW0Z8T38K2Hk7a8LV5kVNX2Shpgqo5mUFJ3bFa4=
   udp: true
 - name: V2Get🛰️ 2026-12-29 11:46
+  type: vless
+  server: 1565446e5c.xorvia.ir
+  port: 443
+  uuid: da0aefed-1166-4020-b855-8f3ff16729ca
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: static.214.145.90.157.clients.your-server.de
+  client-fingerprint: chrome
+  alpn:
+  - h2
+  - http/1.1
+- name: 'V2Get🛰️ 2026-12-29 11:46 #2'
   type: ss
   server: 8.211.115.156
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-  udp: true
-- name: V2Get🛰️ 2026-12-29 10:16
-  type: ss
-  server: 43.114.183.144
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
@@ -2260,7 +2267,7 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-29 21:02 #3'
   - V2Get🛰️ 2026-12-29 21:01
   - V2Get🛰️ 2026-12-29 11:46
-  - V2Get🛰️ 2026-12-29 10:16
+  - 'V2Get🛰️ 2026-12-29 11:46 #2'
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2461,7 +2468,7 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-29 21:02 #3'
   - V2Get🛰️ 2026-12-29 21:01
   - V2Get🛰️ 2026-12-29 11:46
-  - V2Get🛰️ 2026-12-29 10:16
+  - 'V2Get🛰️ 2026-12-29 11:46 #2'
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
