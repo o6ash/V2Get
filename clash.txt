@@ -148,6 +148,30 @@ proxies:
   client-fingerprint: chrome
   alpn:
   - h2
+- name: V2Get🛰️ 2026-12-30 09:10
+  type: vless
+  server: 167.82.66.22
+  port: 443
+  uuid: 73f42640-7cc1-4018-9f62-fd50d3b6ac40
+  udp: true
+  network: xhttp
+  tls: true
+  servername: cdn.akamai.steamstatic.com
+  client-fingerprint: ios
+  alpn:
+  - h2
+- name: 'V2Get🛰️ 2026-12-30 09:10 #2'
+  type: vless
+  server: fastly2.mobilekiyani.ir
+  port: 443
+  uuid: 73f42640-7cc1-4018-9f62-fd50d3b6ac40
+  udp: true
+  network: xhttp
+  tls: true
+  servername: cdn.akamai.steamstatic.com
+  client-fingerprint: ios
+  alpn:
+  - h2
 - name: V2Get🛰️ 2026-12-30 09:00
   type: vless
   server: 185.154.193.137
@@ -2107,25 +2131,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: V2Get🛰️ 2026-12-22 04:07
-  type: vmess
-  server: 178.93.212.69
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-- name: V2Get🛰️ 2026-12-20 21:46
-  type: ss
-  server: 151.242.31.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -2144,6 +2149,8 @@ proxy-groups:
   - V2Get🛰️ 2026-12-27 21:56
   - 'V2Get🛰️ 2026-12-27 21:56 #2'
   - 'V2Get🛰️ 2026-12-27 21:56 #3'
+  - V2Get🛰️ 2026-12-30 09:10
+  - 'V2Get🛰️ 2026-12-30 09:10 #2'
   - V2Get🛰️ 2026-12-30 09:00
   - 'V2Get🛰️ 2026-12-30 09:00 #2'
   - 'V2Get🛰️ 2026-12-30 09:00 #3'
@@ -2328,8 +2335,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-23 20:15
   - V2Get🛰️ 2026-12-22 23:16
   - V2Get🛰️ 2026-12-22 10:52
-  - V2Get🛰️ 2026-12-22 04:07
-  - V2Get🛰️ 2026-12-20 21:46
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2348,6 +2353,8 @@ proxy-groups:
   - V2Get🛰️ 2026-12-27 21:56
   - 'V2Get🛰️ 2026-12-27 21:56 #2'
   - 'V2Get🛰️ 2026-12-27 21:56 #3'
+  - V2Get🛰️ 2026-12-30 09:10
+  - 'V2Get🛰️ 2026-12-30 09:10 #2'
   - V2Get🛰️ 2026-12-30 09:00
   - 'V2Get🛰️ 2026-12-30 09:00 #2'
   - 'V2Get🛰️ 2026-12-30 09:00 #3'
@@ -2532,8 +2539,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-23 20:15
   - V2Get🛰️ 2026-12-22 23:16
   - V2Get🛰️ 2026-12-22 10:52
-  - V2Get🛰️ 2026-12-22 04:07
-  - V2Get🛰️ 2026-12-20 21:46
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
