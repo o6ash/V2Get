@@ -1865,6 +1865,34 @@ proxies:
   tls: true
   servername: static.57.207.109.65.clients.your-server.de
   client-fingerprint: chrome
+- name: V2Get🛰️ 2026-12-30 11:45
+  type: vless
+  server: 45.137.201.245
+  port: 443
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: bl3-mwscloud.msemse.ru
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: yZuRk-wlaVq72CKdr_z9L33HUE2zNYJxjX0GfvwlJwM
+    short-id: bf1e9d96359b4450
+- name: V2Get🛰️ 2026-12-30 09:00
+  type: vless
+  server: bl2-mwscloud.msemse.ru
+  port: 443
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: bl2-mwscloud.msemse.ru
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 0HXcSRZOjOMH10dPQu6G3ur1BGE3eOrCBeldf3LIym4
+    short-id: 165392389d994467
 - name: V2Get🛰️ 2026-12-29 10:30
   type: vless
   server: 194.164.31.175
@@ -2133,28 +2161,6 @@ proxies:
     path: /
     headers:
       Host: site.check-looks.space
-- name: V2Get🛰️ 2026-12-10 16:15
-  type: vless
-  server: 143.246.202.102
-  port: 8010
-  uuid: 43875cea-4940-4e9c-8362-b3858171968f
-  udp: true
-  network: xhttp
-  tls: true
-  servername: ch2.skskks.top
-  client-fingerprint: chrome
-  alpn:
-  - h2
-- name: V2Get🛰️ 2026-12-10 03:48
-  type: vless
-  server: 31.76.30.224
-  port: 8010
-  uuid: 43875cea-4940-4e9c-8362-b3858171968f
-  udp: true
-  network: xhttp
-  tls: true
-  servername: fi1.detectivegame.world
-  client-fingerprint: chrome
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -2325,6 +2331,8 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-30 14:01 #10'
   - 'V2Get🛰️ 2026-12-30 14:01 #11'
   - V2Get🛰️ 2026-12-30 14:00
+  - V2Get🛰️ 2026-12-30 11:45
+  - V2Get🛰️ 2026-12-30 09:00
   - V2Get🛰️ 2026-12-29 10:30
   - V2Get🛰️ 2026-12-29 02:30
   - V2Get🛰️ 2026-12-28 23:32
@@ -2348,8 +2356,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-15 20:11
   - V2Get🛰️ 2026-12-15 14:09
   - V2Get🛰️ 2026-12-11 18:39
-  - V2Get🛰️ 2026-12-10 16:15
-  - V2Get🛰️ 2026-12-10 03:48
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2520,6 +2526,8 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-30 14:01 #10'
   - 'V2Get🛰️ 2026-12-30 14:01 #11'
   - V2Get🛰️ 2026-12-30 14:00
+  - V2Get🛰️ 2026-12-30 11:45
+  - V2Get🛰️ 2026-12-30 09:00
   - V2Get🛰️ 2026-12-29 10:30
   - V2Get🛰️ 2026-12-29 02:30
   - V2Get🛰️ 2026-12-28 23:32
@@ -2543,8 +2551,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-15 20:11
   - V2Get🛰️ 2026-12-15 14:09
   - V2Get🛰️ 2026-12-11 18:39
-  - V2Get🛰️ 2026-12-10 16:15
-  - V2Get🛰️ 2026-12-10 03:48
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
