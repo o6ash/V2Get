@@ -28,6 +28,20 @@ proxies:
   udp: true
   network: tcp
   skip-cert-verify: true
+- name: V2Get🛰️ 2026-12-30 14:11
+  type: vless
+  server: 48.103.141.33
+  port: 443
+  uuid: e6b33947-8219-4de8-8bcc-0821dea4567d
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: qig.riftoria.ru
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: hKDpnJ5svAoFKd5GNQsYqVP4e-kR1Jaw8QWDJyKExGo
+    short-id: 4d9b05757b
 - name: V2Get🛰️ 2026-12-30 14:01
   type: vless
   server: 172.65.126.90
@@ -1387,20 +1401,6 @@ proxies:
   reality-opts:
     public-key: JU4raPtQVSMnDE7qcak9XI4Eo4DHOfqtT8Gef43uQV8
     short-id: b79e34c67850ba15
-- name: V2Get🛰️ 2026-12-11 18:39
-  type: vless
-  server: 188.114.99.137
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  network: ws
-  tls: true
-  servername: site.check-looks.space
-  client-fingerprint: edge
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -1409,6 +1409,7 @@ proxy-groups:
   - DIRECT
   - V2Get🛰️ 2026-12-29 19:06
   - V2Get🛰️ 2026-12-27 21:56
+  - V2Get🛰️ 2026-12-30 14:11
   - V2Get🛰️ 2026-12-30 14:01
   - 'V2Get🛰️ 2026-12-30 14:01 #2'
   - 'V2Get🛰️ 2026-12-30 14:01 #3'
@@ -1517,7 +1518,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-20 14:00
   - V2Get🛰️ 2026-12-18 15:43
   - V2Get🛰️ 2026-12-15 14:09
-  - V2Get🛰️ 2026-12-11 18:39
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -1526,6 +1526,7 @@ proxy-groups:
   proxies:
   - V2Get🛰️ 2026-12-29 19:06
   - V2Get🛰️ 2026-12-27 21:56
+  - V2Get🛰️ 2026-12-30 14:11
   - V2Get🛰️ 2026-12-30 14:01
   - 'V2Get🛰️ 2026-12-30 14:01 #2'
   - 'V2Get🛰️ 2026-12-30 14:01 #3'
@@ -1634,7 +1635,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-20 14:00
   - V2Get🛰️ 2026-12-18 15:43
   - V2Get🛰️ 2026-12-15 14:09
-  - V2Get🛰️ 2026-12-11 18:39
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
