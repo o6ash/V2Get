@@ -1417,6 +1417,13 @@ proxies:
   reality-opts:
     public-key: 0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA
     short-id: 58b281371fb21d07
+- name: V2Get🛰️ 2026-12-30 21:17
+  type: ss
+  server: 108.129.248.177
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 7AzUzgElI3AdOBdWqALZ8iUzJHSxGHBx3lr3MH32CFk=
+  udp: true
 - name: V2Get🛰️ 2026-12-30 19:30
   type: ss
   server: 43.173.115.131
@@ -1698,6 +1705,13 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: V2Get🛰️ 2026-12-28 13:16
+  type: ss
+  server: 38.64.138.199
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: V2Get🛰️ 2026-12-28 10:02
   type: vless
   server: ger2v6.zedmodeonfu.cyou
@@ -1713,6 +1727,18 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: V2Get🛰️ 2026-12-28 08:14
+  type: vmess
+  server: 172.99.189.21
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
 - name: V2Get🛰️ 2026-12-28 07:44
   type: ss
   server: 40.160.12.168
@@ -1751,6 +1777,20 @@ proxies:
   cipher: 2022-blake3-chacha20-poly1305
   password: JT2I/ehYTjSdyuy6FCYeoGStYCLm9npTQhgTZnpOqRw=
   udp: true
+- name: V2Get🛰️ 2026-12-27 19:44
+  type: vless
+  server: 38.109.228.76
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
 - name: V2Get🛰️ 2026-12-27 11:59
   type: ss
   server: 198.244.202.140
@@ -1819,47 +1859,6 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: true
-- name: V2Get🛰️ 2026-12-26 00:59
-  type: vless
-  server: 38.114.120.152
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: V2Get🛰️ 2026-12-26 00:14
-  type: vless
-  server: 132.243.65.76
-  port: 8443
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  udp: true
-  network: xhttp
-  tls: true
-  servername: ee2.relaysurf.icu
-  client-fingerprint: chrome
-  alpn:
-  - h2
-  - http/1.1
-- name: V2Get🛰️ 2026-12-25 21:36
-  type: ss
-  server: 67.219.151.70
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: V2Get🛰️ 2026-12-25 20:47
-  type: ss
-  server: 79.127.176.65
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -2013,6 +2012,7 @@ proxy-groups:
   - V2Get🛰️ 2026-12-31 08:00
   - V2Get🛰️ 2026-12-31 06:46
   - V2Get🛰️ 2026-12-31 00:02
+  - V2Get🛰️ 2026-12-30 21:17
   - V2Get🛰️ 2026-12-30 19:30
   - V2Get🛰️ 2026-12-30 18:00
   - V2Get🛰️ 2026-12-30 15:01
@@ -2046,13 +2046,16 @@ proxy-groups:
   - V2Get🛰️ 2026-12-28 23:29
   - V2Get🛰️ 2026-12-28 21:30
   - V2Get🛰️ 2026-12-28 20:00
+  - V2Get🛰️ 2026-12-28 13:16
   - V2Get🛰️ 2026-12-28 10:02
   - V2Get🛰️ 2026-12-28 09:15
+  - V2Get🛰️ 2026-12-28 08:14
   - V2Get🛰️ 2026-12-28 07:44
   - V2Get🛰️ 2026-12-28 01:14
   - V2Get🛰️ 2026-12-27 22:17
   - V2Get🛰️ 2026-12-27 21:44
   - V2Get🛰️ 2026-12-27 21:00
+  - V2Get🛰️ 2026-12-27 19:44
   - V2Get🛰️ 2026-12-27 11:59
   - V2Get🛰️ 2026-12-27 11:54
   - V2Get🛰️ 2026-12-27 02:57
@@ -2062,10 +2065,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-26 13:50
   - 'V2Get🛰️ 2026-12-26 13:50 #2'
   - V2Get🛰️ 2026-12-26 01:13
-  - V2Get🛰️ 2026-12-26 00:59
-  - V2Get🛰️ 2026-12-26 00:14
-  - V2Get🛰️ 2026-12-25 21:36
-  - V2Get🛰️ 2026-12-25 20:47
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2219,6 +2218,7 @@ proxy-groups:
   - V2Get🛰️ 2026-12-31 08:00
   - V2Get🛰️ 2026-12-31 06:46
   - V2Get🛰️ 2026-12-31 00:02
+  - V2Get🛰️ 2026-12-30 21:17
   - V2Get🛰️ 2026-12-30 19:30
   - V2Get🛰️ 2026-12-30 18:00
   - V2Get🛰️ 2026-12-30 15:01
@@ -2252,13 +2252,16 @@ proxy-groups:
   - V2Get🛰️ 2026-12-28 23:29
   - V2Get🛰️ 2026-12-28 21:30
   - V2Get🛰️ 2026-12-28 20:00
+  - V2Get🛰️ 2026-12-28 13:16
   - V2Get🛰️ 2026-12-28 10:02
   - V2Get🛰️ 2026-12-28 09:15
+  - V2Get🛰️ 2026-12-28 08:14
   - V2Get🛰️ 2026-12-28 07:44
   - V2Get🛰️ 2026-12-28 01:14
   - V2Get🛰️ 2026-12-27 22:17
   - V2Get🛰️ 2026-12-27 21:44
   - V2Get🛰️ 2026-12-27 21:00
+  - V2Get🛰️ 2026-12-27 19:44
   - V2Get🛰️ 2026-12-27 11:59
   - V2Get🛰️ 2026-12-27 11:54
   - V2Get🛰️ 2026-12-27 02:57
@@ -2268,10 +2271,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-26 13:50
   - 'V2Get🛰️ 2026-12-26 13:50 #2'
   - V2Get🛰️ 2026-12-26 01:13
-  - V2Get🛰️ 2026-12-26 00:59
-  - V2Get🛰️ 2026-12-26 00:14
-  - V2Get🛰️ 2026-12-25 21:36
-  - V2Get🛰️ 2026-12-25 20:47
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
