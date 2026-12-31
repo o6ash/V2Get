@@ -1851,6 +1851,30 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
+- name: V2Get🛰️ 2026-12-27 23:45
+  type: vless
+  server: ipv44.zedmodeonfu.cyou
+  port: 443
+  uuid: 4abc0bd1-3eac-4715-b248-c77418a0c8a1
+  udp: true
+  network: xhttp
+  tls: true
+  servername: grok.com
+  client-fingerprint: chrome
+  alpn:
+  - h2
+- name: V2Get🛰️ 2026-12-27 23:29
+  type: vless
+  server: ipv4.zedmodeonfu.cyou
+  port: 443
+  uuid: 4abc0bd1-3eac-4715-b248-c77418a0c8a1
+  udp: true
+  network: xhttp
+  tls: true
+  servername: grok.com
+  client-fingerprint: chrome
+  alpn:
+  - h2
 - name: V2Get🛰️ 2026-12-27 11:54
   type: ss
   server: 57.128.141.208
@@ -2100,26 +2124,6 @@ proxies:
   skip-cert-verify: true
   ws-opts:
     path: /vless/
-- name: V2Get🛰️ 2026-11-05 22:56
-  type: vless
-  server: 163.245.42.56
-  port: 443
-  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: mother-earth.fyi
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-- name: V2Get🛰️ 2026-11-04 17:27
-  type: ss
-  server: 49.51.39.148
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: LCvps-199-168-136-193-bak8443
-  udp: true
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -2295,6 +2299,8 @@ proxy-groups:
   - V2Get🛰️ 2026-12-28 06:44
   - V2Get🛰️ 2026-12-28 01:14
   - V2Get🛰️ 2026-12-28 00:41
+  - V2Get🛰️ 2026-12-27 23:45
+  - V2Get🛰️ 2026-12-27 23:29
   - V2Get🛰️ 2026-12-27 11:54
   - V2Get🛰️ 2026-12-25 00:14
   - V2Get🛰️ 2026-12-24 22:01
@@ -2323,8 +2329,6 @@ proxy-groups:
   - V2Get🛰️ 2026-11-25 19:32
   - V2Get🛰️ 2026-11-19 17:18
   - V2Get🛰️ 2026-11-08 20:07
-  - V2Get🛰️ 2026-11-05 22:56
-  - V2Get🛰️ 2026-11-04 17:27
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2500,6 +2504,8 @@ proxy-groups:
   - V2Get🛰️ 2026-12-28 06:44
   - V2Get🛰️ 2026-12-28 01:14
   - V2Get🛰️ 2026-12-28 00:41
+  - V2Get🛰️ 2026-12-27 23:45
+  - V2Get🛰️ 2026-12-27 23:29
   - V2Get🛰️ 2026-12-27 11:54
   - V2Get🛰️ 2026-12-25 00:14
   - V2Get🛰️ 2026-12-24 22:01
@@ -2528,8 +2534,6 @@ proxy-groups:
   - V2Get🛰️ 2026-11-25 19:32
   - V2Get🛰️ 2026-11-19 17:18
   - V2Get🛰️ 2026-11-08 20:07
-  - V2Get🛰️ 2026-11-05 22:56
-  - V2Get🛰️ 2026-11-04 17:27
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
