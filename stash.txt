@@ -608,6 +608,14 @@ proxies:
     path: /region-2
     headers:
       Host: 84-38-184-32.sslip.io
+- name: V2Get🛰️ 2026-12-31 12:15
+  type: vless
+  server: static.115.127.99.88.clients.your-server.de
+  port: 4050
+  uuid: 16198f39-1a77-4ba0-ba1e-fd435377a1bf
+  udp: true
+  network: tcp
+  skip-cert-verify: true
 - name: V2Get🛰️ 2026-12-31 08:30
   type: vless
   server: nl01.oasisv.su
@@ -787,18 +795,6 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: V2Get🛰️ 2026-12-26 01:13
-  type: vmess
-  server: 169.197.141.95
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -854,6 +850,7 @@ proxy-groups:
   - V2Get🛰️ 2026-12-31 20:48
   - V2Get🛰️ 2026-12-31 20:15
   - V2Get🛰️ 2026-12-31 13:00
+  - V2Get🛰️ 2026-12-31 12:15
   - V2Get🛰️ 2026-12-31 08:30
   - V2Get🛰️ 2026-12-31 06:46
   - V2Get🛰️ 2026-12-31 00:02
@@ -868,7 +865,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-28 08:14
   - V2Get🛰️ 2026-12-28 01:14
   - V2Get🛰️ 2026-12-27 19:44
-  - V2Get🛰️ 2026-12-26 01:13
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -924,6 +920,7 @@ proxy-groups:
   - V2Get🛰️ 2026-12-31 20:48
   - V2Get🛰️ 2026-12-31 20:15
   - V2Get🛰️ 2026-12-31 13:00
+  - V2Get🛰️ 2026-12-31 12:15
   - V2Get🛰️ 2026-12-31 08:30
   - V2Get🛰️ 2026-12-31 06:46
   - V2Get🛰️ 2026-12-31 00:02
@@ -938,7 +935,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-28 08:14
   - V2Get🛰️ 2026-12-28 01:14
   - V2Get🛰️ 2026-12-27 19:44
-  - V2Get🛰️ 2026-12-26 01:13
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
