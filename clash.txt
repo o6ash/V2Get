@@ -164,6 +164,13 @@ proxies:
   udp: true
   network: tcp
   skip-cert-verify: true
+- name: V2Get🛰️ 2026-12-31 21:18
+  type: ss
+  server: 194.15.115.25
+  port: 8444
+  cipher: chacha20-ietf-poly1305
+  password: tunnel-ghugfds
+  udp: true
 - name: V2Get🛰️ 2026-12-31 21:15
   type: vless
   server: fastlynews2.zefmul.ir
@@ -2298,13 +2305,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: V2Get🛰️ 2026-12-23 23:43
-  type: ss
-  server: 162.251.60.125
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -2324,6 +2324,7 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-29 22:07 #5'
   - 'V2Get🛰️ 2026-12-29 22:07 #6'
   - V2Get🛰️ 2026-12-29 19:06
+  - V2Get🛰️ 2026-12-31 21:18
   - V2Get🛰️ 2026-12-31 21:15
   - V2Get🛰️ 2026-12-31 21:00
   - 'V2Get🛰️ 2026-12-31 21:00 #2'
@@ -2509,7 +2510,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-24 12:14
   - V2Get🛰️ 2026-12-24 08:16
   - V2Get🛰️ 2026-12-24 07:28
-  - V2Get🛰️ 2026-12-23 23:43
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2529,6 +2529,7 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-29 22:07 #5'
   - 'V2Get🛰️ 2026-12-29 22:07 #6'
   - V2Get🛰️ 2026-12-29 19:06
+  - V2Get🛰️ 2026-12-31 21:18
   - V2Get🛰️ 2026-12-31 21:15
   - V2Get🛰️ 2026-12-31 21:00
   - 'V2Get🛰️ 2026-12-31 21:00 #2'
@@ -2714,7 +2715,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-24 12:14
   - V2Get🛰️ 2026-12-24 08:16
   - V2Get🛰️ 2026-12-24 07:28
-  - V2Get🛰️ 2026-12-23 23:43
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
