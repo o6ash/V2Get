@@ -165,6 +165,20 @@ proxies:
   network: tcp
   skip-cert-verify: true
 - name: V2Get🛰️ 2026-12-31 22:19
+  type: vless
+  server: 208.103.161.209
+  port: 443
+  uuid: 4edaca83-fb12-4428-9f24-f04a46e2b248
+  udp: true
+  network: xhttp
+  tls: true
+  servername: cdn.api-cdn.lifestyle
+  client-fingerprint: chrome
+  alpn:
+  - h3
+  - h2
+  - http/1.1
+- name: 'V2Get🛰️ 2026-12-31 22:19 #2'
   type: vmess
   server: 64.204.147.107
   port: 1270
@@ -2114,16 +2128,6 @@ proxies:
   skip-cert-verify: true
   obfs: salamander
   obfs-password: DuyU1j1JaA426Xyo3yowNl1BWmghYQC2
-- name: 'V2Get🛰️ 2026-12-31 16:00 #5'
-  type: hysteria2
-  server: 104.105.95.80
-  port: 52446
-  password: 28b48446ccb714a831ed40b9dbd845e9
-  udp: true
-  sni: api.push.apple.com
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: 38db7215428a2328ac66f512b3782c7d
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -2144,6 +2148,7 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-29 22:07 #6'
   - V2Get🛰️ 2026-12-29 19:06
   - V2Get🛰️ 2026-12-31 22:19
+  - 'V2Get🛰️ 2026-12-31 22:19 #2'
   - V2Get🛰️ 2026-12-31 22:18
   - 'V2Get🛰️ 2026-12-31 22:18 #2'
   - 'V2Get🛰️ 2026-12-31 22:18 #3'
@@ -2316,7 +2321,6 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-31 16:00 #2'
   - 'V2Get🛰️ 2026-12-31 16:00 #3'
   - 'V2Get🛰️ 2026-12-31 16:00 #4'
-  - 'V2Get🛰️ 2026-12-31 16:00 #5'
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2337,6 +2341,7 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-29 22:07 #6'
   - V2Get🛰️ 2026-12-29 19:06
   - V2Get🛰️ 2026-12-31 22:19
+  - 'V2Get🛰️ 2026-12-31 22:19 #2'
   - V2Get🛰️ 2026-12-31 22:18
   - 'V2Get🛰️ 2026-12-31 22:18 #2'
   - 'V2Get🛰️ 2026-12-31 22:18 #3'
@@ -2509,7 +2514,6 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-31 16:00 #2'
   - 'V2Get🛰️ 2026-12-31 16:00 #3'
   - 'V2Get🛰️ 2026-12-31 16:00 #4'
-  - 'V2Get🛰️ 2026-12-31 16:00 #5'
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
