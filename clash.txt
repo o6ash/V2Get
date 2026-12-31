@@ -1368,6 +1368,14 @@ proxies:
     path: /region-2
     headers:
       Host: 84-38-184-32.sslip.io
+- name: V2Get🛰️ 2026-12-31 12:15
+  type: vless
+  server: static.115.127.99.88.clients.your-server.de
+  port: 4050
+  uuid: 16198f39-1a77-4ba0-ba1e-fd435377a1bf
+  udp: true
+  network: tcp
+  skip-cert-verify: true
 - name: V2Get🛰️ 2026-12-31 08:30
   type: vless
   server: nl01.oasisv.su
@@ -1756,6 +1764,30 @@ proxies:
   tls: true
   servername: v5p.sabermusic.ir
   client-fingerprint: chrome
+- name: V2Get🛰️ 2026-12-27 23:45
+  type: vless
+  server: ipv44.zedmodeonfu.cyou
+  port: 443
+  uuid: 4abc0bd1-3eac-4715-b248-c77418a0c8a1
+  udp: true
+  network: xhttp
+  tls: true
+  servername: grok.com
+  client-fingerprint: chrome
+  alpn:
+  - h2
+- name: V2Get🛰️ 2026-12-27 23:29
+  type: vless
+  server: ipv4.zedmodeonfu.cyou
+  port: 443
+  uuid: 4abc0bd1-3eac-4715-b248-c77418a0c8a1
+  udp: true
+  network: xhttp
+  tls: true
+  servername: grok.com
+  client-fingerprint: chrome
+  alpn:
+  - h2
 - name: V2Get🛰️ 2026-12-27 22:17
   type: ss
   server: 103.14.27.239
@@ -1833,32 +1865,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: V2Get🛰️ 2026-12-26 13:50
-  type: ss
-  server: 79.110.54.178
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 'V2Get🛰️ 2026-12-26 13:50 #2'
-  type: ss
-  server: 82.102.31.122
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: V2Get🛰️ 2026-12-26 01:13
-  type: vmess
-  server: 169.197.141.95
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -2008,6 +2014,7 @@ proxy-groups:
   - V2Get🛰️ 2026-12-31 20:15
   - V2Get🛰️ 2026-12-31 13:45
   - V2Get🛰️ 2026-12-31 13:00
+  - V2Get🛰️ 2026-12-31 12:15
   - V2Get🛰️ 2026-12-31 08:30
   - V2Get🛰️ 2026-12-31 08:00
   - V2Get🛰️ 2026-12-31 06:46
@@ -2052,6 +2059,8 @@ proxy-groups:
   - V2Get🛰️ 2026-12-28 08:14
   - V2Get🛰️ 2026-12-28 07:44
   - V2Get🛰️ 2026-12-28 01:14
+  - V2Get🛰️ 2026-12-27 23:45
+  - V2Get🛰️ 2026-12-27 23:29
   - V2Get🛰️ 2026-12-27 22:17
   - V2Get🛰️ 2026-12-27 21:44
   - V2Get🛰️ 2026-12-27 21:00
@@ -2062,9 +2071,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-27 01:15
   - V2Get🛰️ 2026-12-26 22:48
   - V2Get🛰️ 2026-12-26 18:59
-  - V2Get🛰️ 2026-12-26 13:50
-  - 'V2Get🛰️ 2026-12-26 13:50 #2'
-  - V2Get🛰️ 2026-12-26 01:13
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2214,6 +2220,7 @@ proxy-groups:
   - V2Get🛰️ 2026-12-31 20:15
   - V2Get🛰️ 2026-12-31 13:45
   - V2Get🛰️ 2026-12-31 13:00
+  - V2Get🛰️ 2026-12-31 12:15
   - V2Get🛰️ 2026-12-31 08:30
   - V2Get🛰️ 2026-12-31 08:00
   - V2Get🛰️ 2026-12-31 06:46
@@ -2258,6 +2265,8 @@ proxy-groups:
   - V2Get🛰️ 2026-12-28 08:14
   - V2Get🛰️ 2026-12-28 07:44
   - V2Get🛰️ 2026-12-28 01:14
+  - V2Get🛰️ 2026-12-27 23:45
+  - V2Get🛰️ 2026-12-27 23:29
   - V2Get🛰️ 2026-12-27 22:17
   - V2Get🛰️ 2026-12-27 21:44
   - V2Get🛰️ 2026-12-27 21:00
@@ -2268,9 +2277,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-27 01:15
   - V2Get🛰️ 2026-12-26 22:48
   - V2Get🛰️ 2026-12-26 18:59
-  - V2Get🛰️ 2026-12-26 13:50
-  - 'V2Get🛰️ 2026-12-26 13:50 #2'
-  - V2Get🛰️ 2026-12-26 01:13
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
