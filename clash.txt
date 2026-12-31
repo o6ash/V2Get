@@ -164,6 +164,18 @@ proxies:
   udp: true
   network: tcp
   skip-cert-verify: true
+- name: V2Get🛰️ 2026-12-31 23:18
+  type: vless
+  server: bdb1aee26ce8ea35.fastly.ultradns.space
+  port: 443
+  uuid: 4abc0bd1-3eac-4715-b248-c77418a0c8a1
+  udp: true
+  network: xhttp
+  tls: true
+  servername: api.starlink.com
+  client-fingerprint: chrome
+  alpn:
+  - h2
 - name: V2Get🛰️ 2026-12-31 23:13
   type: ss
   server: 142.202.49.94
@@ -2157,13 +2169,6 @@ proxies:
   reality-opts:
     public-key: VWvCT973Kwpyvyv1Lt0OvobOQOl6I3QAPRHx4xheSis
     short-id: 9aedd2b94769
-- name: V2Get🛰️ 2026-12-29 23:01
-  type: ss
-  server: 172.111.36.151
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -2183,6 +2188,7 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-29 22:07 #5'
   - 'V2Get🛰️ 2026-12-29 22:07 #6'
   - V2Get🛰️ 2026-12-29 19:06
+  - V2Get🛰️ 2026-12-31 23:18
   - V2Get🛰️ 2026-12-31 23:13
   - 'V2Get🛰️ 2026-12-31 23:13 #2'
   - 'V2Get🛰️ 2026-12-31 23:13 #3'
@@ -2357,7 +2363,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-31 06:46
   - V2Get🛰️ 2026-12-30 09:00
   - V2Get🛰️ 2026-12-29 23:46
-  - V2Get🛰️ 2026-12-29 23:01
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2377,6 +2382,7 @@ proxy-groups:
   - 'V2Get🛰️ 2026-12-29 22:07 #5'
   - 'V2Get🛰️ 2026-12-29 22:07 #6'
   - V2Get🛰️ 2026-12-29 19:06
+  - V2Get🛰️ 2026-12-31 23:18
   - V2Get🛰️ 2026-12-31 23:13
   - 'V2Get🛰️ 2026-12-31 23:13 #2'
   - 'V2Get🛰️ 2026-12-31 23:13 #3'
@@ -2551,7 +2557,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-31 06:46
   - V2Get🛰️ 2026-12-30 09:00
   - V2Get🛰️ 2026-12-29 23:46
-  - V2Get🛰️ 2026-12-29 23:01
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
