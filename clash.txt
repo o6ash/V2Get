@@ -1954,6 +1954,30 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: V2Get🛰️ 2026-12-27 23:45
+  type: vless
+  server: ipv44.zedmodeonfu.cyou
+  port: 443
+  uuid: 4abc0bd1-3eac-4715-b248-c77418a0c8a1
+  udp: true
+  network: xhttp
+  tls: true
+  servername: grok.com
+  client-fingerprint: chrome
+  alpn:
+  - h2
+- name: V2Get🛰️ 2026-12-27 23:29
+  type: vless
+  server: ipv4.zedmodeonfu.cyou
+  port: 443
+  uuid: 4abc0bd1-3eac-4715-b248-c77418a0c8a1
+  udp: true
+  network: xhttp
+  tls: true
+  servername: grok.com
+  client-fingerprint: chrome
+  alpn:
+  - h2
 - name: V2Get🛰️ 2026-12-27 11:05
   type: vless
   server: 3.69.57.134
@@ -2092,33 +2116,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: V2Get🛰️ 2026-12-15 13:24
-  type: vless
-  server: 91.98.98.152
-  port: 443
-  uuid: e3861ee2-1512-496c-bd5f-c49ca2608776
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: www.asus.com
-  reality-opts:
-    public-key: GWAB1Wid-gJl3-jfLmi_2Ab4qv_2pPEJZlnK2hNQczk
-    short-id: 158e0d07275f5969
-- name: V2Get🛰️ 2026-12-10 17:00
-  type: vless
-  server: plcdn-a2.msemse.ru
-  port: 443
-  uuid: 06285b43-b428-4512-9e49-715154406d4a
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: usher.ttvnw.net
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: HceWPISvmIXkrF7LdkHgBvnTP2wScV7veWbEpODRTQM
-    short-id: db6c5ea1b87e1f59
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -2306,6 +2303,8 @@ proxy-groups:
   - V2Get🛰️ 2026-12-30 11:45
   - V2Get🛰️ 2026-12-30 09:00
   - V2Get🛰️ 2026-12-29 15:00
+  - V2Get🛰️ 2026-12-27 23:45
+  - V2Get🛰️ 2026-12-27 23:29
   - V2Get🛰️ 2026-12-27 11:05
   - V2Get🛰️ 2026-12-25 00:58
   - V2Get🛰️ 2026-12-24 20:58
@@ -2320,8 +2319,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-19 09:15
   - V2Get🛰️ 2026-12-18 19:10
   - V2Get🛰️ 2026-12-18 18:28
-  - V2Get🛰️ 2026-12-15 13:24
-  - V2Get🛰️ 2026-12-10 17:00
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2509,6 +2506,8 @@ proxy-groups:
   - V2Get🛰️ 2026-12-30 11:45
   - V2Get🛰️ 2026-12-30 09:00
   - V2Get🛰️ 2026-12-29 15:00
+  - V2Get🛰️ 2026-12-27 23:45
+  - V2Get🛰️ 2026-12-27 23:29
   - V2Get🛰️ 2026-12-27 11:05
   - V2Get🛰️ 2026-12-25 00:58
   - V2Get🛰️ 2026-12-24 20:58
@@ -2523,8 +2522,6 @@ proxy-groups:
   - V2Get🛰️ 2026-12-19 09:15
   - V2Get🛰️ 2026-12-18 19:10
   - V2Get🛰️ 2026-12-18 18:28
-  - V2Get🛰️ 2026-12-15 13:24
-  - V2Get🛰️ 2026-12-10 17:00
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
