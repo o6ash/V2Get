@@ -1,0 +1,166 @@
+setenv FRIENDLY_NAME "V2Get🔒 2027-01-01 20:52"
+<connection>
+proto tcp-client
+remote 66.70.190.236 443
+</connection>
+tls-client
+remote-cert-tls server
+cipher AES-256-GCM
+data-ciphers AES-256-GCM:AES-128-GCM:AES-256-CBC
+nobind
+dev tun0
+pull
+resolv-retry infinite
+#compress lzo
+tun-mtu 1500
+tun-mtu-extra 32
+mssfix 1450
+persist-tun
+persist-key
+verb 3
+route-method exe
+route-delay 2
+
+<ca>
+-----BEGIN CERTIFICATE-----
+MIIDSzCCAjOgAwIBAgIUAY32Wwfa3TFYGlS3B1xMTo5miWYwDQYJKoZIhvcNAQEL
+BQAwFjEUMBIGA1UEAwwLRWFzeS1SU0EgQ0EwHhcNMjYwNzI5MDc1OTQ2WhcNMzYw
+NzI2MDc1OTQ2WjAWMRQwEgYDVQQDDAtFYXN5LVJTQSBDQTCCASIwDQYJKoZIhvcN
+AQEBBQADggEPADCCAQoCggEBANdadSpxfF51mUGrhpPSz2QtYDKUR7+S4uL7K0R1
+nHET6Cun88Hg4Qi/TBpn1xDi04yMGOcMNZs3Os7YUc6W3EsitfUSvtm0aUF2XssV
+nTQGYdTurMnJFapZPzwLFJHTAaws04va82Ka6M8ysycyB5D6ui3qhsg49s6jVSwS
+3Xex8VabHKwQMw0mUUlE4oWxPISmGV2o+5mslWHRR46tnWxahO8nq9hiXtgsJ0Ee
+CLgHZNDmCoc85gMl2p619EeYQQ/0d2uF47eeqmn4ROy9Szz9NvBYj7rH5vBAP/Hl
+9jZXCWrAYyEx7tToRpGT3EMgpBzeR5j38ziHgIqp9FIdHY8CAwEAAaOBkDCBjTAM
+BgNVHRMEBTADAQH/MB0GA1UdDgQWBBTwWIv6rWKDb5w3rGzmtHOA6e8AFjBRBgNV
+HSMESjBIgBTwWIv6rWKDb5w3rGzmtHOA6e8AFqEapBgwFjEUMBIGA1UEAwwLRWFz
+eS1SU0EgQ0GCFAGN9lsH2t0xWBpUtwdcTE6OZolmMAsGA1UdDwQEAwIBBjANBgkq
+hkiG9w0BAQsFAAOCAQEAWZictWlJp8WETP37KXPgxI+E8nxUJ4O4VjBdB/3bCOEc
+tTm2sSoKuSUCChaE9QCvhdSJRnihTiZQFJcbO2xk/qFB9kCo7GT7UuJCHf81K/Ri
+LNoGihwabD5qAvXJBOAwfF/s7mZzecSLcr9KfOtKa7bA9JTHj1zdqatzw+6hx0mF
+Ow4BvOL6B3ZsSTpjx4RyiXJDd11xFACBL4eoIdyf/cZY138aGRdoqM3Yg6KftWgk
+gP+hpWiPmMSe/oPPUY1DEnVpCPNrZOVW0BNYghKuS6vzJlL9ys2ni+3zBx5jSSlb
++lSG/UfQ0lixIcVLf8bBjHggMeXNT3op5AcU0hwqag==
+-----END CERTIFICATE-----
+
+</ca>
+
+<cert>
+Certificate:
+    Data:
+        Version: 3 (0x2)
+        Serial Number:
+            f7:f4:81:ad:49:c1:6b:b6:7a:d3:04:44:31:a7:aa:79
+        Signature Algorithm: sha256WithRSAEncryption
+        Issuer: CN=Easy-RSA CA
+        Validity
+            Not Before: Jul 29 07:59:47 2026 GMT
+            Not After : Jan 17 07:59:47 2037 GMT
+        Subject: CN=client1
+        Subject Public Key Info:
+            Public Key Algorithm: rsaEncryption
+                Public-Key: (2048 bit)
+                Modulus:
+                    00:dd:7c:e7:30:88:6d:36:2b:af:97:54:19:ad:3c:
+                    a2:7c:4e:2d:a7:50:7e:cd:70:63:ac:b3:f9:d2:fb:
+                    53:d6:da:c4:ed:f7:3e:c6:85:0e:2d:fc:e0:64:7c:
+                    93:af:84:07:90:c4:a6:02:e0:d8:e1:ae:3d:67:16:
+                    74:f3:ba:b9:7f:27:83:0d:5e:48:09:7a:9c:b5:40:
+                    c6:3d:a8:1b:1f:fb:0b:b5:4d:c7:a3:20:77:98:23:
+                    40:85:ba:5d:e2:c9:b0:0c:a3:a1:80:aa:dc:db:c1:
+                    7e:68:fc:05:53:39:ec:ca:2c:70:09:f0:7f:01:67:
+                    6c:57:47:42:cd:ae:fa:b8:17:73:e7:c8:96:7a:f2:
+                    19:44:5e:ca:58:bf:23:6a:7c:cc:75:49:89:d8:12:
+                    b2:77:23:4c:37:09:2c:f6:89:ee:a6:0e:32:b3:cf:
+                    8f:4f:0a:b5:af:d0:23:6a:21:79:a2:8d:23:b7:98:
+                    5f:29:25:47:ab:65:8c:37:8b:48:ad:05:9f:7f:39:
+                    bd:e3:5c:9e:01:63:fe:2a:55:65:21:0f:6f:62:69:
+                    42:be:ec:aa:06:cb:4c:21:30:60:9c:73:48:6d:4f:
+                    60:b9:89:0f:a9:ca:04:b9:4d:64:79:64:d9:41:53:
+                    db:b9:70:03:6a:7f:c2:c4:87:56:ff:40:e1:92:05:
+                    e7:ef
+                Exponent: 65537 (0x10001)
+        X509v3 extensions:
+            X509v3 Basic Constraints:
+                CA:FALSE
+            X509v3 Subject Key Identifier:
+                44:EA:17:34:57:F9:53:89:5B:DD:9A:18:2D:9A:5E:B9:F5:B3:5C:CA
+            X509v3 Authority Key Identifier:
+                keyid:F0:58:8B:FA:AD:62:83:6F:9C:37:AC:6C:E6:B4:73:80:E9:EF:00:16
+                DirName:/CN=Easy-RSA CA
+                serial:01:8D:F6:5B:07:DA:DD:31:58:1A:54:B7:07:5C:4C:4E:8E:66:89:66
+            X509v3 Extended Key Usage:
+                TLS Web Client Authentication
+            X509v3 Key Usage:
+                Digital Signature
+    Signature Algorithm: sha256WithRSAEncryption
+    Signature Value:
+        25:83:6a:2c:4e:b8:6d:d0:cd:db:22:8c:8e:b2:23:43:aa:2a:
+        e2:7a:61:6d:e3:52:4c:49:46:c6:2f:12:fa:c5:93:78:a6:61:
+        e8:6b:53:f1:f1:18:5c:2a:4e:7f:bb:18:29:62:57:51:dc:0a:
+        1e:ae:79:23:27:71:c0:cf:cc:8b:3d:13:74:04:99:05:2a:ce:
+        69:9e:63:f2:50:f8:89:ff:6f:81:f8:62:38:ed:83:e8:b5:48:
+        fe:66:c8:c9:48:0f:ad:3d:e2:ea:65:04:87:f8:45:b8:fb:d0:
+        f1:35:34:6a:27:0f:98:65:08:b5:b4:d8:8b:80:00:77:3b:bc:
+        f2:0e:98:6c:fc:07:e6:e2:4a:70:14:4a:73:82:43:39:b3:1d:
+        0f:55:b1:6a:4b:76:e3:7b:f2:19:7b:87:a2:16:c4:5f:ac:b1:
+        6c:3b:74:03:41:2d:b3:37:c9:ed:59:a3:5f:ce:bd:c9:9c:15:
+        07:49:01:ae:4a:c8:c5:64:63:c0:cd:74:2c:49:bc:d0:7f:8c:
+        af:ce:ac:4f:e1:4d:43:66:c5:0c:27:6d:5d:a5:88:cf:29:78:
+        c3:27:1d:d9:2a:fe:7f:f8:fb:87:01:1c:40:c2:69:1d:21:83:
+        d0:d0:eb:ac:d9:5f:ed:39:01:1b:8c:f7:30:1a:dc:f7:85:d7:
+        b9:bb:e2:7f
+-----BEGIN CERTIFICATE-----
+MIIDVjCCAj6gAwIBAgIRAPf0ga1JwWu2etMERDGnqnkwDQYJKoZIhvcNAQELBQAw
+FjEUMBIGA1UEAwwLRWFzeS1SU0EgQ0EwHhcNMjYwNzI5MDc1OTQ3WhcNMzcwMTE3
+MDc1OTQ3WjASMRAwDgYDVQQDDAdjbGllbnQxMIIBIjANBgkqhkiG9w0BAQEFAAOC
+AQ8AMIIBCgKCAQEA3XznMIhtNiuvl1QZrTyifE4tp1B+zXBjrLP50vtT1trE7fc+
+xoUOLfzgZHyTr4QHkMSmAuDY4a49ZxZ087q5fyeDDV5ICXqctUDGPagbH/sLtU3H
+oyB3mCNAhbpd4smwDKOhgKrc28F+aPwFUznsyixwCfB/AWdsV0dCza76uBdz58iW
+evIZRF7KWL8janzMdUmJ2BKydyNMNwks9onupg4ys8+PTwq1r9AjaiF5oo0jt5hf
+KSVHq2WMN4tIrQWffzm941yeAWP+KlVlIQ9vYmlCvuyqBstMITBgnHNIbU9guYkP
+qcoEuU1keWTZQVPbuXADan/CxIdW/0DhkgXn7wIDAQABo4GiMIGfMAkGA1UdEwQC
+MAAwHQYDVR0OBBYEFETqFzRX+VOJW92aGC2aXrn1s1zKMFEGA1UdIwRKMEiAFPBY
+i/qtYoNvnDesbOa0c4Dp7wAWoRqkGDAWMRQwEgYDVQQDDAtFYXN5LVJTQSBDQYIU
+AY32Wwfa3TFYGlS3B1xMTo5miWYwEwYDVR0lBAwwCgYIKwYBBQUHAwIwCwYDVR0P
+BAQDAgeAMA0GCSqGSIb3DQEBCwUAA4IBAQAlg2osTrht0M3bIoyOsiNDqiriemFt
+41JMSUbGLxL6xZN4pmHoa1Px8RhcKk5/uxgpYldR3AoernkjJ3HAz8yLPRN0BJkF
+Ks5pnmPyUPiJ/2+B+GI47YPotUj+ZsjJSA+tPeLqZQSH+EW4+9DxNTRqJw+YZQi1
+tNiLgAB3O7zyDphs/Afm4kpwFEpzgkM5sx0PVbFqS3bje/IZe4eiFsRfrLFsO3QD
+QS2zN8ntWaNfzr3JnBUHSQGuSsjFZGPAzXQsSbzQf4yvzqxP4U1DZsUMJ21dpYjP
+KXjDJx3ZKv5/+PuHARxAwmkdIYPQ0Ous2V/tOQEbjPcwGtz3hde5u+J/
+-----END CERTIFICATE-----
+
+</cert>
+
+<key>
+-----BEGIN PRIVATE KEY-----
+MIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDdfOcwiG02K6+X
+VBmtPKJ8Ti2nUH7NcGOss/nS+1PW2sTt9z7GhQ4t/OBkfJOvhAeQxKYC4Njhrj1n
+FnTzurl/J4MNXkgJepy1QMY9qBsf+wu1TcejIHeYI0CFul3iybAMo6GAqtzbwX5o
+/AVTOezKLHAJ8H8BZ2xXR0LNrvq4F3PnyJZ68hlEXspYvyNqfMx1SYnYErJ3I0w3
+CSz2ie6mDjKzz49PCrWv0CNqIXmijSO3mF8pJUerZYw3i0itBZ9/Ob3jXJ4BY/4q
+VWUhD29iaUK+7KoGy0whMGCcc0htT2C5iQ+pygS5TWR5ZNlBU9u5cANqf8LEh1b/
+QOGSBefvAgMBAAECggEAAnm9acT0l4jodwQJH28Qj9wd1YNoT2qEqq7+SVXmy315
+ewFq8bQWAvyTE3xy+CC9JuiTxG937RnR9N+C4iCBp0KtS850dqqoqrv1G0ZQO0zG
+hjm+0/tuasRmGbiKCRlg/tsrWHFQc6JXg9vhQVth4qaZf/rwqHbb9qPEwuDES59u
+Jm+wx9D1BtnzQvKgaD3jswi42UHtwdkXeWz/wnkFmwY0Uvdk1wsYw0H4RbgHKpIO
+OskLrMyny0yo/2RWhPIQFY4jn8R0BR5Pt6Rf4w+iu2lNZhtbHPwPLkfQa+DxBTZr
+i41FHAVVO/PQrrC+9PGzZ/7uDWZnnX4HeIGZBYCfyQKBgQD9SuT3/8L0VJBEKKCi
+hP4tbJGS0NoSm1cfYlTyonTmuqji3tpCPPGKAr2Wgxy7L+RC4KtEuSO7WzAD4LKz
+sjrnL9CcCa4k2E0enJn0dbKjcPDYD5dD1J/Pz8rvf31MXkt6AYTabEP/81UpLFs5
+XwMiZkDqZhfvf9Q+MI2fpC6xWQKBgQDf2vqcCEtVO6dXkSQlYGkl9pKcV9shmL+n
+2DVMgv1pwpJy5U7WcQGl334B6jvUFOtZ0Wm1qhSP/6sIDxVsg8MyEMY1R5GKQqkx
+AChLpWnMzO/VT3wdjuYN74qXfUryC13N6juLoxHmRKROshCQFzUqqkOGpCL4hlpX
+AQCo0XsyhwKBgFSkDleBNBiJmZvtJ6CnaHitawfwmq7VEgv+w/xApWfkwELvzWeN
+DfncaJY/Qf6bRl/Cy/ivFW2qTyU8lPrPeDeBFujNo0/UqBCurBOwsP1E5HaO3zFf
+f/flrB7UL36xk+81SrviqeaB3ddgZyuIwHdiTBcH/r+dq8MMXocWSjQhAoGBAMDo
+t8EREMJhxwMaa/jdzZ9Ojue2envIY5lkJAJMe8/RQl1LKRZ5ij8Ei1VhIq/QW0Uq
+xxsrd87kN+KZBRBfuC4D8Jtnko+AhMdaaF9QLA22qhO8DKx4Qd7OiDOmYJiXnP3f
+lfLu03UJwEKlBsr1hPbAhbKY7h4XwfBqR8QzyiQvAoGAODvdI+1tXppR8T2ttp/s
+HIfvLcCnasalpFi2bUondFPqifHFCRBgN8X6S6e7FML4ae/fSeTLRnU69HecOziD
+XVimiN7nrIbb1jJeE6LwgwXD+OWHLZzrg8zOl4JQxF/RY+81dxPP6hoQQNIHavlq
+riB5xXJiLDC//LI9ijy+EZg=
+-----END PRIVATE KEY-----
+
+</key>
