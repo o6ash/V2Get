@@ -278,16 +278,21 @@ proxies:
   - h2
 - name: V2Get🛰️ 2027-01-02 16:27
   type: vless
-  server: fl2.cr7com1.ir
-  port: 8888
-  uuid: 764a2d3e-7916-4da7-b3cc-195b7d30540c
+  server: 185.83.187.123
+  port: 443
+  uuid: 9c0d78fc-dcfd-40f5-9470-d38b152c41eb
   udp: true
   network: tcp
-  skip-cert-verify: true
+  tls: true
+  servername: www.aparat.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: WcX2QCi4Our2hpJZHupwPYM0CRN0-xGZ5TlA7o9kVQ8
+    short-id: 5057fa550bb4ba3c
 - name: 'V2Get🛰️ 2027-01-02 16:27 #2'
   type: vless
   server: fl2.cr7com1.ir
-  port: 53416
+  port: 8888
   uuid: 764a2d3e-7916-4da7-b3cc-195b7d30540c
   udp: true
   network: tcp
@@ -295,12 +300,20 @@ proxies:
 - name: 'V2Get🛰️ 2027-01-02 16:27 #3'
   type: vless
   server: fl2.cr7com1.ir
+  port: 53416
+  uuid: 764a2d3e-7916-4da7-b3cc-195b7d30540c
+  udp: true
+  network: tcp
+  skip-cert-verify: true
+- name: 'V2Get🛰️ 2027-01-02 16:27 #4'
+  type: vless
+  server: fl2.cr7com1.ir
   port: 444
   uuid: 764a2d3e-7916-4da7-b3cc-195b7d30540c
   udp: true
   network: httpupgrade
   skip-cert-verify: true
-- name: 'V2Get🛰️ 2027-01-02 16:27 #4'
+- name: 'V2Get🛰️ 2027-01-02 16:27 #5'
   type: vless
   server: fl5.cr7com1.ir
   port: 2083
@@ -2277,13 +2290,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 'V2Get🛰️ 2027-01-02 09:26 #5'
-  type: ss
-  server: 85.133.250.17
-  port: 8080
-  cipher: 2022-blake3-aes-128-gcm
-  password: IsDcGLee0Vlvf3gbDpO+Fw==:/c6ZuxdY9Xp1+0sgNkvt7w==
-  udp: true
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -2314,6 +2320,7 @@ proxy-groups:
   - 'V2Get🛰️ 2027-01-02 16:27 #2'
   - 'V2Get🛰️ 2027-01-02 16:27 #3'
   - 'V2Get🛰️ 2027-01-02 16:27 #4'
+  - 'V2Get🛰️ 2027-01-02 16:27 #5'
   - V2Get🛰️ 2027-01-02 16:26
   - 'V2Get🛰️ 2027-01-02 16:26 #2'
   - V2Get🛰️ 2027-01-02 16:25
@@ -2489,7 +2496,6 @@ proxy-groups:
   - 'V2Get🛰️ 2027-01-02 09:26 #2'
   - 'V2Get🛰️ 2027-01-02 09:26 #3'
   - 'V2Get🛰️ 2027-01-02 09:26 #4'
-  - 'V2Get🛰️ 2027-01-02 09:26 #5'
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2520,6 +2526,7 @@ proxy-groups:
   - 'V2Get🛰️ 2027-01-02 16:27 #2'
   - 'V2Get🛰️ 2027-01-02 16:27 #3'
   - 'V2Get🛰️ 2027-01-02 16:27 #4'
+  - 'V2Get🛰️ 2027-01-02 16:27 #5'
   - V2Get🛰️ 2027-01-02 16:26
   - 'V2Get🛰️ 2027-01-02 16:26 #2'
   - V2Get🛰️ 2027-01-02 16:25
@@ -2695,7 +2702,6 @@ proxy-groups:
   - 'V2Get🛰️ 2027-01-02 09:26 #2'
   - 'V2Get🛰️ 2027-01-02 09:26 #3'
   - 'V2Get🛰️ 2027-01-02 09:26 #4'
-  - 'V2Get🛰️ 2027-01-02 09:26 #5'
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
