@@ -276,6 +276,42 @@ proxies:
   client-fingerprint: chrome
   alpn:
   - h2
+- name: V2Get🛰️ 2027-01-02 14:27
+  type: vless
+  server: 46.38.142.77
+  port: 443
+  uuid: 5f66adea-d070-4e73-9455-47e3bd083782
+  udp: true
+  network: ws
+  tls: true
+  servername: r1-vod.varzesh3.com
+  client-fingerprint: chrome
+  ws-opts:
+    path: /ws?ed=360
+- name: 'V2Get🛰️ 2027-01-02 14:27 #2'
+  type: vless
+  server: 94.184.34.238
+  port: 443
+  uuid: 5f66adea-d070-4e73-9455-47e3bd083782
+  udp: true
+  network: ws
+  tls: true
+  servername: r1-vod.varzesh3.com
+  client-fingerprint: chrome
+  ws-opts:
+    path: /ws?ed=360
+- name: 'V2Get🛰️ 2027-01-02 14:27 #3'
+  type: vless
+  server: 81.12.19.222
+  port: 443
+  uuid: 5f66adea-d070-4e73-9455-47e3bd083782
+  udp: true
+  network: ws
+  tls: true
+  servername: r1-vod.varzesh3.com
+  client-fingerprint: chrome
+  ws-opts:
+    path: /ws?ed=360
 - name: V2Get🛰️ 2027-01-02 14:12
   type: vless
   server: 136.148.172.228
@@ -2354,48 +2390,6 @@ proxies:
     path: /
     headers:
       Host: AL.sanprime.ir
-- name: 'V2Get🛰️ 2027-01-02 08:26 #37'
-  type: vless
-  server: c0nea8sxhn.pasarguardspeed.ir
-  port: 5592
-  uuid: 3e29a462-e32d-4093-aad2-5b47585f983a
-  udp: true
-  network: ws
-  tls: true
-  servername: lvc.sanprime.ir
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: lvc.sanprime.ir
-- name: 'V2Get🛰️ 2027-01-02 08:26 #38'
-  type: vless
-  server: ato5f4ul4p.berfexa.ir
-  port: 7570
-  uuid: 3e29a462-e32d-4093-aad2-5b47585f983a
-  udp: true
-  network: ws
-  tls: true
-  servername: AL.sanprime.ir
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: AL.sanprime.ir
-- name: 'V2Get🛰️ 2027-01-02 08:26 #39'
-  type: vless
-  server: j42hpbco7x.xuispeedms.ir
-  port: 7560
-  uuid: 3e29a462-e32d-4093-aad2-5b47585f983a
-  udp: true
-  network: ws
-  tls: true
-  servername: AL.sanprime.ir
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: AL.sanprime.ir
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -2422,6 +2416,9 @@ proxy-groups:
   - 'V2Get🛰️ 2027-01-01 02:18 #4'
   - 'V2Get🛰️ 2027-01-01 02:18 #5'
   - 'V2Get🛰️ 2027-01-01 02:18 #6'
+  - V2Get🛰️ 2027-01-02 14:27
+  - 'V2Get🛰️ 2027-01-02 14:27 #2'
+  - 'V2Get🛰️ 2027-01-02 14:27 #3'
   - V2Get🛰️ 2027-01-02 14:12
   - V2Get🛰️ 2027-01-02 14:11
   - 'V2Get🛰️ 2027-01-02 14:11 #2'
@@ -2599,9 +2596,6 @@ proxy-groups:
   - 'V2Get🛰️ 2027-01-02 08:26 #34'
   - 'V2Get🛰️ 2027-01-02 08:26 #35'
   - 'V2Get🛰️ 2027-01-02 08:26 #36'
-  - 'V2Get🛰️ 2027-01-02 08:26 #37'
-  - 'V2Get🛰️ 2027-01-02 08:26 #38'
-  - 'V2Get🛰️ 2027-01-02 08:26 #39'
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2628,6 +2622,9 @@ proxy-groups:
   - 'V2Get🛰️ 2027-01-01 02:18 #4'
   - 'V2Get🛰️ 2027-01-01 02:18 #5'
   - 'V2Get🛰️ 2027-01-01 02:18 #6'
+  - V2Get🛰️ 2027-01-02 14:27
+  - 'V2Get🛰️ 2027-01-02 14:27 #2'
+  - 'V2Get🛰️ 2027-01-02 14:27 #3'
   - V2Get🛰️ 2027-01-02 14:12
   - V2Get🛰️ 2027-01-02 14:11
   - 'V2Get🛰️ 2027-01-02 14:11 #2'
@@ -2805,9 +2802,6 @@ proxy-groups:
   - 'V2Get🛰️ 2027-01-02 08:26 #34'
   - 'V2Get🛰️ 2027-01-02 08:26 #35'
   - 'V2Get🛰️ 2027-01-02 08:26 #36'
-  - 'V2Get🛰️ 2027-01-02 08:26 #37'
-  - 'V2Get🛰️ 2027-01-02 08:26 #38'
-  - 'V2Get🛰️ 2027-01-02 08:26 #39'
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
