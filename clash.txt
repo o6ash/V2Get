@@ -278,6 +278,20 @@ proxies:
   - h2
 - name: V2Get🛰️ 2027-01-02 10:26
   type: vless
+  server: r2.noode.work
+  port: 443
+  uuid: 3a65b0bc-81b9-4e2f-8c2e-35511839a5ac
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: yahoo.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: qTfZpilVyQrFDIgxmEsd18Ph3c_-8O-R_af4o_WQ_Tg
+    short-id: f74c6a18133e2e72
+- name: 'V2Get🛰️ 2027-01-02 10:26 #2'
+  type: vless
   server: 185.143.233.238
   port: 80
   uuid: 4a7c0ad0-e126-4ae2-adbb-99e7dde225ed
@@ -2474,15 +2488,6 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: a291c631dc6121350baa07677e03b166
   udp: true
-- name: V2Get🛰️ 2027-01-02 05:39
-  type: vmess
-  server: TTgersRY.md-teach.com
-  port: 3060
-  uuid: 0040575e-976f-42ef-a824-de67cbf3a33f
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: tcp
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -2510,6 +2515,7 @@ proxy-groups:
   - 'V2Get🛰️ 2027-01-01 02:18 #5'
   - 'V2Get🛰️ 2027-01-01 02:18 #6'
   - V2Get🛰️ 2027-01-02 10:26
+  - 'V2Get🛰️ 2027-01-02 10:26 #2'
   - V2Get🛰️ 2027-01-02 10:25
   - 'V2Get🛰️ 2027-01-02 10:25 #2'
   - V2Get🛰️ 2027-01-02 10:10
@@ -2688,7 +2694,6 @@ proxy-groups:
   - 'V2Get🛰️ 2027-01-02 05:40 #6'
   - 'V2Get🛰️ 2027-01-02 05:40 #7'
   - 'V2Get🛰️ 2027-01-02 05:40 #8'
-  - V2Get🛰️ 2027-01-02 05:39
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2716,6 +2721,7 @@ proxy-groups:
   - 'V2Get🛰️ 2027-01-01 02:18 #5'
   - 'V2Get🛰️ 2027-01-01 02:18 #6'
   - V2Get🛰️ 2027-01-02 10:26
+  - 'V2Get🛰️ 2027-01-02 10:26 #2'
   - V2Get🛰️ 2027-01-02 10:25
   - 'V2Get🛰️ 2027-01-02 10:25 #2'
   - V2Get🛰️ 2027-01-02 10:10
@@ -2894,7 +2900,6 @@ proxy-groups:
   - 'V2Get🛰️ 2027-01-02 05:40 #6'
   - 'V2Get🛰️ 2027-01-02 05:40 #7'
   - 'V2Get🛰️ 2027-01-02 05:40 #8'
-  - V2Get🛰️ 2027-01-02 05:39
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
