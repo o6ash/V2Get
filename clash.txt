@@ -276,6 +276,15 @@ proxies:
   client-fingerprint: chrome
   alpn:
   - h2
+- name: V2Get🛰️ 2027-01-02 17:27
+  type: vmess
+  server: s1.mhrnet.com
+  port: 8444
+  uuid: 2176938f-f8e1-4884-b894-ce0d4bb43208
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
 - name: V2Get🛰️ 2027-01-02 17:25
   type: vless
   server: 10.15.176.114
@@ -2248,20 +2257,6 @@ proxies:
   udp: true
   network: tcp
   skip-cert-verify: true
-- name: V2Get🛰️ 2027-01-02 09:56
-  type: vless
-  server: irsil33.wannexo.ir
-  port: 11133
-  uuid: 8bc4c7a1-45ba-4b01-b33e-499d8e12f33a
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: irsil33.wannexo.ir
-  client-fingerprint: chrome
-  alpn:
-  - h2
-  - http/1.1
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -2288,6 +2283,7 @@ proxy-groups:
   - 'V2Get🛰️ 2027-01-01 02:18 #4'
   - 'V2Get🛰️ 2027-01-01 02:18 #5'
   - 'V2Get🛰️ 2027-01-01 02:18 #6'
+  - V2Get🛰️ 2027-01-02 17:27
   - V2Get🛰️ 2027-01-02 17:25
   - 'V2Get🛰️ 2027-01-02 17:25 #2'
   - V2Get🛰️ 2027-01-02 17:19
@@ -2467,7 +2463,6 @@ proxy-groups:
   - 'V2Get🛰️ 2027-01-02 10:25 #8'
   - V2Get🛰️ 2027-01-02 10:10
   - 'V2Get🛰️ 2027-01-02 10:10 #2'
-  - V2Get🛰️ 2027-01-02 09:56
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2494,6 +2489,7 @@ proxy-groups:
   - 'V2Get🛰️ 2027-01-01 02:18 #4'
   - 'V2Get🛰️ 2027-01-01 02:18 #5'
   - 'V2Get🛰️ 2027-01-01 02:18 #6'
+  - V2Get🛰️ 2027-01-02 17:27
   - V2Get🛰️ 2027-01-02 17:25
   - 'V2Get🛰️ 2027-01-02 17:25 #2'
   - V2Get🛰️ 2027-01-02 17:19
@@ -2673,7 +2669,6 @@ proxy-groups:
   - 'V2Get🛰️ 2027-01-02 10:25 #8'
   - V2Get🛰️ 2027-01-02 10:10
   - 'V2Get🛰️ 2027-01-02 10:10 #2'
-  - V2Get🛰️ 2027-01-02 09:56
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
