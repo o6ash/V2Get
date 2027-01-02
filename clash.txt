@@ -276,6 +276,19 @@ proxies:
   client-fingerprint: chrome
   alpn:
   - h2
+- name: V2Get🛰️ 2027-01-02 13:27
+  type: vless
+  server: app.penhoon.cc
+  port: 443
+  uuid: 37d84643-6f00-42af-af73-49c07cfcc0a9
+  udp: true
+  network: xhttp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: app.penhoon.cc
+  client-fingerprint: chrome
+  alpn:
+  - h2
 - name: V2Get🛰️ 2027-01-02 13:25
   type: vless
   server: fn.emergency-service.org
@@ -2425,13 +2438,6 @@ proxies:
   alpn:
   - h2
   - http/1.1
-- name: 'V2Get🛰️ 2027-01-02 08:11 #5'
-  type: ss
-  server: tw01.dns-node.top
-  port: 45571
-  cipher: aes-128-gcm
-  password: d28bf926-1c66-4118-a411-7ee41e92369c
-  udp: true
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -2458,6 +2464,7 @@ proxy-groups:
   - 'V2Get🛰️ 2027-01-01 02:18 #4'
   - 'V2Get🛰️ 2027-01-01 02:18 #5'
   - 'V2Get🛰️ 2027-01-01 02:18 #6'
+  - V2Get🛰️ 2027-01-02 13:27
   - V2Get🛰️ 2027-01-02 13:25
   - 'V2Get🛰️ 2027-01-02 13:25 #2'
   - V2Get🛰️ 2027-01-02 13:10
@@ -2637,7 +2644,6 @@ proxy-groups:
   - 'V2Get🛰️ 2027-01-02 08:11 #2'
   - 'V2Get🛰️ 2027-01-02 08:11 #3'
   - 'V2Get🛰️ 2027-01-02 08:11 #4'
-  - 'V2Get🛰️ 2027-01-02 08:11 #5'
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2664,6 +2670,7 @@ proxy-groups:
   - 'V2Get🛰️ 2027-01-01 02:18 #4'
   - 'V2Get🛰️ 2027-01-01 02:18 #5'
   - 'V2Get🛰️ 2027-01-01 02:18 #6'
+  - V2Get🛰️ 2027-01-02 13:27
   - V2Get🛰️ 2027-01-02 13:25
   - 'V2Get🛰️ 2027-01-02 13:25 #2'
   - V2Get🛰️ 2027-01-02 13:10
@@ -2843,7 +2850,6 @@ proxy-groups:
   - 'V2Get🛰️ 2027-01-02 08:11 #2'
   - 'V2Get🛰️ 2027-01-02 08:11 #3'
   - 'V2Get🛰️ 2027-01-02 08:11 #4'
-  - 'V2Get🛰️ 2027-01-02 08:11 #5'
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
