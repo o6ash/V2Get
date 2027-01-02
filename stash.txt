@@ -93,6 +93,17 @@ proxies:
     headers:
       Host: www.clouds.lifestyle
 - name: V2Get🛰️ 2027-01-02 06:25
+  type: vmess
+  server: 37.202.228.162
+  port: 2099
+  uuid: 745893ab-93a6-4785-9b80-9f5ec9a0b3d3
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+- name: 'V2Get🛰️ 2027-01-02 06:25 #2'
   type: vless
   server: sr1.simbank.shop
   port: 443
@@ -106,7 +117,7 @@ proxies:
   reality-opts:
     public-key: M2Mr5HUZ8gbB3xaUL1yVBuc-7kmtKweN1HxZwG5RKjM
     short-id: 519f693ed2cd705b
-- name: 'V2Get🛰️ 2027-01-02 06:25 #2'
+- name: 'V2Get🛰️ 2027-01-02 06:25 #3'
   type: vless
   server: meli1.lucypro.ir
   port: 2095
@@ -119,7 +130,7 @@ proxies:
   reality-opts:
     public-key: eGg_7SC2NC0GR37wg9fpuZWCrQ127c3T2RkrpuBgbwc
     short-id: 2211466c12000ee4
-- name: 'V2Get🛰️ 2027-01-02 06:25 #3'
+- name: 'V2Get🛰️ 2027-01-02 06:25 #4'
   type: vmess
   server: 195.230.107.66
   port: 2055
@@ -1627,14 +1638,6 @@ proxies:
   client-fingerprint: chrome
   reality-opts:
     public-key: 7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI
-- name: V2Get🛰️ 2027-01-02 01:25
-  type: vless
-  server: 1.1.1.1
-  port: 2025
-  uuid: c2c7934e-cd08-4490-b6d3-fe6fb62372e7
-  udp: true
-  network: tcp
-  skip-cert-verify: true
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -1649,6 +1652,7 @@ proxy-groups:
   - V2Get🛰️ 2027-01-02 06:25
   - 'V2Get🛰️ 2027-01-02 06:25 #2'
   - 'V2Get🛰️ 2027-01-02 06:25 #3'
+  - 'V2Get🛰️ 2027-01-02 06:25 #4'
   - V2Get🛰️ 2027-01-02 05:56
   - 'V2Get🛰️ 2027-01-02 05:56 #2'
   - 'V2Get🛰️ 2027-01-02 05:56 #3'
@@ -1769,7 +1773,6 @@ proxy-groups:
   - 'V2Get🛰️ 2027-01-02 01:43 #2'
   - 'V2Get🛰️ 2027-01-02 01:43 #3'
   - V2Get🛰️ 2027-01-02 01:40
-  - V2Get🛰️ 2027-01-02 01:25
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -1784,6 +1787,7 @@ proxy-groups:
   - V2Get🛰️ 2027-01-02 06:25
   - 'V2Get🛰️ 2027-01-02 06:25 #2'
   - 'V2Get🛰️ 2027-01-02 06:25 #3'
+  - 'V2Get🛰️ 2027-01-02 06:25 #4'
   - V2Get🛰️ 2027-01-02 05:56
   - 'V2Get🛰️ 2027-01-02 05:56 #2'
   - 'V2Get🛰️ 2027-01-02 05:56 #3'
@@ -1904,7 +1908,6 @@ proxy-groups:
   - 'V2Get🛰️ 2027-01-02 01:43 #2'
   - 'V2Get🛰️ 2027-01-02 01:43 #3'
   - V2Get🛰️ 2027-01-02 01:40
-  - V2Get🛰️ 2027-01-02 01:25
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
