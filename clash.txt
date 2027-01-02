@@ -276,6 +276,14 @@ proxies:
   client-fingerprint: chrome
   alpn:
   - h2
+- name: V2Get🛰️ 2027-01-02 12:26
+  type: vless
+  server: 176.117.107.147
+  port: 9090
+  uuid: f8f6509a-dd01-4474-88ba-6ff51d499989
+  udp: true
+  network: tcp
+  skip-cert-verify: true
 - name: V2Get🛰️ 2027-01-02 12:25
   type: vless
   server: anten.ir
@@ -2423,23 +2431,6 @@ proxies:
     path: /
     headers:
       Host: Tunde5.pasarguardspeed.ir
-- name: 'V2Get🛰️ 2027-01-02 07:10 #4'
-  type: vless
-  server: irlite.abalahrar.ir
-  port: 443
-  uuid: f44ed25a-53b9-4cbd-976d-1778f383deef
-  udp: true
-  network: ws
-  tls: true
-  servername: irlite.abalahrar.ir
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
-  - h2
-  ws-opts:
-    path: /
-    headers:
-      Host: irlite.abalahrar.ir
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -2466,6 +2457,7 @@ proxy-groups:
   - 'V2Get🛰️ 2027-01-01 02:18 #4'
   - 'V2Get🛰️ 2027-01-01 02:18 #5'
   - 'V2Get🛰️ 2027-01-01 02:18 #6'
+  - V2Get🛰️ 2027-01-02 12:26
   - V2Get🛰️ 2027-01-02 12:25
   - 'V2Get🛰️ 2027-01-02 12:25 #2'
   - 'V2Get🛰️ 2027-01-02 12:25 #3'
@@ -2645,7 +2637,6 @@ proxy-groups:
   - V2Get🛰️ 2027-01-02 07:10
   - 'V2Get🛰️ 2027-01-02 07:10 #2'
   - 'V2Get🛰️ 2027-01-02 07:10 #3'
-  - 'V2Get🛰️ 2027-01-02 07:10 #4'
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2672,6 +2663,7 @@ proxy-groups:
   - 'V2Get🛰️ 2027-01-01 02:18 #4'
   - 'V2Get🛰️ 2027-01-01 02:18 #5'
   - 'V2Get🛰️ 2027-01-01 02:18 #6'
+  - V2Get🛰️ 2027-01-02 12:26
   - V2Get🛰️ 2027-01-02 12:25
   - 'V2Get🛰️ 2027-01-02 12:25 #2'
   - 'V2Get🛰️ 2027-01-02 12:25 #3'
@@ -2851,7 +2843,6 @@ proxy-groups:
   - V2Get🛰️ 2027-01-02 07:10
   - 'V2Get🛰️ 2027-01-02 07:10 #2'
   - 'V2Get🛰️ 2027-01-02 07:10 #3'
-  - 'V2Get🛰️ 2027-01-02 07:10 #4'
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
