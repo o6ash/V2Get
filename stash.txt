@@ -92,6 +92,15 @@ proxies:
     path: /31642/mitivpn
     headers:
       Host: www.clouds.lifestyle
+- name: V2Get🛰️ 2027-01-02 06:25
+  type: vmess
+  server: 195.230.107.66
+  port: 2055
+  uuid: 05276cff-46ee-4731-8efd-48315cf55d02
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
 - name: V2Get🛰️ 2027-01-02 05:56
   type: vless
   server: 62.60.160.149
@@ -1613,20 +1622,6 @@ proxies:
   reality-opts:
     public-key: mdU4ieHxAbVj_4zHCvd6GmhC6hVC013GimCkODkY2DU
     short-id: 630ef6ed156efe69
-- name: 'V2Get🛰️ 2027-01-02 01:24 #2'
-  type: vless
-  server: 143.246.201.99
-  port: 8446
-  uuid: fd2d497a-8aa5-4786-a0ef-5ac778d249f3
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: www.proserve.nl
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: GqsTslB2ay1iUS_FprIQ2lwelI5z96x_wExnU74dEgA
-    short-id: cd3ade0b0177207c
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -1638,6 +1633,7 @@ proxy-groups:
   - 'V2Get🛰️ 2027-01-01 16:21 #3'
   - 'V2Get🛰️ 2027-01-01 16:21 #4'
   - 'V2Get🛰️ 2027-01-01 16:21 #5'
+  - V2Get🛰️ 2027-01-02 06:25
   - V2Get🛰️ 2027-01-02 05:56
   - 'V2Get🛰️ 2027-01-02 05:56 #2'
   - 'V2Get🛰️ 2027-01-02 05:56 #3'
@@ -1760,7 +1756,6 @@ proxy-groups:
   - V2Get🛰️ 2027-01-02 01:40
   - V2Get🛰️ 2027-01-02 01:25
   - V2Get🛰️ 2027-01-02 01:24
-  - 'V2Get🛰️ 2027-01-02 01:24 #2'
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -1772,6 +1767,7 @@ proxy-groups:
   - 'V2Get🛰️ 2027-01-01 16:21 #3'
   - 'V2Get🛰️ 2027-01-01 16:21 #4'
   - 'V2Get🛰️ 2027-01-01 16:21 #5'
+  - V2Get🛰️ 2027-01-02 06:25
   - V2Get🛰️ 2027-01-02 05:56
   - 'V2Get🛰️ 2027-01-02 05:56 #2'
   - 'V2Get🛰️ 2027-01-02 05:56 #3'
@@ -1894,7 +1890,6 @@ proxy-groups:
   - V2Get🛰️ 2027-01-02 01:40
   - V2Get🛰️ 2027-01-02 01:25
   - V2Get🛰️ 2027-01-02 01:24
-  - 'V2Get🛰️ 2027-01-02 01:24 #2'
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
