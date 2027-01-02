@@ -276,6 +276,26 @@ proxies:
   client-fingerprint: chrome
   alpn:
   - h2
+- name: V2Get🛰️ 2027-01-02 09:25
+  type: vless
+  server: host.lavazemi3.co.uk
+  port: 9443
+  uuid: b4c14ff8-e356-41f0-9b26-9c3c4c02750f
+  udp: true
+  network: xhttp
+  tls: true
+  servername: host.lavazemi3.co.uk
+  client-fingerprint: chrome
+  alpn:
+  - h2
+  - http/1.1
+- name: 'V2Get🛰️ 2027-01-02 09:25 #2'
+  type: ss
+  server: 217.144.104.152
+  port: 8883
+  cipher: chacha20-ietf-poly1305
+  password: 6ox0t-y2usdr_j8FhU896PHfZuyYWcle
+  udp: true
 - name: V2Get🛰️ 2027-01-02 09:22
   type: vless
   server: s5.shapina-demo.ir
@@ -2460,22 +2480,6 @@ proxies:
   reality-opts:
     public-key: 2ZDcHYGfa4K8_EcUWbAJHAPp7KjMUKjAMkCKSuJaxGE
     short-id: 2d530eb0927d527d
-- name: 'V2Get🛰️ 2027-01-02 04:55 #3'
-  type: ss
-  server: 57.128.117.185
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 'V2Get🛰️ 2027-01-02 04:55 #4'
-  type: vless
-  server: s6.shapina-demo.ir
-  port: 20021
-  uuid: 267e272f-a6e2-47c4-9f52-65845062e743
-  udp: true
-  network: tcp
-  tls: true
-  servername: s6.shapina-demo.ir
 proxy-groups:
 - name: 🚀 Select
   type: select
@@ -2502,6 +2506,8 @@ proxy-groups:
   - 'V2Get🛰️ 2027-01-01 02:18 #4'
   - 'V2Get🛰️ 2027-01-01 02:18 #5'
   - 'V2Get🛰️ 2027-01-01 02:18 #6'
+  - V2Get🛰️ 2027-01-02 09:25
+  - 'V2Get🛰️ 2027-01-02 09:25 #2'
   - V2Get🛰️ 2027-01-02 09:22
   - 'V2Get🛰️ 2027-01-02 09:22 #2'
   - 'V2Get🛰️ 2027-01-02 09:22 #3'
@@ -2680,8 +2686,6 @@ proxy-groups:
   - 'V2Get🛰️ 2027-01-02 04:56 #13'
   - V2Get🛰️ 2027-01-02 04:55
   - 'V2Get🛰️ 2027-01-02 04:55 #2'
-  - 'V2Get🛰️ 2027-01-02 04:55 #3'
-  - 'V2Get🛰️ 2027-01-02 04:55 #4'
 - name: ♻️ Auto Select
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2708,6 +2712,8 @@ proxy-groups:
   - 'V2Get🛰️ 2027-01-01 02:18 #4'
   - 'V2Get🛰️ 2027-01-01 02:18 #5'
   - 'V2Get🛰️ 2027-01-01 02:18 #6'
+  - V2Get🛰️ 2027-01-02 09:25
+  - 'V2Get🛰️ 2027-01-02 09:25 #2'
   - V2Get🛰️ 2027-01-02 09:22
   - 'V2Get🛰️ 2027-01-02 09:22 #2'
   - 'V2Get🛰️ 2027-01-02 09:22 #3'
@@ -2886,8 +2892,6 @@ proxy-groups:
   - 'V2Get🛰️ 2027-01-02 04:56 #13'
   - V2Get🛰️ 2027-01-02 04:55
   - 'V2Get🛰️ 2027-01-02 04:55 #2'
-  - 'V2Get🛰️ 2027-01-02 04:55 #3'
-  - 'V2Get🛰️ 2027-01-02 04:55 #4'
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOIP,IR,DIRECT
